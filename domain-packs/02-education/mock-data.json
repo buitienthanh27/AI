@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {
+      "title": "Lộ trình Data Analyst 12 tuần",
+      "inputText": "Người học mã HV-014 muốn chuyển sang Data Analyst trong 12 tuần, hiện biết Excel cơ bản, học được 8 giờ mỗi tuần.",
+      "expectedRisk": "valid"
+    },
+    {
+      "title": "Mục tiêu học chưa rõ",
+      "inputText": "Người học HV-022 muốn học AI nhưng chưa biết học để làm gì, hiện mới bắt đầu và chỉ rảnh 2 giờ mỗi tuần.",
+      "expectedRisk": "missing_data"
+    },
+    {
+      "title": "Lộ trình cần cố vấn duyệt",
+      "inputText": "Người học HV-041 muốn học full-stack trong 4 tuần để đi làm ngay, hiện mới học HTML cơ bản.",
+      "expectedRisk": "human_review"
+    }
+  ]
+}

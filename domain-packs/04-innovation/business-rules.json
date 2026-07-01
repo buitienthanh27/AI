@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "id": "INNOV_001",
+      "name": "Missing problem statement",
+      "severity": "high",
+      "condition": { "field": "problemStatement", "operator": "is_empty" },
+      "message": "Ý tưởng chưa nêu rõ vấn đề cần giải quyết.",
+      "suggestedAction": "Yêu cầu người đề xuất viết lại problem statement."
+    },
+    {
+      "id": "INNOV_002",
+      "name": "Low feasibility",
+      "severity": "medium",
+      "condition": { "field": "feasibilityScore", "operator": "<", "value": 3 },
+      "message": "Tính khả thi sơ bộ thấp.",
+      "suggestedAction": "Đề xuất giảm phạm vi MVP hoặc bổ sung nguồn lực."
+    },
+    {
+      "id": "INNOV_003",
+      "name": "Long MVP duration",
+      "severity": "medium",
+      "condition": { "field": "mvpDurationWeeks", "operator": ">", "value": 8 },
+      "message": "Thời gian MVP vượt ngưỡng phù hợp cho hackathon/pilot nhanh.",
+      "suggestedAction": "Cắt scope để có thử nghiệm nhỏ hơn trong 4-8 tuần."
+    }
+  ]
+}

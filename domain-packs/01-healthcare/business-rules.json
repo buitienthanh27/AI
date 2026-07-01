@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "id": "HEALTH_001",
+      "name": "Missing patient request summary",
+      "severity": "high",
+      "condition": { "field": "symptomSummary", "operator": "is_empty" },
+      "message": "Thiếu mô tả triệu chứng hoặc nhu cầu tiếp nhận.",
+      "suggestedAction": "Yêu cầu người gửi bổ sung mô tả trước khi điều phối."
+    },
+    {
+      "id": "HEALTH_002",
+      "name": "Missing documents",
+      "severity": "medium",
+      "condition": { "field": "documentsStatus", "operator": "!=", "value": "đầy đủ" },
+      "message": "Hồ sơ y tế chưa đầy đủ hoặc chưa rõ.",
+      "suggestedAction": "Yêu cầu bổ sung giấy tờ/hồ sơ liên quan trước lịch hẹn."
+    },
+    {
+      "id": "HEALTH_003",
+      "name": "Urgent case needs human review",
+      "severity": "high",
+      "condition": { "field": "urgencyLevel", "operator": "==", "value": "khẩn" },
+      "message": "Case khẩn cần nhân viên y tế rà soát ngay.",
+      "suggestedAction": "Chuyển case cho điều phối viên hoặc cán bộ y tế phụ trách."
+    }
+  ]
+}

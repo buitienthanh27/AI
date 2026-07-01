@@ -1,0 +1,14 @@
+{
+  "title": "DisasterIncidentCase",
+  "description": "Schema trích xuất cho báo cáo thiên tai.",
+  "fields": [
+    { "name": "title", "type": "string", "description": "Tiêu đề case." },
+    { "name": "incidentType", "type": "string", "description": "Loại sự cố." },
+    { "name": "locationText", "type": "string", "description": "Vị trí mô tả." },
+    { "name": "description", "type": "string", "description": "Mô tả sự cố." },
+    { "name": "severityLevel", "type": "string", "description": "Mức độ: thấp, trung bình, cao, khẩn cấp." },
+    { "name": "affectedHouseholds", "type": "integer", "default": 0, "description": "Số hộ ảnh hưởng." },
+    { "name": "resourceRequest", "type": "array_string", "default": [], "description": "Nguồn lực cần hỗ trợ." },
+    { "name": "humanReviewNeeded", "type": "boolean", "default": false, "description": "Có cần cán bộ duyệt ngay không." }
+  ]
+}

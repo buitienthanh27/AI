@@ -1,0 +1,15 @@
+{
+  "domainId": "01-healthcare",
+  "name": "Y Tế & Sức Khỏe",
+  "displayName": "AI Patient Service Copilot",
+  "caseTypes": ["patient_service_request"],
+  "defaultCaseType": "patient_service_request",
+  "description": "Hỗ trợ tiếp nhận yêu cầu khám, kiểm tra hồ sơ, phân loại ưu tiên và điều phối lịch hẹn cho cơ sở y tế.",
+  "primaryUser": "Điều phối viên phòng khám hoặc nhân viên tiếp nhận bệnh viện",
+  "formTemplatePath": "form-template.json",
+  "extractionSchemaPath": "extraction-schema.json",
+  "businessRulesPath": "business-rules.json",
+  "promptPath": "prompts.md",
+  "reportTemplatePath": "report-template.md",
+  "assetPaths": {}
+}

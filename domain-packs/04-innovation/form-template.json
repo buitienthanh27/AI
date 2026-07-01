@@ -1,0 +1,12 @@
+{
+  "domainId": "04-innovation",
+  "caseType": "innovation_idea_case",
+  "title": "Đề xuất ý tưởng đổi mới",
+  "fields": [
+    { "name": "ideaTitle", "label": "Tên ý tưởng", "type": "text", "required": true },
+    { "name": "problemStatement", "label": "Vấn đề cần giải quyết", "type": "textarea", "required": true },
+    { "name": "solutionSummary", "label": "Giải pháp đề xuất", "type": "textarea", "required": true },
+    { "name": "expectedImpact", "label": "Tác động kỳ vọng", "type": "textarea", "required": false },
+    { "name": "mvpDurationWeeks", "label": "Thời gian MVP dự kiến", "type": "number", "required": false }
+  ]
+}

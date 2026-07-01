@@ -1,0 +1,26 @@
+QUY ĐỊNH TUYỂN DỤNG VÀ HẠN MỨC CHI TIÊU NHÂN SỰ SME (Áp dụng từ Q2/2026)
+
+Mục 1: Quy định chung về tuyển dụng
+- Mọi yêu cầu tuyển dụng mới hoặc bổ sung nhân sự bắt buộc phải điền đầy đủ các thông tin: vị trí, phòng ban, số lượng cần tuyển, dải lương đề xuất, lý do tuyển dụng và ngày bắt đầu dự kiến.
+- Dải lương đề xuất phải nằm trong hạn mức định biên của phòng ban hoặc được phê duyệt đặc biệt bởi Giám đốc tài chính (CFO).
+
+Mục 2: Hạn mức định biên và ngân sách theo phòng ban
+- Phòng Sales (Kinh doanh):
+  - Định mức tuyển dụng tối đa trong Quý 2 là 2 nhân sự mới cấp nhân viên hoặc 1 quản lý.
+  - Mức lương trần cho vị trí Trưởng phòng Kinh doanh là 35.000.000 VND/tháng.
+  - Mức lương trần cho vị trí Nhân viên Sales là 18.000.000 VND/tháng.
+
+- Phòng Marketing:
+  - Hạn mức tuyển dụng tối đa trong Quý 2 là 1 nhân sự mới.
+  - Vị trí Thiết kế đồ họa có mức lương trần là 15.000.000 VND/tháng.
+  - Không tuyển thực tập sinh không lương. Mọi thực tập sinh Marketing phải có lương hỗ trợ tối thiểu 3.000.000 VND.
+
+- Phòng Tech / R&D:
+  - Hạn mức tuyển dụng tối đa trong Quý 2 là 3 nhân sự lập trình viên và tối đa 2 thực tập sinh.
+  - Mức lương trần cho Lập trình viên React/NodeJS Senior là 40.000.000 VND/tháng.
+  - Mức lương trần cho Thực tập sinh Tech Intern là 7.000.000 VND/tháng.
+  - Mọi yêu cầu tuyển vượt quá 2 thực tập sinh Tech cùng lúc sẽ bị gắn cờ cảnh báo rủi ro mentor overload.
+
+Mục 3: Quy định phê duyệt đặc biệt
+- Yêu cầu vượt headcount định biên phòng ban bắt buộc phải có phê duyệt bổ sung bằng văn bản của CEO.
+- Yêu cầu vượt dải lương trần bắt buộc phải có phê duyệt ngân sách đặc biệt từ CFO.

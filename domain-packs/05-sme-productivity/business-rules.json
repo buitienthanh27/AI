@@ -1,0 +1,47 @@
+{
+  "rules": [
+    {
+      "id": "SME_HR_001",
+      "name": "Missing salary range",
+      "severity": "medium",
+      "condition": {
+        "field": "salaryRange",
+        "operator": "is_empty"
+      },
+      "message": "Yêu cầu tuyển dụng thiếu khoảng lương.",
+      "suggestedAction": "Bổ sung salaryRange trước khi gửi duyệt."
+    },
+    {
+      "id": "SME_HR_002",
+      "name": "Invalid headcount",
+      "severity": "high",
+      "condition": {
+        "field": "headcount",
+        "operator": "<=",
+        "value": 0
+      },
+      "message": "Số lượng tuyển dụng phải lớn hơn 0.",
+      "suggestedAction": "Cập nhật headcount thành số hợp lệ."
+    },
+    {
+      "id": "SME_HR_003",
+      "name": "Headcount requires budget approval",
+      "severity": "high",
+      "condition": {
+        "all": [
+          {
+            "field": "headcount",
+            "operator": ">",
+            "value": 1
+          },
+          {
+            "field": "budgetApproval",
+            "operator": "is_empty"
+          }
+        ]
+      },
+      "message": "Yêu cầu tuyển trên 1 người cần phê duyệt ngân sách.",
+      "suggestedAction": "Yêu cầu trưởng bộ phận bổ sung xác nhận ngân sách."
+    }
+  ]
+}

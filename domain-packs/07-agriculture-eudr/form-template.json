@@ -1,0 +1,44 @@
+{
+  "domainId": "07-agriculture-eudr",
+  "caseType": "eudr_traceability_case",
+  "title": "EUDR Traceability Case",
+  "fields": [
+    {
+      "name": "commodity",
+      "label": "Loại hàng",
+      "type": "select",
+      "options": ["coffee", "rubber"],
+      "required": true
+    },
+    {
+      "name": "lotCode",
+      "label": "Mã lô hàng",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "supplierName",
+      "label": "Nhà cung cấp / đại lý",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "totalWeightKg",
+      "label": "Khối lượng kg",
+      "type": "number",
+      "required": true
+    },
+    {
+      "name": "farmPlots",
+      "label": "File vùng trồng GeoJSON",
+      "type": "file",
+      "required": false
+    },
+    {
+      "name": "purchaseReceipts",
+      "label": "Phiếu cân / chứng từ thu mua",
+      "type": "file",
+      "required": false
+    }
+  ]
+}

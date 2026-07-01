@@ -1,0 +1,14 @@
+{
+  "title": "InnovationIdeaCase",
+  "description": "Schema trích xuất cho ý tưởng đổi mới.",
+  "fields": [
+    { "name": "title", "type": "string", "description": "Tiêu đề case." },
+    { "name": "ideaTitle", "type": "string", "description": "Tên ý tưởng." },
+    { "name": "problemStatement", "type": "string", "description": "Vấn đề cần giải quyết." },
+    { "name": "solutionSummary", "type": "string", "description": "Giải pháp đề xuất." },
+    { "name": "expectedImpact", "type": "string", "description": "Tác động kỳ vọng." },
+    { "name": "impactScore", "type": "number", "default": 0, "description": "Điểm tác động sơ bộ 1-5." },
+    { "name": "feasibilityScore", "type": "number", "default": 0, "description": "Điểm khả thi sơ bộ 1-5." },
+    { "name": "mvpDurationWeeks", "type": "number", "default": 0, "description": "Thời gian MVP dự kiến." }
+  ]
+}

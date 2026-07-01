@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {
+      "title": "Ngập cục bộ ảnh hưởng 35 hộ",
+      "inputText": "Khu vực thôn Đông bị ngập sâu sau mưa lớn, khoảng 35 hộ bị ảnh hưởng, cần xuồng và nhu yếu phẩm.",
+      "expectedRisk": "high"
+    },
+    {
+      "title": "Sạt lở thiếu vị trí",
+      "inputText": "Người dân báo có dấu hiệu sạt lở gần tuyến đường liên xã nhưng chưa ghi rõ vị trí.",
+      "expectedRisk": "missing_data"
+    },
+    {
+      "title": "Cây đổ sau bão",
+      "inputText": "Một cây lớn đổ chắn đường tại xã Hòa Bình, chưa ghi nhận thiệt hại hộ dân, cần đội dọn dẹp.",
+      "expectedRisk": "medium"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "domainId": "03-disaster-response",
+  "caseType": "incident_response_case",
+  "title": "Báo cáo sự cố thiên tai",
+  "fields": [
+    { "name": "incidentType", "label": "Loại sự cố", "type": "select", "options": ["ngập", "lũ", "sạt lở", "bão", "cháy rừng"], "required": true },
+    { "name": "locationText", "label": "Vị trí mô tả", "type": "text", "required": true },
+    { "name": "description", "label": "Mô tả sự cố", "type": "textarea", "required": true },
+    { "name": "affectedHouseholds", "label": "Số hộ ảnh hưởng", "type": "number", "required": false },
+    { "name": "resourceRequest", "label": "Nguồn lực cần hỗ trợ", "type": "textarea", "required": false }
+  ]
+}

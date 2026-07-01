@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {
+      "title": "Sales Manager for Central region",
+      "inputText": "Cần tuyển 1 Sales Manager cho phòng Sales để mở rộng thị trường miền Trung. Lương 25-30 triệu VND. Bắt đầu 2026-08-01.",
+      "expectedRisk": "valid"
+    },
+    {
+      "title": "Marketing designer missing salary",
+      "inputText": "Phòng Marketing cần bổ sung 0 nhân viên thiết kế do chiến dịch hè quá tải.",
+      "expectedRisk": "missing_data"
+    },
+    {
+      "title": "Tech interns need budget approval",
+      "inputText": "Cần tuyển 5 Tech Intern cho bộ phận Engineering, lương 5-7 triệu VND mỗi bạn.",
+      "expectedRisk": "human_review"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "HealthcarePatientServiceCase",
+  "description": "Schema trích xuất cho yêu cầu tiếp nhận dịch vụ y tế.",
+  "fields": [
+    { "name": "title", "type": "string", "description": "Tiêu đề ngắn của case." },
+    { "name": "patientAlias", "type": "string", "description": "Mã hoặc biệt danh bệnh nhân, không dùng thông tin cá nhân thật." },
+    { "name": "serviceType", "type": "string", "description": "Loại dịch vụ y tế cần hỗ trợ." },
+    { "name": "symptomSummary", "type": "string", "description": "Tóm tắt triệu chứng hoặc nhu cầu." },
+    { "name": "urgencyLevel", "type": "string", "description": "Mức ưu tiên: thường, ưu tiên, khẩn." },
+    { "name": "documentsStatus", "type": "string", "description": "Tình trạng hồ sơ: đầy đủ, thiếu, không rõ." },
+    { "name": "missingDocuments", "type": "array_string", "default": [], "description": "Danh sách hồ sơ còn thiếu." },
+    { "name": "recommendedAction", "type": "string", "description": "Hành động gợi ý cho nhân viên tiếp nhận." }
+  ]
+}

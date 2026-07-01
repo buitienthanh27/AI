@@ -1,0 +1,12 @@
+{
+  "domainId": "01-healthcare",
+  "caseType": "patient_service_request",
+  "title": "Yêu cầu tiếp nhận bệnh nhân",
+  "fields": [
+    { "name": "patientAlias", "label": "Mã/biệt danh bệnh nhân", "type": "text", "required": true },
+    { "name": "serviceType", "label": "Loại dịch vụ", "type": "select", "options": ["khám tổng quát", "tái khám", "xét nghiệm", "chẩn đoán hình ảnh"], "required": true },
+    { "name": "symptomSummary", "label": "Mô tả triệu chứng/yêu cầu", "type": "textarea", "required": true },
+    { "name": "preferredDate", "label": "Ngày mong muốn", "type": "date", "required": false },
+    { "name": "documentsStatus", "label": "Tình trạng hồ sơ", "type": "select", "options": ["đầy đủ", "thiếu", "không rõ"], "required": true }
+  ]
+}

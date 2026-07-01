@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "id": "DISASTER_001",
+      "name": "Missing location",
+      "severity": "high",
+      "condition": { "field": "locationText", "operator": "is_empty" },
+      "message": "Báo cáo thiếu vị trí sự cố.",
+      "suggestedAction": "Yêu cầu người gửi bổ sung vị trí hoặc tọa độ gần đúng."
+    },
+    {
+      "id": "DISASTER_002",
+      "name": "Many households affected",
+      "severity": "high",
+      "condition": { "field": "affectedHouseholds", "operator": ">", "value": 20 },
+      "message": "Số hộ bị ảnh hưởng lớn, cần ưu tiên điều phối.",
+      "suggestedAction": "Chuyển case cho cán bộ trực và đề xuất nguồn lực khẩn."
+    },
+    {
+      "id": "DISASTER_003",
+      "name": "Emergency severity",
+      "severity": "high",
+      "condition": { "field": "severityLevel", "operator": "==", "value": "khẩn cấp" },
+      "message": "Báo cáo ở mức khẩn cấp cần human review ngay.",
+      "suggestedAction": "Kích hoạt quy trình xác minh và điều phối nhanh."
+    }
+  ]
+}

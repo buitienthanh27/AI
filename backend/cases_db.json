@@ -1,0 +1,950 @@
+{
+  "2a5608dd-fcd3-4845-b954-a2e0c9d6e402": {
+    "id": "2a5608dd-fcd3-4845-b954-a2e0c9d6e402",
+    "domain_id": "07-agriculture-eudr",
+    "domain_name": "AgriTrace AI - EUDR Traceability Copilot",
+    "case_type": "eudr_traceability_case",
+    "title": "AgriTrace AI - EUDR Traceability Copilot",
+    "priority": "normal",
+    "form_text": "Lô cà phê CF-2026-001 gồm 42 nông hộ, 55 vùng trồng, tổng diện tích 86 ha, khối lượng 128000 kg. Có GeoJSON vùng trồng nhưng 3 hộ thiếu giấy tờ đất.",
+    "input_data": {},
+    "extracted_data": {
+      "title": "",
+      "commodity": "",
+      "lotCode": "",
+      "supplierName": "",
+      "farmersCount": 0,
+      "plotsCount": 0,
+      "totalAreaHa": 0,
+      "totalWeightKg": 0,
+      "yieldPerHa": 0,
+      "farmPlots": [],
+      "landDocumentStatus": "",
+      "missingDocuments": []
+    },
+    "validation_results": {
+      "is_valid": false,
+      "errors": [
+        "Một hoặc nhiều vùng trồng thiếu tọa độ/polygon."
+      ],
+      "warnings": [
+        "Hồ sơ vùng trồng thiếu tài liệu pháp lý sử dụng đất."
+      ],
+      "risk_flags": [
+        {
+          "id": "EUDR_001",
+          "domain_id": "07-agriculture-eudr",
+          "name": "Missing farm plot geolocation",
+          "severity": "high",
+          "message": "Một hoặc nhiều vùng trồng thiếu tọa độ/polygon.",
+          "suggested_action": "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS."
+        },
+        {
+          "id": "EUDR_002",
+          "domain_id": "07-agriculture-eudr",
+          "name": "Missing land document",
+          "severity": "medium",
+          "message": "Hồ sơ vùng trồng thiếu tài liệu pháp lý sử dụng đất.",
+          "suggested_action": "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp."
+        }
+      ],
+      "recommendations": [
+        "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS.",
+        "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp."
+      ],
+      "rag_reference": "Không tìm thấy chính sách liên quan trực tiếp."
+    },
+    "risk_flags": [
+      {
+        "id": "EUDR_001",
+        "domain_id": "07-agriculture-eudr",
+        "name": "Missing farm plot geolocation",
+        "severity": "high",
+        "message": "Một hoặc nhiều vùng trồng thiếu tọa độ/polygon.",
+        "suggested_action": "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS."
+      },
+      {
+        "id": "EUDR_002",
+        "domain_id": "07-agriculture-eudr",
+        "name": "Missing land document",
+        "severity": "medium",
+        "message": "Hồ sơ vùng trồng thiếu tài liệu pháp lý sử dụng đất.",
+        "suggested_action": "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp."
+      }
+    ],
+    "recommendations": [
+      "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS.",
+      "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp."
+    ],
+    "human_approval": "pending",
+    "approval_status": "pending",
+    "status": "pending_approval",
+    "audit_logs": [
+      {
+        "timestamp": "21:21:14",
+        "step": "extraction",
+        "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+      },
+      {
+        "timestamp": "21:21:15",
+        "step": "extraction",
+        "message": "Trích xuất hoàn tất bằng gemini/gemini-2.5-flash: AgriTrace AI - EUDR Traceability Copilot case."
+      },
+      {
+        "timestamp": "21:21:15",
+        "step": "validation",
+        "message": "Bắt đầu kiểm tra rule cấu hình cho domain AgriTrace AI - EUDR Traceability Copilot."
+      },
+      {
+        "timestamp": "21:21:15",
+        "step": "validation",
+        "message": "Kiểm tra hoàn tất. Lỗi: 1, cảnh báo: 1."
+      }
+    ],
+    "created_at": "2026-06-29T14:21:14.198113+00:00",
+    "updated_at": "2026-06-29T14:21:14.198113+00:00"
+  },
+  "2a774dc8-da0a-45c3-b85f-a59015d047b8": {
+    "id": "2a774dc8-da0a-45c3-b85f-a59015d047b8",
+    "domain_id": "07-agriculture-eudr",
+    "domain_name": "AgriTrace AI - EUDR Traceability Copilot",
+    "case_type": "eudr_traceability_case",
+    "title": "Lô cà phê CF-2026-001",
+    "priority": "normal",
+    "form_text": "Lô cà phê CF-2026-001 gồm 42 nông hộ, 55 vùng trồng, tổng diện tích 86 ha, khối lượng 128000 kg. Có GeoJSON vùng trồng nhưng 3 hộ thiếu giấy tờ đất.",
+    "input_data": {},
+    "extracted_data": {
+      "title": "Lô cà phê CF-2026-001",
+      "commodity": "coffee",
+      "lotCode": "CF-2026-001",
+      "supplierName": "",
+      "farmersCount": 42,
+      "plotsCount": 55,
+      "totalAreaHa": 86.0,
+      "totalWeightKg": 128000.0,
+      "yieldPerHa": 1488.37,
+      "farmPlots": [],
+      "landDocumentStatus": "partial",
+      "missingDocuments": [
+        "Giấy tờ đất"
+      ]
+    },
+    "validation_results": {
+      "is_valid": false,
+      "errors": [
+        "Một hoặc nhiều vùng trồng thiếu tọa độ/polygon."
+      ],
+      "warnings": [
+        "Hồ sơ vùng trồng thiếu tài liệu pháp lý sử dụng đất.",
+        "Sản lượng trên mỗi hecta vượt ngưỡng tham chiếu, cần kiểm tra lại."
+      ],
+      "risk_flags": [
+        {
+          "id": "EUDR_001",
+          "domain_id": "07-agriculture-eudr",
+          "name": "Missing farm plot geolocation",
+          "severity": "high",
+          "message": "Một hoặc nhiều vùng trồng thiếu tọa độ/polygon.",
+          "suggested_action": "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS."
+        },
+        {
+          "id": "EUDR_002",
+          "domain_id": "07-agriculture-eudr",
+          "name": "Missing land document",
+          "severity": "medium",
+          "message": "Hồ sơ vùng trồng thiếu tài liệu pháp lý sử dụng đất.",
+          "suggested_action": "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp."
+        },
+        {
+          "id": "EUDR_003",
+          "domain_id": "07-agriculture-eudr",
+          "name": "Abnormal production volume",
+          "severity": "medium",
+          "message": "Sản lượng trên mỗi hecta vượt ngưỡng tham chiếu, cần kiểm tra lại.",
+          "suggested_action": "Đối chiếu phiếu cân, diện tích vùng trồng và sản lượng thực tế."
+        }
+      ],
+      "recommendations": [
+        "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS.",
+        "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp.",
+        "Đối chiếu phiếu cân, diện tích vùng trồng và sản lượng thực tế."
+      ],
+      "rag_reference": "Không tìm thấy chính sách liên quan trực tiếp."
+    },
+    "risk_flags": [
+      {
+        "id": "EUDR_001",
+        "domain_id": "07-agriculture-eudr",
+        "name": "Missing farm plot geolocation",
+        "severity": "high",
+        "message": "Một hoặc nhiều vùng trồng thiếu tọa độ/polygon.",
+        "suggested_action": "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS."
+      },
+      {
+        "id": "EUDR_002",
+        "domain_id": "07-agriculture-eudr",
+        "name": "Missing land document",
+        "severity": "medium",
+        "message": "Hồ sơ vùng trồng thiếu tài liệu pháp lý sử dụng đất.",
+        "suggested_action": "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp."
+      },
+      {
+        "id": "EUDR_003",
+        "domain_id": "07-agriculture-eudr",
+        "name": "Abnormal production volume",
+        "severity": "medium",
+        "message": "Sản lượng trên mỗi hecta vượt ngưỡng tham chiếu, cần kiểm tra lại.",
+        "suggested_action": "Đối chiếu phiếu cân, diện tích vùng trồng và sản lượng thực tế."
+      }
+    ],
+    "recommendations": [
+      "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS.",
+      "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp.",
+      "Đối chiếu phiếu cân, diện tích vùng trồng và sản lượng thực tế."
+    ],
+    "human_approval": "pending",
+    "approval_status": "pending",
+    "status": "pending_approval",
+    "audit_logs": [
+      {
+        "timestamp": "21:21:37",
+        "step": "extraction",
+        "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+      },
+      {
+        "timestamp": "21:21:42",
+        "step": "extraction",
+        "message": "Trích xuất hoàn tất bằng gemini/gemini-2.5-flash: Lô cà phê CF-2026-001."
+      },
+      {
+        "timestamp": "21:21:42",
+        "step": "validation",
+        "message": "Bắt đầu kiểm tra rule cấu hình cho domain AgriTrace AI - EUDR Traceability Copilot."
+      },
+      {
+        "timestamp": "21:21:42",
+        "step": "validation",
+        "message": "Kiểm tra hoàn tất. Lỗi: 1, cảnh báo: 2."
+      }
+    ],
+    "created_at": "2026-06-29T14:21:37.475482+00:00",
+    "updated_at": "2026-06-29T14:21:37.475482+00:00"
+  },
+  "cfd022d5-12be-4ec0-ac48-f84ebe4d26e7": {
+    "id": "cfd022d5-12be-4ec0-ac48-f84ebe4d26e7",
+    "domain_id": "06-smart-government",
+    "domain_name": "AI Public Service Dossier Assistant",
+    "case_type": "public_service_dossier",
+    "title": "Hồ sơ đăng ký kinh doanh hộ cá thể HS-102",
+    "priority": "normal",
+    "form_text": "Hồ sơ HS-102 đăng ký kinh doanh hộ cá thể, người nộp mã CD-204 đã có đơn đăng ký và CCCD photo, thiếu giấy xác nhận địa điểm.",
+    "input_data": {
+      "dossierCode": "123",
+      "serviceName": "123",
+      "citizenAlias": "123",
+      "submittedDocuments": "123",
+      "processingDeadline": "2026-06-25"
+    },
+    "extracted_data": {
+      "title": "Hồ sơ đăng ký kinh doanh hộ cá thể HS-102",
+      "dossierCode": "HS-102",
+      "serviceName": "Đăng ký kinh doanh hộ cá thể",
+      "citizenAlias": "CD-204",
+      "submittedDocuments": [
+        "Đơn đăng ký",
+        "CCCD photo"
+      ],
+      "missingDocuments": [
+        "Giấy xác nhận địa điểm"
+      ],
+      "dossierStatus": "thiếu",
+      "processingDeadline": "2026-06-25"
+    },
+    "validation_results": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "Hồ sơ còn thiếu giấy tờ."
+      ],
+      "risk_flags": [
+        {
+          "id": "GOV_002",
+          "domain_id": "06-smart-government",
+          "name": "Missing documents",
+          "severity": "medium",
+          "message": "Hồ sơ còn thiếu giấy tờ.",
+          "suggested_action": "Tạo danh sách giấy tờ cần bổ sung cho người nộp."
+        }
+      ],
+      "recommendations": [
+        "Tạo danh sách giấy tờ cần bổ sung cho người nộp."
+      ],
+      "rag_reference": "Không tìm thấy chính sách liên quan trực tiếp."
+    },
+    "risk_flags": [
+      {
+        "id": "GOV_002",
+        "domain_id": "06-smart-government",
+        "name": "Missing documents",
+        "severity": "medium",
+        "message": "Hồ sơ còn thiếu giấy tờ.",
+        "suggested_action": "Tạo danh sách giấy tờ cần bổ sung cho người nộp."
+      }
+    ],
+    "recommendations": [
+      "Tạo danh sách giấy tờ cần bổ sung cho người nộp."
+    ],
+    "human_approval": "pending",
+    "approval_status": "pending",
+    "status": "pending_approval",
+    "audit_logs": [
+      {
+        "timestamp": "21:22:36",
+        "step": "extraction",
+        "message": "Bắt đầu trích xuất dữ liệu cho domain AI Public Service Dossier Assistant."
+      },
+      {
+        "timestamp": "21:23:16",
+        "step": "extraction",
+        "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: Hồ sơ đăng ký kinh doanh hộ cá thể HS-102."
+      },
+      {
+        "timestamp": "21:23:16",
+        "step": "validation",
+        "message": "Bắt đầu kiểm tra rule cấu hình cho domain AI Public Service Dossier Assistant."
+      },
+      {
+        "timestamp": "21:23:16",
+        "step": "validation",
+        "message": "Kiểm tra hoàn tất. Lỗi: 0, cảnh báo: 1."
+      }
+    ],
+    "created_at": "2026-06-29T14:22:36.403362+00:00",
+    "updated_at": "2026-06-29T14:22:36.403362+00:00"
+  },
+  "7ea96f19-35b7-4964-ba71-9bd6df4d94eb": {
+    "id": "7ea96f19-35b7-4964-ba71-9bd6df4d94eb",
+    "domain_id": "01-healthcare",
+    "domain_name": "AI Patient Service Copilot",
+    "case_type": "patient_service_request",
+    "title": "Đăng ký tái khám tim mạch cho bệnh nhân BN-204",
+    "priority": "normal",
+    "form_text": "Bệnh nhân mã BN-204 cần tái khám tim mạch vào tuần tới, đã có giấy hẹn cũ nhưng thiếu kết quả xét nghiệm gần nhất.",
+    "input_data": {
+      "patientAlias": "12",
+      "serviceType": "khám tổng quát",
+      "symptomSummary": "Đau đầu",
+      "preferredDate": "2026-06-30",
+      "documentsStatus": "đầy đủ"
+    },
+    "extracted_data": {
+      "title": "Đăng ký tái khám tim mạch cho bệnh nhân BN-204",
+      "patientAlias": "BN-204",
+      "serviceType": "Tái khám tim mạch",
+      "symptomSummary": "Bệnh nhân cần tái khám tim mạch vào tuần tới, ghi nhận triệu chứng đau đầu theo thông tin form.",
+      "urgencyLevel": "thường",
+      "documentsStatus": "thiếu",
+      "missingDocuments": [
+        "Kết quả xét nghiệm gần nhất"
+      ],
+      "recommendedAction": "Liên hệ bệnh nhân để yêu cầu bổ sung kết quả xét nghiệm gần nhất và hỗ trợ đặt lịch hẹn tái khám tim mạch vào tuần tới.",
+      "preferredDate": "2026-06-30"
+    },
+    "validation_results": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "Hồ sơ y tế chưa đầy đủ hoặc chưa rõ."
+      ],
+      "risk_flags": [
+        {
+          "id": "HEALTH_002",
+          "domain_id": "01-healthcare",
+          "name": "Missing documents",
+          "severity": "medium",
+          "message": "Hồ sơ y tế chưa đầy đủ hoặc chưa rõ.",
+          "suggested_action": "Yêu cầu bổ sung giấy tờ/hồ sơ liên quan trước lịch hẹn."
+        }
+      ],
+      "recommendations": [
+        "Yêu cầu bổ sung giấy tờ/hồ sơ liên quan trước lịch hẹn."
+      ],
+      "rag_reference": "Không tìm thấy chính sách liên quan trực tiếp."
+    },
+    "risk_flags": [
+      {
+        "id": "HEALTH_002",
+        "domain_id": "01-healthcare",
+        "name": "Missing documents",
+        "severity": "medium",
+        "message": "Hồ sơ y tế chưa đầy đủ hoặc chưa rõ.",
+        "suggested_action": "Yêu cầu bổ sung giấy tờ/hồ sơ liên quan trước lịch hẹn."
+      }
+    ],
+    "recommendations": [
+      "Yêu cầu bổ sung giấy tờ/hồ sơ liên quan trước lịch hẹn."
+    ],
+    "human_approval": "pending",
+    "approval_status": "pending",
+    "status": "pending_approval",
+    "audit_logs": [
+      {
+        "timestamp": "21:23:37",
+        "step": "extraction",
+        "message": "Bắt đầu trích xuất dữ liệu cho domain AI Patient Service Copilot."
+      },
+      {
+        "timestamp": "21:23:42",
+        "step": "extraction",
+        "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: Đăng ký tái khám tim mạch cho bệnh nhân BN-204."
+      },
+      {
+        "timestamp": "21:23:42",
+        "step": "validation",
+        "message": "Bắt đầu kiểm tra rule cấu hình cho domain AI Patient Service Copilot."
+      },
+      {
+        "timestamp": "21:23:42",
+        "step": "validation",
+        "message": "Kiểm tra hoàn tất. Lỗi: 0, cảnh báo: 1."
+      }
+    ],
+    "created_at": "2026-06-29T14:23:37.653266+00:00",
+    "updated_at": "2026-06-29T14:23:37.653266+00:00"
+  },
+  "cd2d3e52-f66a-4084-be19-740baff1be33": {
+    "id": "cd2d3e52-f66a-4084-be19-740baff1be33",
+    "domain_id": "07-agriculture-eudr",
+    "domain_name": "AgriTrace AI - EUDR Traceability Copilot",
+    "case_type": "eudr_traceability_case",
+    "title": "Phân tích lô cà phê CF-2026-001 - HTX Ea Kmat",
+    "priority": "normal",
+    "form_text": "Lô cà phê CF-2026-001 của HTX Ea Kmat gồm 42 nông hộ, 55 vùng trồng, tổng diện tích 86 ha, khối lượng 128000 kg. Có GeoJSON vùng trồng và phiếu cân, nhưng 3 hộ thiếu giấy tờ đất.",
+    "input_data": {
+      "commodity": "coffee",
+      "lotCode": "123",
+      "supplierName": "Tiến Thành",
+      "totalWeightKg": 1000
+    },
+    "extracted_data": {
+      "title": "Phân tích lô cà phê CF-2026-001 - HTX Ea Kmat",
+      "commodity": "coffee",
+      "lotCode": "CF-2026-001",
+      "supplierName": "HTX Ea Kmat",
+      "farmersCount": 42,
+      "plotsCount": 55,
+      "totalAreaHa": 86,
+      "totalWeightKg": 128000,
+      "yieldPerHa": 1488.37,
+      "farmPlots": [],
+      "landDocumentStatus": "partial",
+      "missingDocuments": [
+        "Giấy tờ đất của 3 hộ nông dân"
+      ]
+    },
+    "validation_results": {
+      "is_valid": false,
+      "errors": [
+        "Một hoặc nhiều vùng trồng thiếu tọa độ/polygon."
+      ],
+      "warnings": [
+        "Hồ sơ vùng trồng thiếu tài liệu pháp lý sử dụng đất.",
+        "Sản lượng trên mỗi hecta vượt ngưỡng tham chiếu, cần kiểm tra lại."
+      ],
+      "risk_flags": [
+        {
+          "id": "EUDR_001",
+          "domain_id": "07-agriculture-eudr",
+          "name": "Missing farm plot geolocation",
+          "severity": "high",
+          "message": "Một hoặc nhiều vùng trồng thiếu tọa độ/polygon.",
+          "suggested_action": "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS."
+        },
+        {
+          "id": "EUDR_002",
+          "domain_id": "07-agriculture-eudr",
+          "name": "Missing land document",
+          "severity": "medium",
+          "message": "Hồ sơ vùng trồng thiếu tài liệu pháp lý sử dụng đất.",
+          "suggested_action": "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp."
+        },
+        {
+          "id": "EUDR_003",
+          "domain_id": "07-agriculture-eudr",
+          "name": "Abnormal production volume",
+          "severity": "medium",
+          "message": "Sản lượng trên mỗi hecta vượt ngưỡng tham chiếu, cần kiểm tra lại.",
+          "suggested_action": "Đối chiếu phiếu cân, diện tích vùng trồng và sản lượng thực tế."
+        }
+      ],
+      "recommendations": [
+        "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS.",
+        "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp.",
+        "Đối chiếu phiếu cân, diện tích vùng trồng và sản lượng thực tế."
+      ],
+      "rag_reference": "Không tìm thấy chính sách liên quan trực tiếp."
+    },
+    "risk_flags": [
+      {
+        "id": "EUDR_001",
+        "domain_id": "07-agriculture-eudr",
+        "name": "Missing farm plot geolocation",
+        "severity": "high",
+        "message": "Một hoặc nhiều vùng trồng thiếu tọa độ/polygon.",
+        "suggested_action": "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS."
+      },
+      {
+        "id": "EUDR_002",
+        "domain_id": "07-agriculture-eudr",
+        "name": "Missing land document",
+        "severity": "medium",
+        "message": "Hồ sơ vùng trồng thiếu tài liệu pháp lý sử dụng đất.",
+        "suggested_action": "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp."
+      },
+      {
+        "id": "EUDR_003",
+        "domain_id": "07-agriculture-eudr",
+        "name": "Abnormal production volume",
+        "severity": "medium",
+        "message": "Sản lượng trên mỗi hecta vượt ngưỡng tham chiếu, cần kiểm tra lại.",
+        "suggested_action": "Đối chiếu phiếu cân, diện tích vùng trồng và sản lượng thực tế."
+      }
+    ],
+    "recommendations": [
+      "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS.",
+      "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp.",
+      "Đối chiếu phiếu cân, diện tích vùng trồng và sản lượng thực tế."
+    ],
+    "human_approval": "approved",
+    "approval_status": "approved",
+    "status": "completed",
+    "audit_logs": [
+      {
+        "timestamp": "22:07:02",
+        "step": "extraction",
+        "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+      },
+      {
+        "timestamp": "22:07:57",
+        "step": "extraction",
+        "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: Phân tích lô cà phê CF-2026-001 - HTX Ea Kmat."
+      },
+      {
+        "timestamp": "22:07:57",
+        "step": "validation",
+        "message": "Bắt đầu kiểm tra rule cấu hình cho domain AgriTrace AI - EUDR Traceability Copilot."
+      },
+      {
+        "timestamp": "22:07:57",
+        "step": "validation",
+        "message": "Kiểm tra hoàn tất. Lỗi: 1, cảnh báo: 2."
+      },
+      {
+        "timestamp": "22:08:22",
+        "step": "extraction",
+        "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+      },
+      {
+        "timestamp": "22:08:27",
+        "step": "extraction",
+        "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: Phân tích lô cà phê CF-2026-001 - HTX Ea Kmat."
+      },
+      {
+        "timestamp": "22:08:27",
+        "step": "validation",
+        "message": "Bắt đầu kiểm tra rule cấu hình cho domain AgriTrace AI - EUDR Traceability Copilot."
+      },
+      {
+        "timestamp": "22:08:27",
+        "step": "validation",
+        "message": "Kiểm tra hoàn tất. Lỗi: 1, cảnh báo: 2."
+      },
+      {
+        "timestamp": "22:08:27",
+        "step": "human_review",
+        "message": "Người phụ trách đã duyệt case."
+      },
+      {
+        "timestamp": "22:08:27",
+        "step": "extraction",
+        "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+      },
+      {
+        "timestamp": "22:08:32",
+        "step": "extraction",
+        "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: Phân tích lô cà phê CF-2026-001 - HTX Ea Kmat."
+      },
+      {
+        "timestamp": "22:08:32",
+        "step": "validation",
+        "message": "Bắt đầu kiểm tra rule cấu hình cho domain AgriTrace AI - EUDR Traceability Copilot."
+      },
+      {
+        "timestamp": "22:08:32",
+        "step": "validation",
+        "message": "Kiểm tra hoàn tất. Lỗi: 1, cảnh báo: 2."
+      },
+      {
+        "timestamp": "22:08:32",
+        "step": "human_review",
+        "message": "Người phụ trách đã duyệt case."
+      }
+    ],
+    "created_at": "2026-06-29T15:07:02.730901+00:00",
+    "updated_at": "2026-06-29T15:08:32.682449+00:00"
+  },
+  "ca94d83c-db00-4c05-87af-c7cf7728e257": {
+    "id": "ca94d83c-db00-4c05-87af-c7cf7728e257",
+    "domain_id": "01-healthcare",
+    "domain_name": "AI Patient Service Copilot",
+    "case_type": "patient_service_request",
+    "title": "Tiếp nhận thông tin bệnh nhân mới",
+    "priority": "normal",
+    "form_text": "",
+    "input_data": {},
+    "extracted_data": {
+      "title": "Tiếp nhận thông tin bệnh nhân mới",
+      "patientAlias": "Chưa rõ",
+      "serviceType": "Chưa xác định",
+      "symptomSummary": "Không có thông tin triệu chứng được cung cấp trong yêu cầu.",
+      "urgencyLevel": "thường",
+      "documentsStatus": "không rõ",
+      "missingDocuments": [],
+      "recommendedAction": "Liên hệ trực tiếp với bệnh nhân để thu thập thông tin chi tiết về triệu chứng, nhu cầu khám chữa bệnh và các hồ sơ y tế liên quan."
+    },
+    "validation_results": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "Hồ sơ y tế chưa đầy đủ hoặc chưa rõ."
+      ],
+      "risk_flags": [
+        {
+          "id": "HEALTH_002",
+          "domain_id": "01-healthcare",
+          "name": "Missing documents",
+          "severity": "medium",
+          "message": "Hồ sơ y tế chưa đầy đủ hoặc chưa rõ.",
+          "suggested_action": "Yêu cầu bổ sung giấy tờ/hồ sơ liên quan trước lịch hẹn."
+        }
+      ],
+      "recommendations": [
+        "Yêu cầu bổ sung giấy tờ/hồ sơ liên quan trước lịch hẹn."
+      ],
+      "rag_reference": "Không tìm thấy chính sách liên quan trực tiếp."
+    },
+    "risk_flags": [
+      {
+        "id": "HEALTH_002",
+        "domain_id": "01-healthcare",
+        "name": "Missing documents",
+        "severity": "medium",
+        "message": "Hồ sơ y tế chưa đầy đủ hoặc chưa rõ.",
+        "suggested_action": "Yêu cầu bổ sung giấy tờ/hồ sơ liên quan trước lịch hẹn."
+      }
+    ],
+    "recommendations": [
+      "Yêu cầu bổ sung giấy tờ/hồ sơ liên quan trước lịch hẹn."
+    ],
+    "human_approval": "rejected",
+    "approval_status": "rejected",
+    "status": "completed",
+    "audit_logs": [
+      {
+        "timestamp": "22:10:14",
+        "step": "extraction",
+        "message": "Bắt đầu trích xuất dữ liệu cho domain AI Patient Service Copilot."
+      },
+      {
+        "timestamp": "22:10:24",
+        "step": "extraction",
+        "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: Tiếp nhận thông tin bệnh nhân mới."
+      },
+      {
+        "timestamp": "22:10:24",
+        "step": "validation",
+        "message": "Bắt đầu kiểm tra rule cấu hình cho domain AI Patient Service Copilot."
+      },
+      {
+        "timestamp": "22:10:24",
+        "step": "validation",
+        "message": "Kiểm tra hoàn tất. Lỗi: 0, cảnh báo: 1."
+      },
+      {
+        "timestamp": "22:47:46",
+        "step": "extraction",
+        "message": "Bắt đầu trích xuất dữ liệu cho domain AI Patient Service Copilot."
+      },
+      {
+        "timestamp": "22:47:52",
+        "step": "extraction",
+        "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: Tiếp nhận thông tin bệnh nhân mới."
+      },
+      {
+        "timestamp": "22:47:52",
+        "step": "validation",
+        "message": "Bắt đầu kiểm tra rule cấu hình cho domain AI Patient Service Copilot."
+      },
+      {
+        "timestamp": "22:47:52",
+        "step": "validation",
+        "message": "Kiểm tra hoàn tất. Lỗi: 0, cảnh báo: 1, readiness: 88%."
+      },
+      {
+        "timestamp": "22:47:52",
+        "step": "human_review",
+        "message": "Người phụ trách đã từ chối case."
+      }
+    ],
+    "created_at": "2026-06-29T15:10:14.695455+00:00",
+    "updated_at": "2026-06-29T15:47:52.695140+00:00"
+  },
+  "c7508f22-1d21-401d-bb1c-eee13c32c1e9": {
+    "id": "c7508f22-1d21-401d-bb1c-eee13c32c1e9",
+    "domain_id": "07-agriculture-eudr",
+    "domain_name": "AgriTrace AI - EUDR Traceability Copilot",
+    "case_type": "eudr_traceability_case",
+    "title": "Lô cà phê CF-2026-001 - HTX Ea Kmat",
+    "priority": "normal",
+    "form_text": "Lô cà phê CF-2026-001 của HTX Ea Kmat gồm 42 nông hộ, 55 vùng trồng, tổng diện tích 86 ha, khối lượng 128000 kg. Có GeoJSON vùng trồng và phiếu cân, nhưng 3 hộ thiếu giấy tờ đất.",
+    "input_data": {
+      "commodity": "coffee",
+      "lotCode": "123",
+      "supplierName": "123",
+      "totalWeightKg": 123
+    },
+    "extracted_data": {
+      "title": "Lô cà phê CF-2026-001 - HTX Ea Kmat",
+      "commodity": "coffee",
+      "lotCode": "CF-2026-001",
+      "supplierName": "HTX Ea Kmat",
+      "farmersCount": 42,
+      "plotsCount": 55,
+      "totalAreaHa": 86,
+      "totalWeightKg": 128000,
+      "yieldPerHa": 1488.37,
+      "farmPlots": [],
+      "landDocumentStatus": "partial",
+      "missingDocuments": [
+        "Giấy tờ đất của 3 hộ"
+      ]
+    },
+    "validation_results": {
+      "is_valid": false,
+      "errors": [
+        "Một hoặc nhiều vùng trồng thiếu tọa độ/polygon."
+      ],
+      "warnings": [
+        "Hồ sơ vùng trồng thiếu tài liệu pháp lý sử dụng đất.",
+        "Sản lượng trên mỗi hecta vượt ngưỡng tham chiếu, cần kiểm tra lại."
+      ],
+      "risk_flags": [
+        {
+          "id": "EUDR_001",
+          "domain_id": "07-agriculture-eudr",
+          "name": "Missing farm plot geolocation",
+          "severity": "high",
+          "message": "Một hoặc nhiều vùng trồng thiếu tọa độ/polygon.",
+          "suggested_action": "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS."
+        },
+        {
+          "id": "EUDR_002",
+          "domain_id": "07-agriculture-eudr",
+          "name": "Missing land document",
+          "severity": "medium",
+          "message": "Hồ sơ vùng trồng thiếu tài liệu pháp lý sử dụng đất.",
+          "suggested_action": "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp."
+        },
+        {
+          "id": "EUDR_003",
+          "domain_id": "07-agriculture-eudr",
+          "name": "Abnormal production volume",
+          "severity": "medium",
+          "message": "Sản lượng trên mỗi hecta vượt ngưỡng tham chiếu, cần kiểm tra lại.",
+          "suggested_action": "Đối chiếu phiếu cân, diện tích vùng trồng và sản lượng thực tế."
+        }
+      ],
+      "recommendations": [
+        "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS.",
+        "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp.",
+        "Đối chiếu phiếu cân, diện tích vùng trồng và sản lượng thực tế."
+      ],
+      "readiness_score": 54,
+      "readiness_status": "blocked",
+      "severity_counts": {
+        "critical": 0,
+        "high": 1,
+        "medium": 2,
+        "low": 0
+      },
+      "total_penalty": 46,
+      "rag_reference": "Không tìm thấy chính sách liên quan trực tiếp.",
+      "rag_sources": []
+    },
+    "risk_flags": [
+      {
+        "id": "EUDR_001",
+        "domain_id": "07-agriculture-eudr",
+        "name": "Missing farm plot geolocation",
+        "severity": "high",
+        "message": "Một hoặc nhiều vùng trồng thiếu tọa độ/polygon.",
+        "suggested_action": "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS."
+      },
+      {
+        "id": "EUDR_002",
+        "domain_id": "07-agriculture-eudr",
+        "name": "Missing land document",
+        "severity": "medium",
+        "message": "Hồ sơ vùng trồng thiếu tài liệu pháp lý sử dụng đất.",
+        "suggested_action": "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp."
+      },
+      {
+        "id": "EUDR_003",
+        "domain_id": "07-agriculture-eudr",
+        "name": "Abnormal production volume",
+        "severity": "medium",
+        "message": "Sản lượng trên mỗi hecta vượt ngưỡng tham chiếu, cần kiểm tra lại.",
+        "suggested_action": "Đối chiếu phiếu cân, diện tích vùng trồng và sản lượng thực tế."
+      }
+    ],
+    "recommendations": [
+      "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS.",
+      "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp.",
+      "Đối chiếu phiếu cân, diện tích vùng trồng và sản lượng thực tế."
+    ],
+    "human_approval": "rejected",
+    "approval_status": "rejected",
+    "status": "completed",
+    "audit_logs": [
+      {
+        "timestamp": "23:18:46",
+        "step": "extraction",
+        "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+      },
+      {
+        "timestamp": "23:19:15",
+        "step": "extraction",
+        "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: Lô cà phê CF-2026-001 - HTX Ea Kmat."
+      },
+      {
+        "timestamp": "23:19:15",
+        "step": "validation",
+        "message": "Bắt đầu kiểm tra rule cấu hình cho domain AgriTrace AI - EUDR Traceability Copilot."
+      },
+      {
+        "timestamp": "23:19:15",
+        "step": "validation",
+        "message": "Kiểm tra hoàn tất. Lỗi: 1, cảnh báo: 2, readiness: 54%."
+      },
+      {
+        "timestamp": "23:20:42",
+        "step": "extraction",
+        "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+      },
+      {
+        "timestamp": "23:21:00",
+        "step": "extraction",
+        "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: Lô cà phê CF-2026-001 - HTX Ea Kmat."
+      },
+      {
+        "timestamp": "23:21:00",
+        "step": "validation",
+        "message": "Bắt đầu kiểm tra rule cấu hình cho domain AgriTrace AI - EUDR Traceability Copilot."
+      },
+      {
+        "timestamp": "23:21:00",
+        "step": "validation",
+        "message": "Kiểm tra hoàn tất. Lỗi: 1, cảnh báo: 2, readiness: 54%."
+      },
+      {
+        "timestamp": "23:21:00",
+        "step": "human_review",
+        "message": "Người phụ trách đã từ chối case."
+      }
+    ],
+    "created_at": "2026-06-29T16:18:46.774068+00:00",
+    "updated_at": "2026-06-29T16:21:00.924730+00:00"
+  },
+  "7ee33d0d-6098-45e5-80f4-c3151519ee88": {
+    "id": "7ee33d0d-6098-45e5-80f4-c3151519ee88",
+    "domain_id": "02-education",
+    "domain_name": "AI Learning Path Advisor",
+    "case_type": "learning_path_case",
+    "title": "Lộ trình học IELTS",
+    "priority": "normal",
+    "form_text": "TÔi muốn học tốt Ielts",
+    "input_data": {
+      "learnerAlias": "1",
+      "learningGoal": "5.0",
+      "currentLevel": "cơ bản",
+      "weeklyHours": 7,
+      "targetDate": "2026-07-01"
+    },
+    "extracted_data": {
+      "title": "Lộ trình học IELTS",
+      "learnerAlias": "1",
+      "learningGoal": "IELTS 5.0",
+      "currentLevel": "cơ bản",
+      "weeklyHours": 7.0,
+      "skillGaps": [],
+      "recommendedCourses": [],
+      "advisorReviewNeeded": false,
+      "targetDate": "2026-07-01"
+    },
+    "validation_results": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [],
+      "risk_flags": [],
+      "recommendations": [],
+      "readiness_score": 100,
+      "readiness_status": "ready",
+      "severity_counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "total_penalty": 0,
+      "rag_reference": "Không tìm thấy chính sách liên quan trực tiếp.",
+      "rag_sources": []
+    },
+    "risk_flags": [],
+    "recommendations": [],
+    "human_approval": "pending",
+    "approval_status": "pending",
+    "status": "pending_approval",
+    "audit_logs": [
+      {
+        "timestamp": "23:16:51",
+        "step": "extraction",
+        "message": "Bắt đầu trích xuất dữ liệu cho domain AI Learning Path Advisor."
+      },
+      {
+        "timestamp": "23:16:51",
+        "step": "ner_extraction",
+        "message": "NER trích xuất 1 entities: ['DATE']"
+      },
+      {
+        "timestamp": "23:17:08",
+        "step": "extraction",
+        "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: Lộ trình học IELTS.",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "duration_ms": 17171
+      },
+      {
+        "timestamp": "23:17:08",
+        "step": "validation",
+        "message": "Bắt đầu kiểm tra rule cấu hình cho domain AI Learning Path Advisor."
+      },
+      {
+        "timestamp": "23:17:08",
+        "step": "validation",
+        "message": "Kiểm tra hoàn tất. Lỗi: 0, cảnh báo: 0, readiness: 100%."
+      }
+    ],
+    "created_at": "2026-06-30T16:16:51.020008+00:00",
+    "updated_at": "2026-06-30T16:16:51.020008+00:00"
+  }
+}

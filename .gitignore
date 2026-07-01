@@ -1,0 +1,5 @@
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.chroma_db_prod/

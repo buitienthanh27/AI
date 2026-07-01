@@ -1,0 +1,14 @@
+{
+  "title": "EducationLearningPathCase",
+  "description": "Schema trích xuất cho tư vấn lộ trình học.",
+  "fields": [
+    { "name": "title", "type": "string", "description": "Tiêu đề case." },
+    { "name": "learnerAlias", "type": "string", "description": "Mã hoặc biệt danh người học." },
+    { "name": "learningGoal", "type": "string", "description": "Mục tiêu học tập." },
+    { "name": "currentLevel", "type": "string", "description": "Trình độ hiện tại." },
+    { "name": "weeklyHours", "type": "number", "default": 0, "description": "Số giờ học mỗi tuần." },
+    { "name": "skillGaps", "type": "array_string", "default": [], "description": "Các kỹ năng còn thiếu." },
+    { "name": "recommendedCourses", "type": "array_string", "default": [], "description": "Khóa học gợi ý." },
+    { "name": "advisorReviewNeeded", "type": "boolean", "default": false, "description": "Có cần cố vấn duyệt không." }
+  ]
+}

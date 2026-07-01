@@ -1,0 +1,49 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "plotId": "PLOT-CF-001",
+        "farmerId": "FARMER-001",
+        "commodity": "coffee",
+        "areaHa": 1.8,
+        "documentStatus": "available"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [108.0371, 12.6921],
+            [108.0391, 12.6921],
+            [108.0391, 12.6941],
+            [108.0371, 12.6941],
+            [108.0371, 12.6921]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plotId": "PLOT-CF-002",
+        "farmerId": "FARMER-002",
+        "commodity": "coffee",
+        "areaHa": 2.3,
+        "documentStatus": "missing"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [108.0412, 12.6904],
+            [108.0434, 12.6904],
+            [108.0434, 12.6927],
+            [108.0412, 12.6927],
+            [108.0412, 12.6904]
+          ]
+        ]
+      }
+    }
+  ]
+}

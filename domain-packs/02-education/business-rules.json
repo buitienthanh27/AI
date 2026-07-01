@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "id": "EDU_001",
+      "name": "Missing learning goal",
+      "severity": "high",
+      "condition": { "field": "learningGoal", "operator": "is_empty" },
+      "message": "Thiếu mục tiêu học tập rõ ràng.",
+      "suggestedAction": "Yêu cầu người học mô tả mục tiêu đầu ra mong muốn."
+    },
+    {
+      "id": "EDU_002",
+      "name": "Low weekly study time",
+      "severity": "medium",
+      "condition": { "field": "weeklyHours", "operator": "<", "value": 3 },
+      "message": "Thời lượng học mỗi tuần quá thấp so với lộ trình cá nhân hóa.",
+      "suggestedAction": "Đề xuất lộ trình chậm hơn hoặc tăng số giờ học mỗi tuần."
+    },
+    {
+      "id": "EDU_003",
+      "name": "Advisor review required",
+      "severity": "medium",
+      "condition": { "field": "advisorReviewNeeded", "operator": "==", "value": true },
+      "message": "Case cần cố vấn học tập rà soát.",
+      "suggestedAction": "Chuyển kế hoạch cho cố vấn duyệt trước khi gửi người học."
+    }
+  ]
+}

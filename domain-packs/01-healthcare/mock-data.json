@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {
+      "title": "Yêu cầu tái khám thiếu hồ sơ",
+      "inputText": "Bệnh nhân mã BN-204 cần tái khám tim mạch vào tuần tới, đã có giấy hẹn cũ nhưng thiếu kết quả xét nghiệm gần nhất.",
+      "expectedRisk": "missing_data"
+    },
+    {
+      "title": "Yêu cầu xét nghiệm thường quy",
+      "inputText": "Bệnh nhân mã BN-118 muốn đặt lịch xét nghiệm máu tổng quát, hồ sơ đăng ký đầy đủ, ưu tiên ngày thứ Sáu.",
+      "expectedRisk": "valid"
+    },
+    {
+      "title": "Case cần ưu tiên",
+      "inputText": "Bệnh nhân mã BN-337 mô tả đau ngực dữ dội và khó thở, chưa rõ hồ sơ, cần được hướng dẫn tiếp nhận khẩn.",
+      "expectedRisk": "human_review"
+    }
+  ]
+}

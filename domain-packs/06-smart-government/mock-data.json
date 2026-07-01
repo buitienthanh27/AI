@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {
+      "title": "Hồ sơ đăng ký kinh doanh thiếu giấy tờ",
+      "inputText": "Hồ sơ HS-102 đăng ký kinh doanh hộ cá thể, người nộp mã CD-204 đã có đơn đăng ký và CCCD photo, thiếu giấy xác nhận địa điểm.",
+      "expectedRisk": "missing_data"
+    },
+    {
+      "title": "Hồ sơ cấp phép xây dựng cần rà soát",
+      "inputText": "Hồ sơ HS-221 xin cấp phép xây dựng, đã nộp bản vẽ và giấy chứng nhận đất nhưng thông tin diện tích có mâu thuẫn.",
+      "expectedRisk": "human_review"
+    },
+    {
+      "title": "Hồ sơ xác nhận cư trú đầy đủ",
+      "inputText": "Hồ sơ HS-044 xác nhận cư trú, người nộp mã CD-118 đã nộp tờ khai và giấy tờ tùy thân đầy đủ.",
+      "expectedRisk": "valid"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "domainId": "07-agriculture-eudr",
+  "name": "Agriculture/EUDR",
+  "displayName": "AgriTrace AI - EUDR Traceability Copilot",
+  "caseTypes": ["eudr_traceability_case"],
+  "defaultCaseType": "eudr_traceability_case",
+  "description": "AI-native workflow for coffee and rubber traceability, EUDR risk checks, evidence packs, and QR buyer views.",
+  "primaryUser": "Compliance officer at an exporter or cooperative",
+  "formTemplatePath": "form-template.json",
+  "extractionSchemaPath": "extraction-schema.json",
+  "businessRulesPath": "business-rules.json",
+  "promptPath": "prompts.md",
+  "reportTemplatePath": "evidence-pack-template.md",
+  "assetPaths": {
+    "geojson": "farm-plots.geojson",
+    "traceability": "lot-traceability.json",
+    "evidenceTemplate": "evidence-pack-template.md",
+    "qrTemplate": "qr-public-view.md"
+  }
+}

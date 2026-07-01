@@ -1,0 +1,18 @@
+{
+  "07-agriculture-eudr": {
+    "system_prompt": "Không tự suy diễn",
+    "business_rules": {
+      "rules": []
+    },
+    "notes": "",
+    "updated_at": "2026-06-29T16:18:22.254144+00:00"
+  },
+  "02-education": {
+    "system_prompt": "Không tự suy diễn ",
+    "business_rules": {
+      "rules": []
+    },
+    "notes": "",
+    "updated_at": "2026-06-30T16:16:09.478258+00:00"
+  }
+}

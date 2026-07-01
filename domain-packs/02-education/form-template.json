@@ -1,0 +1,12 @@
+{
+  "domainId": "02-education",
+  "caseType": "learning_path_case",
+  "title": "Yêu cầu tư vấn lộ trình học",
+  "fields": [
+    { "name": "learnerAlias", "label": "Mã/biệt danh người học", "type": "text", "required": true },
+    { "name": "learningGoal", "label": "Mục tiêu học tập", "type": "textarea", "required": true },
+    { "name": "currentLevel", "label": "Trình độ hiện tại", "type": "select", "options": ["mới bắt đầu", "cơ bản", "trung cấp", "nâng cao"], "required": true },
+    { "name": "weeklyHours", "label": "Số giờ học mỗi tuần", "type": "number", "required": true },
+    { "name": "targetDate", "label": "Thời hạn mục tiêu", "type": "date", "required": false }
+  ]
+}

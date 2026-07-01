@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "id": "GOV_001",
+      "name": "Missing service name",
+      "severity": "high",
+      "condition": { "field": "serviceName", "operator": "is_empty" },
+      "message": "Hồ sơ thiếu tên thủ tục dịch vụ công.",
+      "suggestedAction": "Yêu cầu chọn đúng thủ tục trước khi kiểm tra hồ sơ."
+    },
+    {
+      "id": "GOV_002",
+      "name": "Missing documents",
+      "severity": "medium",
+      "condition": { "field": "missingDocuments", "operator": "is_not_empty" },
+      "message": "Hồ sơ còn thiếu giấy tờ.",
+      "suggestedAction": "Tạo danh sách giấy tờ cần bổ sung cho người nộp."
+    },
+    {
+      "id": "GOV_003",
+      "name": "Dossier needs review",
+      "severity": "medium",
+      "condition": { "field": "dossierStatus", "operator": "==", "value": "cần rà soát" },
+      "message": "Hồ sơ cần cán bộ rà soát thủ công.",
+      "suggestedAction": "Chuyển hồ sơ cho cán bộ phụ trách trước khi tiếp nhận."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "domainId": "05-sme-productivity",
+  "caseType": "recruitment_request",
+  "title": "SME Recruitment Request",
+  "fields": [
+    {
+      "name": "position",
+      "label": "Vị trí tuyển dụng",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "department",
+      "label": "Phòng ban",
+      "type": "select",
+      "options": ["Sales", "Marketing", "Engineering", "Operations", "HR", "Finance"],
+      "required": true
+    },
+    {
+      "name": "headcount",
+      "label": "Số lượng",
+      "type": "number",
+      "required": true
+    },
+    {
+      "name": "reason",
+      "label": "Lý do tuyển dụng",
+      "type": "textarea",
+      "required": true
+    },
+    {
+      "name": "salaryRange",
+      "label": "Khoảng lương",
+      "type": "text",
+      "required": false
+    },
+    {
+      "name": "budgetApproval",
+      "label": "Xác nhận ngân sách",
+      "type": "text",
+      "required": false
+    },
+    {
+      "name": "startDate",
+      "label": "Ngày bắt đầu dự kiến",
+      "type": "date",
+      "required": false
+    }
+  ]
+}

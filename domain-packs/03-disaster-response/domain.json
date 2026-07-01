@@ -1,0 +1,15 @@
+{
+  "domainId": "03-disaster-response",
+  "name": "Phòng Chống Thiên Tai",
+  "displayName": "AI Disaster Response Coordinator",
+  "caseTypes": ["incident_response_case"],
+  "defaultCaseType": "incident_response_case",
+  "description": "Tiếp nhận báo cáo thiên tai, phân loại mức khẩn cấp, gợi ý nguồn lực và hỗ trợ điều phối phản ứng.",
+  "primaryUser": "Cán bộ điều phối phòng chống thiên tai",
+  "formTemplatePath": "form-template.json",
+  "extractionSchemaPath": "extraction-schema.json",
+  "businessRulesPath": "business-rules.json",
+  "promptPath": "prompts.md",
+  "reportTemplatePath": "report-template.md",
+  "assetPaths": {}
+}

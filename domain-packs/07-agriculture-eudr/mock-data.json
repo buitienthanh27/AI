@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {
+      "title": "Coffee export lot CF-2026-001",
+      "inputText": "Lô cà phê CF-2026-001 của HTX Ea Kmat gồm 42 nông hộ, 55 vùng trồng, tổng diện tích 86 ha, khối lượng 128000 kg. Có GeoJSON vùng trồng và phiếu cân, nhưng 3 hộ thiếu giấy tờ đất.",
+      "expectedRisk": "medium"
+    },
+    {
+      "title": "Rubber lot RB-2026-014 missing polygons",
+      "inputText": "Lô cao su RB-2026-014 của Đại lý Phước Hòa gồm 18 nông hộ, 21 vùng trồng, tổng diện tích 44 ha, khối lượng 95000 kg. Chưa có file polygon đầy đủ.",
+      "expectedRisk": "high"
+    }
+  ]
+}

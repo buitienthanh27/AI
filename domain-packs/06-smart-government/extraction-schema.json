@@ -1,0 +1,14 @@
+{
+  "title": "PublicServiceDossierCase",
+  "description": "Schema trích xuất cho hồ sơ dịch vụ công.",
+  "fields": [
+    { "name": "title", "type": "string", "description": "Tiêu đề case." },
+    { "name": "dossierCode", "type": "string", "description": "Mã hồ sơ." },
+    { "name": "serviceName", "type": "string", "description": "Tên thủ tục." },
+    { "name": "citizenAlias", "type": "string", "description": "Mã hoặc biệt danh người nộp." },
+    { "name": "submittedDocuments", "type": "array_string", "default": [], "description": "Giấy tờ đã nộp." },
+    { "name": "missingDocuments", "type": "array_string", "default": [], "description": "Giấy tờ còn thiếu." },
+    { "name": "dossierStatus", "type": "string", "description": "Trạng thái: đầy đủ, thiếu, cần rà soát." },
+    { "name": "processingDeadline", "type": "string", "description": "Hạn xử lý nếu có." }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "rules": [
+    {
+      "id": "EUDR_001",
+      "name": "Missing farm plot geolocation",
+      "severity": "high",
+      "condition": {
+        "field": "farmPlots",
+        "operator": "missing_geojson"
+      },
+      "message": "Một hoặc nhiều vùng trồng thiếu tọa độ/polygon.",
+      "suggestedAction": "Yêu cầu đại lý hoặc cán bộ vùng bổ sung dữ liệu GPS."
+    },
+    {
+      "id": "EUDR_002",
+      "name": "Missing land document",
+      "severity": "medium",
+      "condition": {
+        "field": "landDocumentStatus",
+        "operator": "!=",
+        "value": "available"
+      },
+      "message": "Hồ sơ vùng trồng thiếu tài liệu pháp lý sử dụng đất.",
+      "suggestedAction": "Bổ sung giấy tờ, hợp đồng, hoặc xác nhận nguồn gốc hợp pháp."
+    },
+    {
+      "id": "EUDR_003",
+      "name": "Abnormal production volume",
+      "severity": "medium",
+      "condition": {
+        "field": "yieldPerHa",
+        "operator": ">",
+        "value": 5
+      },
+      "message": "Sản lượng trên mỗi hecta vượt ngưỡng tham chiếu, cần kiểm tra lại.",
+      "suggestedAction": "Đối chiếu phiếu cân, diện tích vùng trồng và sản lượng thực tế."
+    }
+  ]
+}

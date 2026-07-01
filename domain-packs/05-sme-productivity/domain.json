@@ -1,0 +1,15 @@
+{
+  "domainId": "05-sme-productivity",
+  "name": "SME Productivity",
+  "displayName": "SME HR Request Copilot",
+  "caseTypes": ["recruitment_request"],
+  "defaultCaseType": "recruitment_request",
+  "description": "AI-native workflow for SME recruitment intake, validation, approval, and HRM handoff.",
+  "primaryUser": "Operations manager or HR coordinator",
+  "formTemplatePath": "form-template.json",
+  "extractionSchemaPath": "extraction-schema.json",
+  "businessRulesPath": "business-rules.json",
+  "promptPath": "prompts.md",
+  "reportTemplatePath": "report-template.md",
+  "assetPaths": {}
+}

@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {
+      "title": "Tự động hóa kiểm tra hồ sơ nội bộ",
+      "inputText": "Ý tưởng tạo AI copilot đọc hồ sơ nội bộ, phát hiện thiếu biểu mẫu và gợi ý bước duyệt. MVP trong 6 tuần, tác động giảm thời gian xử lý.",
+      "expectedRisk": "valid"
+    },
+    {
+      "title": "Ý tưởng thiếu problem statement",
+      "inputText": "Muốn làm một app AI thật hay cho công ty, có thể dùng chatbot và dashboard nhưng chưa rõ giải quyết vấn đề nào.",
+      "expectedRisk": "missing_data"
+    },
+    {
+      "title": "MVP quá dài",
+      "inputText": "Đề xuất xây nền tảng đổi mới toàn công ty, tích hợp ERP, CRM, HRM trong 20 tuần.",
+      "expectedRisk": "medium"
+    }
+  ]
+}

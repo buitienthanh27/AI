@@ -1,0 +1,53 @@
+{
+  "title": "SMERecruitmentRequest",
+  "description": "Structured extraction schema for SME recruitment requests.",
+  "fields": [
+    {
+      "name": "title",
+      "type": "string",
+      "description": "Short case title."
+    },
+    {
+      "name": "position",
+      "type": "string",
+      "description": "Requested job position."
+    },
+    {
+      "name": "department",
+      "type": "string",
+      "description": "Department requesting the hire."
+    },
+    {
+      "name": "headcount",
+      "type": "integer",
+      "default": 1,
+      "description": "Number of people requested."
+    },
+    {
+      "name": "reason",
+      "type": "string",
+      "description": "Business reason for hiring."
+    },
+    {
+      "name": "salaryRange",
+      "type": "string",
+      "description": "Proposed salary range."
+    },
+    {
+      "name": "skillsRequired",
+      "type": "array_string",
+      "default": [],
+      "description": "Required skills."
+    },
+    {
+      "name": "startDate",
+      "type": "string",
+      "description": "Expected start date in YYYY-MM-DD when available."
+    },
+    {
+      "name": "budgetApproval",
+      "type": "string",
+      "description": "Budget approval reference or note when present."
+    }
+  ]
+}

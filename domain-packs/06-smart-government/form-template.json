@@ -1,0 +1,12 @@
+{
+  "domainId": "06-smart-government",
+  "caseType": "public_service_dossier",
+  "title": "Hồ sơ dịch vụ công",
+  "fields": [
+    { "name": "dossierCode", "label": "Mã hồ sơ", "type": "text", "required": true },
+    { "name": "serviceName", "label": "Tên thủ tục", "type": "text", "required": true },
+    { "name": "citizenAlias", "label": "Mã/biệt danh người nộp", "type": "text", "required": true },
+    { "name": "submittedDocuments", "label": "Giấy tờ đã nộp", "type": "textarea", "required": false },
+    { "name": "processingDeadline", "label": "Hạn xử lý", "type": "date", "required": false }
+  ]
+}

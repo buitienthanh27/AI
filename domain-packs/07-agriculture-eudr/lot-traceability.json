@@ -1,0 +1,15 @@
+{
+  "lots": [
+    {
+      "lotCode": "CF-2026-001",
+      "commodity": "coffee",
+      "supplierName": "HTX Ea Kmat",
+      "farmersCount": 42,
+      "plotsCount": 55,
+      "totalAreaHa": 86,
+      "totalWeightKg": 128000,
+      "shipmentCode": "SHP-EU-001",
+      "readiness": "needs_update"
+    }
+  ]
+}

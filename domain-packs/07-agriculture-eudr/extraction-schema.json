@@ -1,0 +1,73 @@
+{
+  "title": "EUDRTraceabilityCase",
+  "description": "Structured extraction schema for coffee and rubber traceability cases.",
+  "fields": [
+    {
+      "name": "title",
+      "type": "string",
+      "description": "Short case title."
+    },
+    {
+      "name": "commodity",
+      "type": "string",
+      "description": "Commodity: coffee or rubber."
+    },
+    {
+      "name": "lotCode",
+      "type": "string",
+      "description": "Lot code."
+    },
+    {
+      "name": "supplierName",
+      "type": "string",
+      "description": "Supplier, agent, or cooperative name."
+    },
+    {
+      "name": "farmersCount",
+      "type": "integer",
+      "default": 0,
+      "description": "Number of farmers in the lot."
+    },
+    {
+      "name": "plotsCount",
+      "type": "integer",
+      "default": 0,
+      "description": "Number of farm plots."
+    },
+    {
+      "name": "totalAreaHa",
+      "type": "number",
+      "default": 0,
+      "description": "Total planted area in hectares."
+    },
+    {
+      "name": "totalWeightKg",
+      "type": "number",
+      "default": 0,
+      "description": "Total lot weight in kilograms."
+    },
+    {
+      "name": "yieldPerHa",
+      "type": "number",
+      "default": 0,
+      "description": "Yield per hectare."
+    },
+    {
+      "name": "farmPlots",
+      "type": "array_object",
+      "default": [],
+      "description": "Farm plot records or GeoJSON feature summaries."
+    },
+    {
+      "name": "landDocumentStatus",
+      "type": "string",
+      "description": "Land document status: available, missing, partial, unknown."
+    },
+    {
+      "name": "missingDocuments",
+      "type": "array_string",
+      "default": [],
+      "description": "Missing evidence documents."
+    }
+  ]
+}
