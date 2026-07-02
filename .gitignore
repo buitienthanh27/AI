@@ -3,3 +3,5 @@ node_modules/
 __pycache__/
 *.pyc
 .chroma_db_prod/
+.venv/
+venv/
