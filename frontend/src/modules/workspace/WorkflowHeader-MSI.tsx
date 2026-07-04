@@ -12,15 +12,15 @@ interface WorkflowHeaderProps {
 
 export function WorkflowHeader({ backendStatus, selectedDomainName }: WorkflowHeaderProps) {
   return (
-    <header className="sticky top-0 z-40 border-b border-zinc-900 bg-zinc-950/75 px-5 py-4 backdrop-blur-xl">
+    <header className="sticky top-0 z-40 border-b border-[var(--app-border-strong)] bg-[var(--app-input)] px-5 py-4 backdrop-blur-xl">
       <div className="mx-auto flex max-w-[1500px] items-center justify-between gap-4">
         <div className="flex items-center gap-4">
-          <div className="rounded-2xl border border-zinc-800 bg-zinc-900/70 p-2.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)]">
+          <div className="rounded-2xl border border-[var(--app-border)] bg-[var(--app-panel-soft)] p-2.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)]">
             <Robot size={24} className="text-teal-400" />
           </div>
           <div>
-            <h1 className="text-lg font-bold tracking-tight text-zinc-100">AI Business Workflow Copilot</h1>
-            <p className="text-[11px] font-medium text-zinc-500">
+            <h1 className="text-lg font-bold tracking-tight text-[var(--app-fg)]">AI Business Workflow Copilot</h1>
+            <p className="text-[11px] font-medium text-[var(--app-muted)]">
               {selectedDomainName || "Customer-configurable AI-native workflow"}
             </p>
           </div>

@@ -1,8 +1,11 @@
 import os
+import logging
 from typing import List, Dict, Any, Optional
 from rag.interfaces.vectorstore import BaseVectorStore
 from rag.interfaces.embedding import BaseEmbeddingProvider
 from rag.models import Chunk
+
+logger = logging.getLogger(__name__)
 
 try:
     import chromadb
@@ -91,7 +94,7 @@ class ChromaVectorStore(BaseVectorStore):
             )
             return True
         except Exception as e:
-            print(f"Error adding chunks to ChromaDB: {e}")
+            logger.error(f"Error adding chunks to ChromaDB: {e}")
             return False
 
     def similarity_search(
@@ -137,5 +140,5 @@ class ChromaVectorStore(BaseVectorStore):
             return chunks
             
         except Exception as e:
-            print(f"Error querying ChromaDB: {e}")
+            logger.error(f"Error querying ChromaDB: {e}")
             return []

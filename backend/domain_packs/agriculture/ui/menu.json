@@ -1,0 +1,6 @@
+{
+  "items": [
+    {"label": "Dashboard", "path": "/dashboard"},
+    {"label": "Farms", "path": "/farms"}
+  ]
+}

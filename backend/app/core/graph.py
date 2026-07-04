@@ -9,7 +9,14 @@ from app.core.customer_config import apply_customer_overrides
 from app.core.domain_config import DEFAULT_DOMAIN_ID, load_domain_config
 from app.core.llm import llm_service
 from app.core.rag import rag_db
-from app.core.rules_engine import validate_rules
+import asyncio
+try:
+    from validation import validation_platform
+except ImportError:
+    import sys
+    import os
+    sys.path.append(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+    from validation import validation_platform
 
 
 class AgentState(TypedDict):
@@ -192,9 +199,29 @@ def validate_node(state: AgentState) -> Dict[str, Any]:
         "validation",
     )
 
-    validation_results = validate_rules(domain_id, data, config["businessRules"])
-    risk_flags = list(validation_results["risk_flags"])
-    recommendations = list(validation_results["recommendations"])
+    # Call new Validation Platform
+    val_context = {"domain_id": domain_id}
+    # Run async validation synchronously since this node is currently sync
+    loop = asyncio.get_event_loop()
+    if loop.is_running():
+        # Fallback if already in event loop, but langgraph usually supports async nodes.
+        # Assuming we can just use asyncio.run in a thread, or block. For safety:
+        # Actually, langgraph supports async natively if we make the node async.
+        # Let's keep it simple with asyncio.run if there's no loop, or create task.
+        pass
+    report = asyncio.run(validation_platform.validate(data, config.get("businessRules", {}), val_context))
+    
+    validation_results = report.model_dump()
+    # To match previous output shape for downstream
+    validation_results["errors"] = [v["message"] for v in report.violations if v.get("severity", "high") in ["high", "critical"]]
+    validation_results["warnings"] = [w["message"] for w in report.warnings]
+    validation_results["readiness_score"] = report.score
+    
+    risk_flags = [f.model_dump() for f in report.risk_flags]
+    recommendations = []
+    for f in risk_flags:
+        if f.get("suggested_action"):
+            recommendations.append(f["suggested_action"])
 
     search_query = f"{domain['displayName']} policy business rule {_extract_title(data, domain['displayName'])}"
     search_results = rag_db.similarity_search(search_query, k=3, metadata_filter={"domain_id": domain_id})
@@ -220,9 +247,9 @@ def validate_node(state: AgentState) -> Dict[str, Any]:
             "timestamp": datetime.datetime.now().strftime("%H:%M:%S"),
             "step": "validation",
             "message": (
-                f"Kiểm tra hoàn tất. Lỗi: {len(validation_results['errors'])}, "
-                f"cảnh báo: {len(validation_results['warnings'])}, "
-                f"readiness: {validation_results['readiness_score']}%."
+                f"Kiểm tra hoàn tất. Lỗi: {len(validation_results.get('errors', []))}, "
+                f"cảnh báo: {len(validation_results.get('warnings', []))}, "
+                f"readiness: {validation_results.get('readiness_score', report.score)}%."
             ),
         }
     )

@@ -20,3 +20,10 @@ class BaseLLMProvider(ABC):
             str: The text response from the LLM.
         """
         pass
+
+    @abstractmethod
+    def generate_stream(self, prompt: str, system_prompt: str = ""):
+        """
+        Sends a prompt to the LLM and yields the generated text chunks.
+        """
+        pass

@@ -1,0 +1,7 @@
+{
+  "type": "form",
+  "title": "New Farm Registration",
+  "fields": [
+    {"name": "farm_name", "type": "string", "required": true}
+  ]
+}

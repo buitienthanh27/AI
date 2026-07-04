@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(if \\(-not \\(Test-Path \"d:\\\\AI\\\\docs\\\\Reports\"\\)\\) { New-Item -ItemType Directory -Path \"d:\\\\AI\\\\docs\\\\Reports\" -Force })",
+      "Bash(wc -l \"C:\\\\Users\\\\maydi\\\\.claude\\\\projects\\\\d--AI\\\\988b0baa-7107-4407-9f3d-bedf1fc0b297.jsonl\")",
+      "Read(//c/Users/maydi/.claude/projects/d--AI/**)",
+      "Bash(grep -n \"cropdoctor\\\\|PROCEED\\\\|triển\\\\|implement\\\\|deploy\\\\|Đang\\\\|dang\\\\|continue\" \"C:\\\\Users\\\\maydi\\\\.claude\\\\projects\\\\d--AI\\\\988b0baa-7107-4407-9f3d-bedf1fc0b297.jsonl\" | head -30)",
+      "Bash(python3 -c ' *)",
+      "Bash(D:/AI/backend/.venv/Scripts/python.exe -m venv .venv)"
+    ]
+  }
+}

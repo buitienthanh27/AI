@@ -38,48 +38,48 @@ export function RagUploadPanel({ uploading, onUpload }: RagUploadPanelProps) {
   };
 
   return (
-    <section className="space-y-5 rounded-[2rem] border border-zinc-900 bg-zinc-950/55 p-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)]">
+    <section className="space-y-5 rounded-[2rem] border border-[var(--app-border-strong)] bg-[var(--app-input)] p-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)]">
       <div>
         <div className="flex items-center gap-2">
           <Database size={17} className="text-teal-400" />
-          <h2 className="text-[11px] font-bold uppercase tracking-widest text-zinc-400">Knowledge Base / RAG</h2>
+          <h2 className="text-[11px] font-bold uppercase tracking-widest text-[var(--app-muted)]">Knowledge Base / RAG</h2>
         </div>
-        <p className="mt-2 max-w-[62ch] text-xs leading-relaxed text-zinc-500">
+        <p className="mt-2 max-w-[62ch] text-xs leading-relaxed text-[var(--app-muted)]">
           Dán policy, SOP, checklist hoặc quy định của khách hàng. Tài liệu được gắn với domain hiện tại để retrieval không bị trộn ngữ cảnh.
         </p>
       </div>
 
       <label className="block space-y-2">
-        <span className="block text-[10px] font-bold uppercase tracking-wider text-zinc-500">Tên nguồn</span>
+        <span className="block text-[10px] font-bold uppercase tracking-wider text-[var(--app-muted)]">Tên nguồn</span>
         <input
           value={sourceName}
           onChange={(event) => setSourceName(event.target.value)}
-          className="w-full rounded-xl border border-zinc-900 bg-zinc-950 px-3 py-2.5 text-xs text-zinc-200 outline-none placeholder:text-zinc-700 focus:border-teal-500/50"
+          className="w-full rounded-xl border border-[var(--app-border-strong)] bg-[var(--app-input)] px-3 py-2.5 text-xs text-[var(--app-fg)] outline-none placeholder:text-[var(--app-subtle)] focus:border-teal-500/50"
           placeholder="Ví dụ: EUDR Checklist 2026"
         />
       </label>
 
       <label className="block space-y-2">
-        <span className="block text-[10px] font-bold uppercase tracking-wider text-zinc-500">Nội dung tài liệu</span>
+        <span className="block text-[10px] font-bold uppercase tracking-wider text-[var(--app-muted)]">Nội dung tài liệu</span>
         <textarea
           value={text}
           onChange={(event) => setText(event.target.value)}
           rows={14}
-          className="w-full resize-none rounded-xl border border-zinc-900 bg-zinc-950 px-3 py-2.5 text-xs leading-relaxed text-zinc-200 outline-none placeholder:text-zinc-700 focus:border-teal-500/50"
+          className="w-full resize-none rounded-xl border border-[var(--app-border-strong)] bg-[var(--app-input)] px-3 py-2.5 text-xs leading-relaxed text-[var(--app-fg)] outline-none placeholder:text-[var(--app-subtle)] focus:border-teal-500/50"
           placeholder="Dán nội dung tài liệu khách hàng vào đây."
         />
       </label>
 
       <label className="block space-y-2">
-        <span className="block text-[10px] font-bold uppercase tracking-wider text-zinc-500">File tài liệu</span>
+        <span className="block text-[10px] font-bold uppercase tracking-wider text-[var(--app-muted)]">File tài liệu</span>
         <input
           key={fileInputKey}
           type="file"
           accept=".txt,.md,.json,.geojson,.csv,.xlsx,.pdf,.png,.jpg,.jpeg,text/plain,text/markdown,application/json,application/pdf,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,image/png,image/jpeg"
           onChange={(event) => setFile(event.target.files?.[0] ?? null)}
-          className="w-full rounded-xl border border-zinc-900 bg-zinc-950 px-3 py-2.5 text-xs text-zinc-400 file:mr-3 file:rounded-lg file:border-0 file:bg-zinc-800 file:px-3 file:py-1.5 file:text-xs file:font-bold file:text-zinc-200 hover:file:bg-zinc-700"
+          className="w-full rounded-xl border border-[var(--app-border-strong)] bg-[var(--app-input)] px-3 py-2.5 text-xs text-[var(--app-muted)] file:mr-3 file:rounded-lg file:border-0 file:bg-[var(--app-panel)] file:px-3 file:py-1.5 file:text-xs file:font-bold file:text-[var(--app-fg)] hover:file:bg-zinc-700"
         />
-        {file ? <p className="text-[10px] text-zinc-500">{file.name}</p> : null}
+        {file ? <p className="text-[10px] text-[var(--app-muted)]">{file.name}</p> : null}
       </label>
 
       <button

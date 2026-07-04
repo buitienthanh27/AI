@@ -65,13 +65,13 @@ export function ReviewStep({
       {/* LEFT COLUMN: STATIC / STICKY INTAKE & LIST */}
       <div className="flex flex-col gap-8 xl:sticky xl:top-24">
         {/* Case List - Liquid Glass styling */}
-        <SpotlightCard className="rounded-[2.5rem] border border-white/5 bg-zinc-950/40 p-8 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] backdrop-blur-xl">
+        <SpotlightCard className="rounded-[2.5rem] border border-white/5 bg-[var(--app-input)] p-8 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] backdrop-blur-xl">
           <CaseList cases={cases} selectedId={selectedId} onSelect={onSelectCase} onCreateNew={onCreateNew} />
         </SpotlightCard>
 
         {/* Audit Log Timeline (moved to left to keep right clean for AI analysis) */}
         {selectedCase && (
-          <SpotlightCard className="rounded-[2.5rem] border border-white/5 bg-zinc-950/40 p-8 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] backdrop-blur-xl">
+          <SpotlightCard className="rounded-[2.5rem] border border-white/5 bg-[var(--app-input)] p-8 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] backdrop-blur-xl">
              <AuditLogTimeline logs={selectedCase.audit_logs ?? []} />
           </SpotlightCard>
         )}
@@ -96,23 +96,23 @@ export function ReviewStep({
                     <div>
                       <div className="flex items-center gap-3">
                         <FlowArrow size={24} className="text-rose-500" />
-                        <h2 className="text-2xl font-medium tracking-tight text-zinc-100">{selectedCase.title || "Chi tiết case"}</h2>
+                        <h2 className="text-2xl font-medium tracking-tight text-[var(--app-fg)]">{selectedCase.title || "Chi tiết case"}</h2>
                       </div>
-                      <p className="mt-2 text-sm text-zinc-500">{selectedCase.domain_name || selectedCase.domain_id}</p>
+                      <p className="mt-2 text-sm text-[var(--app-muted)]">{selectedCase.domain_name || selectedCase.domain_id}</p>
                     </div>
-                    <span className="rounded-full border border-zinc-800 bg-zinc-900 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-zinc-400">
+                    <span className="rounded-full border border-[var(--app-border)] bg-[var(--app-panel-soft)] px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-[var(--app-muted)]">
                       {selectedCase.status}
                     </span>
                   </div>
 
                   {/* Extracted Data Section */}
                   <div className="mt-8">
-                    <h3 className="text-xs font-bold uppercase tracking-widest text-zinc-500 mb-4">Dữ liệu trích xuất</h3>
+                    <h3 className="text-xs font-bold uppercase tracking-widest text-[var(--app-muted)] mb-4">Dữ liệu trích xuất</h3>
                     <div className="divide-y divide-white/5">
                       {Object.entries(selectedCase.extracted_data ?? {}).map(([key, value]) => (
                         <div key={key} className="grid grid-cols-[140px_1fr] gap-4 py-3">
-                          <span className="font-mono text-xs text-zinc-500">{key}</span>
-                          <span className="text-sm font-medium text-zinc-200">{formatValue(value)}</span>
+                          <span className="font-mono text-xs text-[var(--app-muted)]">{key}</span>
+                          <span className="text-sm font-medium text-[var(--app-fg)]">{formatValue(value)}</span>
                         </div>
                       ))}
                     </div>
@@ -125,7 +125,7 @@ export function ReviewStep({
                 <SpotlightCard className="rounded-[2.5rem] border border-white/10 bg-white/[0.02] p-10 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)] backdrop-blur-2xl">
                   <div className="flex items-center gap-3 mb-6">
                     <Warning size={20} className="text-amber-500" />
-                    <h3 className="text-xs font-bold uppercase tracking-widest text-zinc-400">Validation & RAG</h3>
+                    <h3 className="text-xs font-bold uppercase tracking-widest text-[var(--app-muted)]">Validation & RAG</h3>
                   </div>
                   <ValidationPanel validation={selectedCase.validation_results} />
                 </SpotlightCard>
@@ -135,10 +135,10 @@ export function ReviewStep({
               {selectedCase.recommendations?.length ? (
                 <motion.div variants={itemVariants}>
                   <SpotlightCard className="rounded-[2.5rem] border border-white/10 bg-white/[0.02] p-10 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)] backdrop-blur-2xl">
-                    <span className="block text-xs font-bold uppercase tracking-widest text-zinc-500 mb-5">Đề xuất hành động</span>
+                    <span className="block text-xs font-bold uppercase tracking-widest text-[var(--app-muted)] mb-5">Đề xuất hành động</span>
                     <ul className="space-y-4">
                       {selectedCase.recommendations.map((item, index) => (
-                        <li key={index} className="flex items-start gap-3 text-sm text-zinc-300">
+                        <li key={index} className="flex items-start gap-3 text-sm text-[var(--app-fg)]">
                           <ArrowRight size={16} className="mt-0.5 shrink-0 text-rose-500" />
                           <span className="leading-relaxed">{item}</span>
                         </li>
@@ -166,7 +166,7 @@ export function ReviewStep({
                       <button
                         type="button"
                         onClick={() => onApprove("rejected")}
-                        className="group inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-950 px-6 py-3 text-sm font-semibold text-zinc-400 transition-all hover:border-rose-500/50 hover:text-rose-400 hover:shadow-[0_0_20px_-5px_rgba(244,63,94,0.3)] active:scale-[0.98]"
+                        className="group inline-flex items-center gap-2 rounded-full border border-[var(--app-border)] bg-[var(--app-input)] px-6 py-3 text-sm font-semibold text-[var(--app-muted)] transition-all hover:border-rose-500/50 hover:text-rose-400 hover:shadow-[0_0_20px_-5px_rgba(244,63,94,0.3)] active:scale-[0.98]"
                       >
                         <X size={16} className="transition-transform group-hover:rotate-90" />
                         Từ chối
@@ -181,7 +181,7 @@ export function ReviewStep({
                       </button>
                     </div>
                   ) : (
-                    <div className="flex items-center justify-between text-sm text-zinc-500">
+                    <div className="flex items-center justify-between text-sm text-[var(--app-muted)]">
                       <span className="flex items-center gap-2">
                         <ShieldCheck size={18} className="text-rose-500" />
                         Trạng thái phê duyệt
@@ -201,11 +201,11 @@ export function ReviewStep({
               exit={{ opacity: 0 }}
               className="flex min-h-[60vh] flex-col items-center justify-center rounded-[2.5rem] border border-dashed border-white/10 bg-white/[0.01] p-12 text-center"
             >
-              <div className="mb-6 rounded-full border border-white/5 bg-zinc-900/40 p-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)]">
-                <Folder size={40} className="text-zinc-600" />
+              <div className="mb-6 rounded-full border border-white/5 bg-[var(--app-panel-soft)] p-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)]">
+                <Folder size={40} className="text-[var(--app-subtle)]" />
               </div>
-              <h3 className="text-xl font-medium tracking-tight text-zinc-300">Chưa chọn case nào</h3>
-              <p className="mx-auto mt-4 max-w-[40ch] text-sm leading-relaxed text-zinc-500">
+              <h3 className="text-xl font-medium tracking-tight text-[var(--app-fg)]">Chưa chọn case nào</h3>
+              <p className="mx-auto mt-4 max-w-[40ch] text-sm leading-relaxed text-[var(--app-muted)]">
                 Tạo case mới hoặc chọn một case trong danh sách để xem trích xuất AI, RAG citations, và đánh giá rủi ro.
               </p>
             </motion.div>

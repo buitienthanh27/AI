@@ -101,39 +101,39 @@ function CustomerConfigEditor({
   };
 
   return (
-    <section className="space-y-5 rounded-2xl border border-zinc-900 bg-zinc-950/45 p-5">
+    <section className="space-y-5 rounded-2xl border border-[var(--app-border-strong)] bg-[var(--app-input)] p-5">
       <div className="flex items-start justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
             <GearSix size={16} className="text-teal-400" />
-            <h3 className="text-[10px] font-bold uppercase tracking-widest text-zinc-400">
+            <h3 className="text-[10px] font-bold uppercase tracking-widest text-[var(--app-muted)]">
               Customer Configuration
             </h3>
           </div>
-          <p className="mt-2 text-xs leading-relaxed text-zinc-500">
+          <p className="mt-2 text-xs leading-relaxed text-[var(--app-muted)]">
             Khách hàng tự cấu hình system prompt, rule nghiệp vụ và tài liệu RAG cho domain này.
           </p>
         </div>
-        <span className="rounded-full border border-zinc-800 bg-zinc-950 px-3 py-1 text-[10px] font-mono text-zinc-500">
+        <span className="rounded-full border border-[var(--app-border)] bg-[var(--app-input)] px-3 py-1 text-[10px] font-mono text-[var(--app-muted)]">
           {ruleCount} rules
         </span>
       </div>
 
       <label className="block space-y-2">
-        <span className="block text-[10px] font-bold uppercase tracking-wider text-zinc-500">
+        <span className="block text-[10px] font-bold uppercase tracking-wider text-[var(--app-muted)]">
           System prompt bổ sung
         </span>
         <textarea
           value={systemPrompt}
           onChange={(event) => setSystemPrompt(event.target.value)}
           rows={4}
-          className="w-full resize-none rounded-xl border border-zinc-900 bg-zinc-950 px-3 py-2.5 text-xs leading-relaxed text-zinc-200 outline-none placeholder:text-zinc-700 focus:border-teal-500/50"
+          className="w-full resize-none rounded-xl border border-[var(--app-border-strong)] bg-[var(--app-input)] px-3 py-2.5 text-xs leading-relaxed text-[var(--app-fg)] outline-none placeholder:text-[var(--app-subtle)] focus:border-teal-500/50"
           placeholder="Ví dụ: Ưu tiên phát hiện thiếu hồ sơ, không tự suy diễn dữ liệu, luôn nêu rõ rủi ro cần người duyệt."
         />
       </label>
 
       <label className="block space-y-2">
-        <span className="block text-[10px] font-bold uppercase tracking-wider text-zinc-500">
+        <span className="block text-[10px] font-bold uppercase tracking-wider text-[var(--app-muted)]">
           Business rules JSON
         </span>
         <textarea
@@ -141,18 +141,18 @@ function CustomerConfigEditor({
           onChange={(event) => setRulesText(event.target.value)}
           rows={8}
           spellCheck={false}
-          className="w-full resize-none rounded-xl border border-zinc-900 bg-zinc-950 px-3 py-2.5 font-mono text-[11px] leading-relaxed text-zinc-200 outline-none placeholder:text-zinc-700 focus:border-teal-500/50"
+          className="w-full resize-none rounded-xl border border-[var(--app-border-strong)] bg-[var(--app-input)] px-3 py-2.5 font-mono text-[11px] leading-relaxed text-[var(--app-fg)] outline-none placeholder:text-[var(--app-subtle)] focus:border-teal-500/50"
         />
       </label>
 
       <label className="block space-y-2">
-        <span className="block text-[10px] font-bold uppercase tracking-wider text-zinc-500">
+        <span className="block text-[10px] font-bold uppercase tracking-wider text-[var(--app-muted)]">
           Ghi chú cấu hình
         </span>
         <input
           value={notes}
           onChange={(event) => setNotes(event.target.value)}
-          className="w-full rounded-xl border border-zinc-900 bg-zinc-950 px-3 py-2.5 text-xs text-zinc-200 outline-none placeholder:text-zinc-700 focus:border-teal-500/50"
+          className="w-full rounded-xl border border-[var(--app-border-strong)] bg-[var(--app-input)] px-3 py-2.5 text-xs text-[var(--app-fg)] outline-none placeholder:text-[var(--app-subtle)] focus:border-teal-500/50"
           placeholder="Ví dụ: Bộ rule dùng cho demo khách hàng A"
         />
       </label>
@@ -167,31 +167,31 @@ function CustomerConfigEditor({
         {saving ? "Đang lưu..." : "Lưu cấu hình"}
       </button>
 
-      <div className="space-y-3 border-t border-zinc-900 pt-5">
+      <div className="space-y-3 border-t border-[var(--app-border-strong)] pt-5">
         <div className="flex items-center gap-2">
           <Database size={15} className="text-teal-400" />
-          <h4 className="text-[10px] font-bold uppercase tracking-widest text-zinc-400">
+          <h4 className="text-[10px] font-bold uppercase tracking-widest text-[var(--app-muted)]">
             Nạp tài liệu RAG
           </h4>
         </div>
         <input
           value={sourceName}
           onChange={(event) => setSourceName(event.target.value)}
-          className="w-full rounded-xl border border-zinc-900 bg-zinc-950 px-3 py-2.5 text-xs text-zinc-200 outline-none placeholder:text-zinc-700 focus:border-teal-500/50"
+          className="w-full rounded-xl border border-[var(--app-border-strong)] bg-[var(--app-input)] px-3 py-2.5 text-xs text-[var(--app-fg)] outline-none placeholder:text-[var(--app-subtle)] focus:border-teal-500/50"
           placeholder="Tên nguồn, ví dụ: EUDR Checklist 2026"
         />
         <textarea
           value={ragText}
           onChange={(event) => setRagText(event.target.value)}
           rows={5}
-          className="w-full resize-none rounded-xl border border-zinc-900 bg-zinc-950 px-3 py-2.5 text-xs leading-relaxed text-zinc-200 outline-none placeholder:text-zinc-700 focus:border-teal-500/50"
+          className="w-full resize-none rounded-xl border border-[var(--app-border-strong)] bg-[var(--app-input)] px-3 py-2.5 text-xs leading-relaxed text-[var(--app-fg)] outline-none placeholder:text-[var(--app-subtle)] focus:border-teal-500/50"
           placeholder="Dán quy định, checklist, SOP, policy hoặc tài liệu khách hàng vào đây."
         />
         <button
           type="button"
           onClick={handleUpload}
           disabled={uploading}
-          className="inline-flex items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-950 px-4 py-2.5 text-xs font-bold text-zinc-300 transition-colors hover:border-teal-500/40 hover:text-teal-300 disabled:cursor-not-allowed disabled:opacity-60"
+          className="inline-flex items-center gap-2 rounded-xl border border-[var(--app-border)] bg-[var(--app-input)] px-4 py-2.5 text-xs font-bold text-[var(--app-fg)] transition-colors hover:border-teal-500/40 hover:text-teal-300 disabled:cursor-not-allowed disabled:opacity-60"
         >
           <UploadSimple size={15} />
           {uploading ? "Đang nạp..." : "Nạp vào RAG"}
@@ -224,7 +224,7 @@ export function CustomerConfigPanel({
 }: CustomerConfigPanelProps) {
   if (loading) {
     return (
-      <section className="rounded-2xl border border-zinc-900 bg-zinc-950/50 p-5 text-xs text-zinc-500">
+      <section className="rounded-2xl border border-[var(--app-border-strong)] bg-[var(--app-input)] p-5 text-xs text-[var(--app-muted)]">
         Đang tải cấu hình khách hàng...
       </section>
     );

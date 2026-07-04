@@ -34,15 +34,15 @@ export function IntakeStep({
 }: IntakeStepProps) {
   return (
     <section className="grid gap-6 xl:grid-cols-[0.9fr_1.1fr]">
-      <SpotlightCard className="space-y-6 rounded-[2rem] border border-zinc-800/50 bg-zinc-950/70 p-8 shadow-xl backdrop-blur-xl transition-colors">
-        <div className="flex items-start justify-between gap-4 border-b border-zinc-800/50 pb-6">
+      <SpotlightCard className="space-y-6 rounded-[2rem] border border-[var(--app-border)] bg-[var(--app-input)] p-8 shadow-xl backdrop-blur-xl transition-colors">
+        <div className="flex items-start justify-between gap-4 border-b border-[var(--app-border)] pb-6">
           <div>
-            <h2 className="text-base font-bold text-zinc-100 tracking-tight">Tạo case từ dữ liệu khách hàng</h2>
-            <p className="mt-2 text-xs leading-relaxed text-zinc-400">
+            <h2 className="text-base font-bold text-[var(--app-fg)] tracking-tight">Tạo case từ dữ liệu khách hàng</h2>
+            <p className="mt-2 text-xs leading-relaxed text-[var(--app-muted)]">
               {selectedDomain?.description || "Chọn domain để tải form và rule tương ứng."}
             </p>
           </div>
-          <span className="rounded-full border border-zinc-700/50 bg-zinc-900/50 px-4 py-1.5 text-[10px] font-mono text-zinc-400 uppercase tracking-widest shadow-sm">
+          <span className="rounded-full border border-[var(--app-border)] bg-[var(--app-panel-soft)] px-4 py-1.5 text-[10px] font-mono text-[var(--app-muted)] uppercase tracking-widest shadow-sm">
             {selectedDomainId || "no-domain"}
           </span>
         </div>
@@ -53,7 +53,7 @@ export function IntakeStep({
             value={inputText}
             onChange={(event) => onInputTextChange(event.target.value)}
             rows={9}
-            className="w-full resize-none rounded-xl border border-zinc-800 bg-zinc-950/50 px-4 py-3 text-sm leading-relaxed text-zinc-200 outline-none placeholder:text-zinc-600 focus:border-teal-500/50 focus:ring-1 focus:ring-teal-500/50 transition-all shadow-inner"
+            className="w-full resize-none rounded-xl border border-[var(--app-border)] bg-[var(--app-input)] px-4 py-3 text-sm leading-relaxed text-[var(--app-fg)] outline-none placeholder:text-[var(--app-subtle)] focus:border-teal-500/50 focus:ring-1 focus:ring-teal-500/50 transition-all shadow-inner"
             placeholder="Dán mô tả case, hồ sơ, yêu cầu nghiệp vụ hoặc dữ liệu thô của khách hàng..."
           />
         </label>
@@ -62,7 +62,7 @@ export function IntakeStep({
           <div className="space-y-4 pt-2">
             <div className="flex items-center gap-2">
               <Database size={14} className="text-teal-400" />
-              <span className="text-[10px] font-bold uppercase tracking-widest text-zinc-500">Mock data mẫu</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[var(--app-muted)]">Mock data mẫu</span>
             </div>
             <div className="grid gap-3 md:grid-cols-2">
               {mockCases.map((mock) => (
@@ -70,12 +70,12 @@ export function IntakeStep({
                   key={mock.title}
                   type="button"
                   onClick={() => onInputTextChange(mock.inputText)}
-                  className="rounded-xl border border-zinc-800/80 bg-zinc-900/40 p-4 text-left transition-all hover:border-teal-500/30 hover:bg-teal-500/5 active:scale-[0.98] shadow-sm"
+                  className="rounded-xl border border-[var(--app-border)] bg-[var(--app-panel-soft)] p-4 text-left transition-all hover:border-teal-500/30 hover:bg-teal-500/5 active:scale-[0.98] shadow-sm"
                   whileHover={{ y: -2 }}
                   whileTap={{ scale: 0.98 }}
                 >
-                  <p className="truncate text-xs font-bold text-zinc-200">{mock.title}</p>
-                  <p className="mt-1.5 truncate text-[10px] text-zinc-500 font-medium">{mock.expectedRisk || "Nhấn để điền nhanh"}</p>
+                  <p className="truncate text-xs font-bold text-[var(--app-fg)]">{mock.title}</p>
+                  <p className="mt-1.5 truncate text-[10px] text-[var(--app-muted)] font-medium">{mock.expectedRisk || "Nhấn để điền nhanh"}</p>
                 </motion.button>
               ))}
             </div>
@@ -83,7 +83,7 @@ export function IntakeStep({
         ) : null}
       </SpotlightCard>
 
-      <SpotlightCard className="rounded-[2rem] border border-zinc-800/50 bg-zinc-950/70 p-8 shadow-xl backdrop-blur-xl">
+      <SpotlightCard className="rounded-[2rem] border border-[var(--app-border)] bg-[var(--app-input)] p-8 shadow-xl backdrop-blur-xl">
         <DynamicFormRenderer
           template={formTemplate}
           values={formValues}

@@ -13,7 +13,7 @@ export function ActionLoader({ isLoading, message = "Đang xử lý yêu cầu..
   return (
     <AnimatePresence>
       {isLoading && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-zinc-950/50 p-4 backdrop-blur-[4px]">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[var(--app-input)] p-4 backdrop-blur-[4px]">
           <motion.div
             initial={{ opacity: 0, scale: 0.92, y: 12 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}

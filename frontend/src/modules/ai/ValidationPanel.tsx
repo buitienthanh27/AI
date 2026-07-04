@@ -25,7 +25,9 @@ export function ValidationPanel({ validation }: ValidationPanelProps) {
     return <p className="text-sm app-muted">Chưa có kết quả kiểm tra.</p>;
   }
 
-  const hasIssues = validation.errors.length > 0 || validation.warnings.length > 0;
+  const errors = validation.errors || [];
+  const warnings = validation.warnings || [];
+  const hasIssues = errors.length > 0 || warnings.length > 0;
   const readinessScore = validation.readiness_score ?? (validation.is_valid ? 100 : 0);
   const readinessStatus = validation.readiness_status ?? (validation.is_valid ? "ready" : "needs_review");
 
@@ -58,7 +60,7 @@ export function ValidationPanel({ validation }: ValidationPanelProps) {
         </div>
       </div>
 
-      {validation.errors.map((error, index) => (
+      {errors.map((error, index) => (
         <div
           key={`${error}-${index}`}
           className="flex gap-3 rounded-xl border border-rose-500/20 bg-rose-500/10 p-3.5 text-sm leading-relaxed text-rose-400"
@@ -68,7 +70,7 @@ export function ValidationPanel({ validation }: ValidationPanelProps) {
         </div>
       ))}
 
-      {validation.warnings.map((warning, index) => (
+      {warnings.map((warning, index) => (
         <div
           key={`${warning}-${index}`}
           className="flex gap-3 rounded-xl border border-amber-500/20 bg-amber-500/10 p-3.5 text-sm leading-relaxed text-amber-400"

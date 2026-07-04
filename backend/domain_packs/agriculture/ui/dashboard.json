@@ -1,0 +1,11 @@
+{
+  "type": "dashboard",
+  "title": "Agriculture Dashboard",
+  "widgets": [
+    {
+      "id": "compliance_status",
+      "type": "chart",
+      "dataSource": "eudr_compliance"
+    }
+  ]
+}

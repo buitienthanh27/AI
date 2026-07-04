@@ -1,0 +1,86 @@
+{
+  "capabilities_mapping": {
+    "traceability": [
+      {
+        "id": "traceability-dashboard",
+        "label": "Dashboard",
+        "path": "dashboard",
+        "icon": "SquaresFour",
+        "module": "DashboardAI"
+      },
+      {
+        "id": "traceability-coffee-lots",
+        "label": "Coffee Lots",
+        "path": "lots",
+        "icon": "MapPinLine",
+        "module": "CaseList"
+      }
+    ],
+    "healthcare_core": [
+      {
+        "id": "healthcare-dashboard",
+        "label": "Dashboard",
+        "path": "dashboard",
+        "icon": "Activity",
+        "module": "DashboardAI"
+      },
+      {
+        "id": "healthcare-patients",
+        "label": "Patients",
+        "path": "patients",
+        "icon": "Users",
+        "module": "CaseList"
+      }
+    ],
+    "knowledge": [
+      {
+        "id": "knowledge-center",
+        "label": "Knowledge Center",
+        "path": "knowledge",
+        "icon": "Books",
+        "module": "KMS"
+      }
+    ],
+    "reports": [
+      {
+        "id": "reports-center",
+        "label": "Reports",
+        "path": "reports",
+        "icon": "ChartLineUp",
+        "module": "ReportCenter"
+      }
+    ],
+    "evaluation": [
+      {
+        "id": "evaluation-dashboard",
+        "label": "AI Evaluation",
+        "path": "evaluation",
+        "icon": "Gauge",
+        "module": "EvaluationDashboard"
+      }
+    ],
+    "observability": [
+      {
+        "id": "observability-dashboard",
+        "label": "Observability",
+        "path": "observability",
+        "icon": "Binoculars",
+        "module": "ObservabilityDashboard"
+      }
+    ],
+    "hitl": [
+      {
+        "id": "hitl-dashboard",
+        "label": "HITL Control",
+        "path": "hitl",
+        "icon": "UserSwitch",
+        "module": "HitlDashboard"
+      }
+    ]
+  },
+  "domain_defaults": {
+    "07-agriculture-eudr": ["traceability", "knowledge", "reports", "evaluation", "observability", "hitl"],
+    "08-healthcare-diagnosis": ["healthcare_core", "knowledge", "reports", "evaluation", "observability", "hitl"]
+  }
+}
+

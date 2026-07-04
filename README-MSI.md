@@ -160,7 +160,7 @@ Lưu ý:
 ```powershell
 cd "C:\Users\Admin\OneDrive\Tài liệu\Travel-AI-Assistant\hackathon-boilerplate\backend"
 python -m venv .venv
-.venv\Scripts\activate
+source .venv/Scripts/activate
 pip install -r requirements.txt
 python main.py
 ```

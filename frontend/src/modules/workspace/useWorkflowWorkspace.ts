@@ -60,7 +60,12 @@ export function useWorkflowWorkspace() {
       const response = await fetch(`${API_BASE_URL}/requests`);
       if (!response.ok) throw new Error("Cannot load cases.");
       const data = (await response.json()) as CaseRecord[];
-      setCases(data);
+      setCases((current) => {
+        if (JSON.stringify(current) === JSON.stringify(data)) {
+          return current;
+        }
+        return data;
+      });
       setBackendStatus("online");
     } catch {
       setBackendStatus("offline");

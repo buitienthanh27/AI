@@ -1,0 +1,932 @@
+{
+  "next-env.d.ts": {
+    "imports": [],
+    "components": [],
+    "hooks": [],
+    "size": 251
+  },
+  "next.config.ts": {
+    "imports": [
+      "next"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 133
+  },
+  "src\\app\\layout.tsx": {
+    "imports": [
+      "next",
+      "next/font/google",
+      "@/modules/theme/ThemeProvider"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 919
+  },
+  "src\\app\\page.tsx": {
+    "imports": [
+      "@/modules/landing/WorkspaceSelector"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 223
+  },
+  "src\\app\\(workspace)\\layout.tsx": {
+    "imports": [
+      "next/navigation"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 276
+  },
+  "src\\app\\(workspace)\\template.tsx": {
+    "imports": [
+      "framer-motion"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 440
+  },
+  "src\\app\\(workspace)\\config\\page.tsx": {
+    "imports": [
+      "@/modules/workspace/WorkspaceContext",
+      "@/modules/workspace/steps/ConfigStep"
+    ],
+    "components": [],
+    "hooks": [
+      "useWorkspace"
+    ],
+    "size": 444
+  },
+  "src\\app\\(workspace)\\copilot\\page.tsx": {
+    "imports": [
+      "react",
+      "lucide-react"
+    ],
+    "components": [],
+    "hooks": [
+      "useRef",
+      "useEffect",
+      "useState"
+    ],
+    "size": 10445
+  },
+  "src\\app\\(workspace)\\domain\\page.tsx": {
+    "imports": [
+      "@/modules/workspace/WorkspaceContext",
+      "@/modules/workspace/steps/DomainStep"
+    ],
+    "components": [],
+    "hooks": [
+      "useWorkspace"
+    ],
+    "size": 442
+  },
+  "src\\app\\(workspace)\\intake\\page.tsx": {
+    "imports": [
+      "@/modules/workspace/WorkspaceContext",
+      "@/modules/workspace/steps/IntakeStep"
+    ],
+    "components": [],
+    "hooks": [
+      "useWorkspace"
+    ],
+    "size": 781
+  },
+  "src\\app\\(workspace)\\rag\\page.tsx": {
+    "imports": [
+      "@/modules/workspace/WorkspaceContext",
+      "@/modules/workspace/steps/RagStep"
+    ],
+    "components": [],
+    "hooks": [
+      "useWorkspace"
+    ],
+    "size": 342
+  },
+  "src\\app\\(workspace)\\review\\page.tsx": {
+    "imports": [
+      "@/modules/workspace/WorkspaceContext",
+      "@/modules/workspace/steps/ReviewStep"
+    ],
+    "components": [],
+    "hooks": [
+      "useWorkspace"
+    ],
+    "size": 668
+  },
+  "src\\app\\admin\\layout.tsx": {
+    "imports": [
+      "next/link",
+      "next/navigation",
+      "react"
+    ],
+    "components": [],
+    "hooks": [
+      "usePathname"
+    ],
+    "size": 4053
+  },
+  "src\\app\\admin\\page.tsx": {
+    "imports": [
+      "react",
+      "framer-motion",
+      "@phosphor-icons/react"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 7939
+  },
+  "src\\app\\admin\\documents\\page.tsx": {
+    "imports": [
+      "react"
+    ],
+    "components": [],
+    "hooks": [
+      "useState"
+    ],
+    "size": 4501
+  },
+  "src\\app\\admin\\evaluation\\page.tsx": {
+    "imports": [
+      "react",
+      "lucide-react"
+    ],
+    "components": [],
+    "hooks": [
+      "useEffect",
+      "useState"
+    ],
+    "size": 5840
+  },
+  "src\\app\\admin\\hitl\\page.tsx": {
+    "imports": [
+      "react",
+      "lucide-react"
+    ],
+    "components": [],
+    "hooks": [
+      "useEffect",
+      "useState"
+    ],
+    "size": 6957
+  },
+  "src\\app\\admin\\observability\\page.tsx": {
+    "imports": [
+      "react",
+      "lucide-react"
+    ],
+    "components": [],
+    "hooks": [
+      "useEffect",
+      "useState"
+    ],
+    "size": 7911
+  },
+  "src\\app\\admin\\workflows\\page.tsx": {
+    "imports": [
+      "react",
+      "@/components/workflow/NodeSidebar",
+      "@/components/workflow/WorkflowCanvas"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 598
+  },
+  "src\\app\\org\\[org_id]\\workspace\\[workspace_id]\\layout.tsx": {
+    "imports": [
+      "react",
+      "@/modules/workspace/BusinessMenu",
+      "@/components/Breadcrumbs"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 1164
+  },
+  "src\\app\\org\\[org_id]\\workspace\\[workspace_id]\\page.tsx": {
+    "imports": [
+      "next/navigation"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 309
+  },
+  "src\\app\\org\\[org_id]\\workspace\\[workspace_id]\\dashboard\\page.tsx": {
+    "imports": [
+      "react",
+      "@/modules/dashboard/DashboardAI"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 327
+  },
+  "src\\app\\org\\[org_id]\\workspace\\[workspace_id]\\[module]\\page.tsx": {
+    "imports": [
+      "react",
+      "@/modules/knowledge/KnowledgeManagement",
+      "@/modules/cases/CaseManagement",
+      "@/modules/evaluation/EvaluationDashboard",
+      "@/modules/observability/ObservabilityDashboard",
+      "@/modules/hitl/HitlDashboard"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 1198
+  },
+  "src\\app\\public-trace\\[caseId]\\page.tsx": {
+    "imports": [
+      "@/modules/public-trace/PublicTraceClient"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 328
+  },
+  "src\\components\\Breadcrumbs.tsx": {
+    "imports": [
+      "react",
+      "next/link",
+      "next/navigation",
+      "@phosphor-icons/react"
+    ],
+    "components": [],
+    "hooks": [
+      "usePathname"
+    ],
+    "size": 1795
+  },
+  "src\\components\\workflow\\CustomNodes.tsx": {
+    "imports": [
+      "react",
+      "@xyflow/react",
+      "framer-motion",
+      "@phosphor-icons/react"
+    ],
+    "components": [
+      "NodeContainer"
+    ],
+    "hooks": [],
+    "size": 5696
+  },
+  "src\\components\\workflow\\NodeSidebar.tsx": {
+    "imports": [
+      "react",
+      "framer-motion",
+      "@phosphor-icons/react"
+    ],
+    "components": [
+      "NodeSidebar"
+    ],
+    "hooks": [],
+    "size": 2763
+  },
+  "src\\components\\workflow\\WorkflowCanvas.tsx": {
+    "imports": [
+      "react",
+      "./CustomNodes"
+    ],
+    "components": [
+      "WorkflowCanvasCore",
+      "WorkflowCanvas"
+    ],
+    "hooks": [
+      "useRef",
+      "useState",
+      "useCallback",
+      "useNodesState",
+      "useEdgesState"
+    ],
+    "size": 5229
+  },
+  "src\\modules\\config.ts": {
+    "imports": [],
+    "components": [],
+    "hooks": [],
+    "size": 97
+  },
+  "src\\modules\\types.ts": {
+    "imports": [],
+    "components": [],
+    "hooks": [],
+    "size": 2889
+  },
+  "src\\modules\\ai\\ValidationPanel-MSI.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "framer-motion",
+      "../types",
+      "../ui/AnimatedCounter"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 7050
+  },
+  "src\\modules\\ai\\ValidationPanel.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "../types"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 4955
+  },
+  "src\\modules\\audit\\AuditLogTimeline.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "framer-motion",
+      "../types"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 1591
+  },
+  "src\\modules\\cases\\CaseList-MSI.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "framer-motion",
+      "../types"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 3725
+  },
+  "src\\modules\\cases\\CaseList.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "framer-motion",
+      "../types"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 3341
+  },
+  "src\\modules\\cases\\CaseManagement.tsx": {
+    "imports": [
+      "react",
+      "framer-motion",
+      "@phosphor-icons/react"
+    ],
+    "components": [
+      "CreateRequestView",
+      "CaseDetailView"
+    ],
+    "hooks": [
+      "useEffect",
+      "useState"
+    ],
+    "size": 20513
+  },
+  "src\\modules\\customer-config\\CustomerConfigPanel.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "react",
+      "../types"
+    ],
+    "components": [],
+    "hooks": [
+      "useMemo",
+      "useState"
+    ],
+    "size": 9090
+  },
+  "src\\modules\\customer-config\\PromptRulesConfigPanel.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "react",
+      "../types"
+    ],
+    "components": [],
+    "hooks": [
+      "useMemo",
+      "useState"
+    ],
+    "size": 5644
+  },
+  "src\\modules\\customer-config\\RagUploadPanel-MSI.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "react"
+    ],
+    "components": [],
+    "hooks": [
+      "useState"
+    ],
+    "size": 4971
+  },
+  "src\\modules\\customer-config\\RagUploadPanel.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "react"
+    ],
+    "components": [],
+    "hooks": [
+      "useState"
+    ],
+    "size": 4971
+  },
+  "src\\modules\\dashboard\\DashboardAI.tsx": {
+    "imports": [
+      "react",
+      "framer-motion",
+      "next/navigation",
+      "@phosphor-icons/react"
+    ],
+    "components": [],
+    "hooks": [
+      "usePathname",
+      "useRouter"
+    ],
+    "size": 9680
+  },
+  "src\\modules\\domain-assets\\EvidencePackPreview.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "../types"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 1861
+  },
+  "src\\modules\\domain-assets\\GeoJsonMapView.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "../types"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 4644
+  },
+  "src\\modules\\domain-assets\\QRPublicPreview.tsx": {
+    "imports": [
+      "next/link",
+      "@phosphor-icons/react",
+      "../types"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 2515
+  },
+  "src\\modules\\domain-assets\\TraceabilityDashboard.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "../types"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 1793
+  },
+  "src\\modules\\domains\\DomainSelector-MSI.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "framer-motion",
+      "../types",
+      "../ui/StaggerContainer",
+      "../ui/SpotlightCard"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 3084
+  },
+  "src\\modules\\domains\\DomainSelector.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "framer-motion",
+      "../types"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 2557
+  },
+  "src\\modules\\dynamic-form\\DynamicFormRenderer.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "framer-motion",
+      "react",
+      "../types"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 4609
+  },
+  "src\\modules\\evaluation\\EvaluationDashboard.tsx": {
+    "imports": [
+      "react",
+      "framer-motion",
+      "@phosphor-icons/react"
+    ],
+    "components": [],
+    "hooks": [
+      "useEffect",
+      "useState"
+    ],
+    "size": 5916
+  },
+  "src\\modules\\hitl\\HitlDashboard.tsx": {
+    "imports": [
+      "react",
+      "framer-motion",
+      "@phosphor-icons/react"
+    ],
+    "components": [],
+    "hooks": [
+      "useEffect",
+      "useState"
+    ],
+    "size": 7300
+  },
+  "src\\modules\\knowledge\\KnowledgeManagement.tsx": {
+    "imports": [
+      "react",
+      "framer-motion"
+    ],
+    "components": [],
+    "hooks": [
+      "useState"
+    ],
+    "size": 9830
+  },
+  "src\\modules\\landing\\WorkspaceSelector.tsx": {
+    "imports": [
+      "react",
+      "framer-motion",
+      "next/navigation"
+    ],
+    "components": [],
+    "hooks": [
+      "useRouter",
+      "useState"
+    ],
+    "size": 6801
+  },
+  "src\\modules\\observability\\ObservabilityDashboard.tsx": {
+    "imports": [
+      "react",
+      "framer-motion",
+      "@phosphor-icons/react"
+    ],
+    "components": [],
+    "hooks": [
+      "useEffect",
+      "useState"
+    ],
+    "size": 6089
+  },
+  "src\\modules\\public-trace\\PublicTraceClient.tsx": {
+    "imports": [
+      "react",
+      "@phosphor-icons/react",
+      "../config",
+      "../types"
+    ],
+    "components": [],
+    "hooks": [
+      "useEffect",
+      "useMemo",
+      "useState"
+    ],
+    "size": 5378
+  },
+  "src\\modules\\theme\\ThemeControls.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "./ThemeProvider",
+      "./ThemeProvider"
+    ],
+    "components": [],
+    "hooks": [
+      "useTheme"
+    ],
+    "size": 2407
+  },
+  "src\\modules\\theme\\ThemeProvider.tsx": {
+    "imports": [
+      "react"
+    ],
+    "components": [],
+    "hooks": [
+      "useContext",
+      "useMemo",
+      "useState",
+      "useEffect",
+      "useTheme"
+    ],
+    "size": 2363
+  },
+  "src\\modules\\ui\\ActionLoader.tsx": {
+    "imports": [
+      "framer-motion"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 1335
+  },
+  "src\\modules\\ui\\AnimatedCounter.tsx": {
+    "imports": [
+      "react"
+    ],
+    "components": [
+      "AnimatedCounter"
+    ],
+    "hooks": [
+      "useEffect",
+      "useState"
+    ],
+    "size": 919
+  },
+  "src\\modules\\ui\\BentoGrid.tsx": {
+    "imports": [
+      "react",
+      "./SpotlightCard"
+    ],
+    "components": [
+      "BentoGridItem",
+      "BentoGrid"
+    ],
+    "hooks": [],
+    "size": 1146
+  },
+  "src\\modules\\ui\\BreathingDot.tsx": {
+    "imports": [],
+    "components": [
+      "BreathingDot"
+    ],
+    "hooks": [],
+    "size": 360
+  },
+  "src\\modules\\ui\\ConfirmationModal.tsx": {
+    "imports": [
+      "framer-motion",
+      "react"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 2351
+  },
+  "src\\modules\\ui\\MagneticButton.tsx": {
+    "imports": [
+      "react",
+      "framer-motion"
+    ],
+    "components": [
+      "MagneticButton"
+    ],
+    "hooks": [
+      "useSpring",
+      "useRef",
+      "useMotionValue"
+    ],
+    "size": 1367
+  },
+  "src\\modules\\ui\\SkeletalLoader.tsx": {
+    "imports": [
+      "framer-motion"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 2961
+  },
+  "src\\modules\\ui\\SpotlightCard.tsx": {
+    "imports": [
+      "react"
+    ],
+    "components": [
+      "SpotlightCard"
+    ],
+    "hooks": [
+      "useRef",
+      "useState"
+    ],
+    "size": 1139
+  },
+  "src\\modules\\ui\\StaggerContainer.tsx": {
+    "imports": [
+      "framer-motion"
+    ],
+    "components": [
+      "StaggerItem",
+      "StaggerContainer"
+    ],
+    "hooks": [],
+    "size": 910
+  },
+  "src\\modules\\ui\\TextScramble.tsx": {
+    "imports": [
+      "react"
+    ],
+    "components": [
+      "TextScramble"
+    ],
+    "hooks": [
+      "useEffect",
+      "useState"
+    ],
+    "size": 1229
+  },
+  "src\\modules\\workspace\\BusinessMenu.tsx": {
+    "imports": [
+      "react",
+      "next/link",
+      "framer-motion",
+      "next/navigation",
+      "@phosphor-icons/react",
+      "@/config/ui-schema/navigation.json"
+    ],
+    "components": [],
+    "hooks": [
+      "usePathname",
+      "useRouter"
+    ],
+    "size": 3821
+  },
+  "src\\modules\\workspace\\useWorkflowWorkspace-MSI.ts": {
+    "imports": [
+      "react",
+      "../config"
+    ],
+    "components": [],
+    "hooks": [
+      "useWorkflowWorkspace",
+      "useEffect",
+      "useMemo",
+      "useState"
+    ],
+    "size": 8525
+  },
+  "src\\modules\\workspace\\useWorkflowWorkspace.ts": {
+    "imports": [
+      "react",
+      "next/navigation",
+      "../config"
+    ],
+    "components": [],
+    "hooks": [
+      "useMemo",
+      "useRouter",
+      "useState",
+      "useWorkflowWorkspace",
+      "useEffect",
+      "usePathname"
+    ],
+    "size": 9483
+  },
+  "src\\modules\\workspace\\WorkflowHeader-MSI.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "framer-motion",
+      "./useWorkflowWorkspace"
+    ],
+    "components": [],
+    "hooks": [
+      "useWorkflowWorkspace"
+    ],
+    "size": 2369
+  },
+  "src\\modules\\workspace\\WorkflowHeader.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "../theme/ThemeControls",
+      "./useWorkflowWorkspace"
+    ],
+    "components": [],
+    "hooks": [
+      "useWorkflowWorkspace"
+    ],
+    "size": 2931
+  },
+  "src\\modules\\workspace\\WorkflowMenu-MSI.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "framer-motion",
+      "./useWorkflowWorkspace",
+      "../ui/BreathingDot"
+    ],
+    "components": [],
+    "hooks": [
+      "useWorkflowWorkspace"
+    ],
+    "size": 3371
+  },
+  "src\\modules\\workspace\\WorkflowMenu.tsx": {
+    "imports": [
+      "framer-motion",
+      "next/navigation",
+      "./useWorkflowWorkspace"
+    ],
+    "components": [],
+    "hooks": [
+      "useWorkflowWorkspace",
+      "useRouter"
+    ],
+    "size": 10534
+  },
+  "src\\modules\\workspace\\WorkspaceBreadcrumbs.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "./useWorkflowWorkspace"
+    ],
+    "components": [],
+    "hooks": [
+      "useWorkflowWorkspace"
+    ],
+    "size": 1487
+  },
+  "src\\modules\\workspace\\WorkspaceContext.tsx": {
+    "imports": [
+      "react",
+      "./useWorkflowWorkspace"
+    ],
+    "components": [],
+    "hooks": [
+      "useWorkflowWorkspace",
+      "useWorkspace",
+      "useContext"
+    ],
+    "size": 690
+  },
+  "src\\modules\\workspace\\steps\\ConfigStep.tsx": {
+    "imports": [
+      "../../customer-config/PromptRulesConfigPanel",
+      "../../types"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 867
+  },
+  "src\\modules\\workspace\\steps\\DomainStep.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "../../domains/DomainSelector",
+      "../../types"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 1685
+  },
+  "src\\modules\\workspace\\steps\\IntakeStep-MSI.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "framer-motion",
+      "../../dynamic-form/DynamicFormRenderer",
+      "../../types",
+      "../../ui/SpotlightCard"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 4274
+  },
+  "src\\modules\\workspace\\steps\\IntakeStep.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "framer-motion",
+      "../../dynamic-form/DynamicFormRenderer",
+      "../../types",
+      "../../ui/SpotlightCard"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 4274
+  },
+  "src\\modules\\workspace\\steps\\RagStep.tsx": {
+    "imports": [
+      "../../customer-config/RagUploadPanel"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 375
+  },
+  "src\\modules\\workspace\\steps\\ReviewStep-MSI.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "framer-motion",
+      "../../ai/ValidationPanel",
+      "../../audit/AuditLogTimeline",
+      "../../cases/CaseList",
+      "../../domain-assets/EvidencePackPreview",
+      "../../domain-assets/GeoJsonMapView",
+      "../../domain-assets/QRPublicPreview",
+      "../../domain-assets/TraceabilityDashboard",
+      "../../types",
+      "../../ui/SpotlightCard"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 11012
+  },
+  "src\\modules\\workspace\\steps\\ReviewStep.tsx": {
+    "imports": [
+      "@phosphor-icons/react",
+      "framer-motion",
+      "../../ai/ValidationPanel",
+      "../../audit/AuditLogTimeline",
+      "../../cases/CaseList",
+      "../../domain-assets/EvidencePackPreview",
+      "../../domain-assets/GeoJsonMapView",
+      "../../domain-assets/QRPublicPreview",
+      "../../domain-assets/TraceabilityDashboard",
+      "../../types",
+      "../../ui/SpotlightCard"
+    ],
+    "components": [],
+    "hooks": [],
+    "size": 11012
+  }
+}

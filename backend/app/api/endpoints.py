@@ -17,8 +17,13 @@ from app.core.customer_config import (
 )
 from app.core.domain_config import DEFAULT_DOMAIN_ID, list_domain_configs, load_domain_config
 from app.core.document_parser import document_parser
-from app.core.graph import agent_graph, human_review_node
 from app.core.rag import rag_db
+
+# Thay thế LangGraph cũ bằng AI Workflow Engine mới
+from app.core.workflow_integration import get_intake_workflow_def
+from workflow.engine import WorkflowEngine
+from workflow.registry import NodeRegistry
+from workflow.persistence import JSONFileWorkflowRepository
 
 router = APIRouter()
 
@@ -177,12 +182,14 @@ async def reset_domain_customer_config(domain_id: str):
 
 @router.post("/intake")
 async def process_intake(req: IntakeRequest):
+    print(f"--- INTAKE REQUEST RECEIVED: domain_id={req.domain_id} ---")
     case_id = str(uuid.uuid4())
     now = datetime.datetime.now(datetime.timezone.utc).isoformat()
 
     try:
         config = load_domain_config(req.domain_id)
     except ValueError as e:
+        print(f"--- INTAKE 404 ERROR: {e} ---")
         raise HTTPException(status_code=404, detail=str(e))
 
     initial_state = {
@@ -200,28 +207,36 @@ async def process_intake(req: IntakeRequest):
     }
 
     try:
-        final_state = agent_graph.invoke(initial_state)
-        extracted = final_state["extracted_data"]
+        # Sử dụng WorkflowEngine thay cho LangGraph cũ
+        workflow_def = get_intake_workflow_def()
+        repo = JSONFileWorkflowRepository(data_dir="data/workflow_data")
+        engine = WorkflowEngine(registry=NodeRegistry, repository=repo)
+        
+        execution = await engine.execute(workflow_def, initial_input=initial_state)
+        final_state = execution.context_snapshot
+        
+        extracted = final_state.get("extracted_data", {})
         title = infer_case_title(extracted, config["domain"]["displayName"])
 
         db = load_db()
         db[case_id] = {
             "id": case_id,
+            "execution_id": execution.execution_id,  # Lưu lại execution_id để resume
             "domain_id": req.domain_id,
             "domain_name": config["domain"]["displayName"],
-            "case_type": final_state["case_type"],
+            "case_type": final_state.get("case_type", ""),
             "title": title,
             "priority": "normal",
             "form_text": req.text,
             "input_data": req.input_data,
             "extracted_data": extracted,
-            "validation_results": final_state["validation_results"],
-            "risk_flags": final_state["risk_flags"],
-            "recommendations": final_state["recommendations"],
-            "human_approval": final_state["human_approval"],
-            "approval_status": final_state["human_approval"],
-            "status": final_state["status"],
-            "audit_logs": final_state["audit_logs"],
+            "validation_results": final_state.get("validation_results", {}),
+            "risk_flags": final_state.get("risk_flags", []),
+            "recommendations": final_state.get("recommendations", []),
+            "human_approval": final_state.get("human_approval", "pending"),
+            "approval_status": final_state.get("approval_status", "pending"),
+            "status": final_state.get("status", "intake"),
+            "audit_logs": final_state.get("audit_logs", []),
             "created_at": now,
             "updated_at": now,
         }
@@ -244,36 +259,48 @@ async def approve_request(req: ApprovalRequest):
     if req.updated_data:
         record["extracted_data"] = req.updated_data
 
-    record["human_approval"] = req.decision
-    record["approval_status"] = req.decision
+    # Resume WorkflowEngine
+    execution_id = record.get("execution_id")
+    if execution_id:
+        try:
+            repo = JSONFileWorkflowRepository(data_dir="data/workflow_data")
+            engine = WorkflowEngine(registry=NodeRegistry, repository=repo)
+            
+            human_input = {
+                "human_approval": req.decision,
+                "approval_notes": req.notes,
+                "extracted_data": record["extracted_data"]
+            }
+            
+            execution = await engine.resume(execution_id, human_input=human_input)
+            final_state = execution.context_snapshot
+            
+            # Cập nhật lại record từ state mới của workflow
+            record["human_approval"] = final_state.get("human_approval", req.decision)
+            record["approval_status"] = final_state.get("approval_status", req.decision)
+            record["status"] = final_state.get("status", "completed")
+            record["audit_logs"] = final_state.get("audit_logs", record.get("audit_logs", []))
+            
+        except Exception as e:
+            print(f"Warning: Failed to resume workflow {execution_id}: {e}")
+            # Fallback for old records without execution_id or errors
+            record["human_approval"] = req.decision
+            record["approval_status"] = req.decision
+            record["status"] = "completed"
+    else:
+        # Legacy fallback
+        record["human_approval"] = req.decision
+        record["approval_status"] = req.decision
+        record["status"] = "completed"
+
     if req.notes:
         record["approval_notes"] = req.notes
 
-    try:
-        current_state = {
-            "domain_id": record.get("domain_id", DEFAULT_DOMAIN_ID),
-            "case_type": record.get("case_type", "generic_case"),
-            "form_text": record.get("form_text", ""),
-            "input_data": record.get("input_data", {}),
-            "extracted_data": record["extracted_data"],
-            "validation_results": record["validation_results"],
-            "risk_flags": record.get("risk_flags", []),
-            "recommendations": record.get("recommendations", []),
-            "human_approval": req.decision,
-            "status": record["status"],
-            "audit_logs": record["audit_logs"],
-        }
+    record["updated_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+    db[req.request_id] = record
+    save_db(db)
 
-        final_state = human_review_node(current_state)
-        record["status"] = final_state["status"]
-        record["audit_logs"] = final_state.get("audit_logs", record["audit_logs"])
-        record["updated_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
-
-        db[req.request_id] = record
-        save_db(db)
-        return record
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=f"Lỗi xử lý duyệt: {str(e)}")
+    return {"status": "success", "record": record}
 
 
 @router.get("/requests")

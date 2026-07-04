@@ -34,7 +34,7 @@ const staggerItem: Variants = {
 
 export function ValidationPanel({ validation }: ValidationPanelProps) {
   if (!validation) {
-    return <p className="text-sm text-zinc-500">Chưa có kết quả kiểm tra.</p>;
+    return <p className="text-sm text-[var(--app-muted)]">Chưa có kết quả kiểm tra.</p>;
   }
 
   const hasIssues = validation.errors.length > 0 || validation.warnings.length > 0;
@@ -54,7 +54,7 @@ export function ValidationPanel({ validation }: ValidationPanelProps) {
             <AnimatedCounter value={readinessScore} />%
           </span>
         </div>
-        <div className="mt-6 h-2 overflow-hidden rounded-full bg-zinc-950/50">
+        <div className="mt-6 h-2 overflow-hidden rounded-full bg-[var(--app-input)]">
           <motion.div
             className="h-full rounded-full bg-current"
             initial={{ width: 0 }}
@@ -108,11 +108,11 @@ export function ValidationPanel({ validation }: ValidationPanelProps) {
       </motion.div>
 
       {/* RAG Citations */}
-      <motion.div variants={staggerItem} className="rounded-[2rem] border border-white/5 bg-zinc-950/40 p-8 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)]">
-        <span className="block text-xs font-bold uppercase tracking-widest text-zinc-500">
+      <motion.div variants={staggerItem} className="rounded-[2rem] border border-white/5 bg-[var(--app-input)] p-8 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)]">
+        <span className="block text-xs font-bold uppercase tracking-widest text-[var(--app-muted)]">
           Tài liệu chính sách đối chiếu (RAG Citations)
         </span>
-        <p className="mt-3 text-sm leading-relaxed text-zinc-300">
+        <p className="mt-3 text-sm leading-relaxed text-[var(--app-fg)]">
           {validation.rag_reference || "Không tìm thấy chính sách liên quan trực tiếp."}
         </p>
 
@@ -123,14 +123,14 @@ export function ValidationPanel({ validation }: ValidationPanelProps) {
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex items-center gap-3">
                     <FileText size={18} className="text-amber-500" />
-                    <span className="text-sm font-semibold text-zinc-200">{source.source_name}</span>
+                    <span className="text-sm font-semibold text-[var(--app-fg)]">{source.source_name}</span>
                   </div>
-                  <span className="rounded-full bg-zinc-900 px-3 py-1 font-mono text-xs text-zinc-400">
+                  <span className="rounded-full bg-[var(--app-panel-soft)] px-3 py-1 font-mono text-xs text-[var(--app-muted)]">
                     <AnimatedCounter value={Math.round(source.score * 100)} />% Match
                   </span>
                 </div>
                 {source.text_preview ? (
-                  <p className="mt-3 pl-7 line-clamp-3 text-xs leading-relaxed text-zinc-400 italic">
+                  <p className="mt-3 pl-7 line-clamp-3 text-xs leading-relaxed text-[var(--app-muted)] italic">
                     &ldquo;{source.text_preview}&rdquo;
                   </p>
                 ) : null}

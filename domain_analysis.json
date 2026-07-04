@@ -1,0 +1,141 @@
+{
+  "frontend_packs": {
+    "01-healthcare": [
+      "business-rules.json",
+      "demo-script.md",
+      "domain.json",
+      "extraction-schema.json",
+      "form-template.json",
+      "mock-data.json",
+      "prompts.md",
+      "report-template.md"
+    ],
+    "02-education": [
+      "business-rules.json",
+      "demo-script.md",
+      "domain.json",
+      "extraction-schema.json",
+      "form-template.json",
+      "mock-data.json",
+      "prompts.md",
+      "report-template.md"
+    ],
+    "03-disaster-response": [
+      "business-rules.json",
+      "demo-script.md",
+      "domain.json",
+      "extraction-schema.json",
+      "form-template.json",
+      "mock-data.json",
+      "prompts.md",
+      "report-template.md"
+    ],
+    "04-innovation": [
+      "business-rules.json",
+      "demo-script.md",
+      "domain.json",
+      "extraction-schema.json",
+      "form-template.json",
+      "mock-data.json",
+      "prompts.md",
+      "report-template.md"
+    ],
+    "05-sme-productivity": [
+      "business-rules.json",
+      "demo-script.md",
+      "domain.json",
+      "extraction-schema.json",
+      "form-template.json",
+      "mock-data.json",
+      "prompts.md",
+      "report-template.md"
+    ],
+    "06-smart-government": [
+      "business-rules.json",
+      "demo-script.md",
+      "domain.json",
+      "extraction-schema.json",
+      "form-template.json",
+      "mock-data.json",
+      "prompts.md",
+      "report-template.md"
+    ],
+    "07-agriculture-eudr": [
+      "business-rules.json",
+      "demo-script.md",
+      "domain.json",
+      "evidence-pack-template.md",
+      "extraction-schema.json",
+      "farm-plots.geojson",
+      "form-template.json",
+      "lot-traceability.json",
+      "mock-data.json",
+      "prompts.md",
+      "qr-public-view.md"
+    ]
+  },
+  "backend_packs": {
+    "agriculture": [
+      "agent.py",
+      "manifest.yaml",
+      "__init__.py",
+      "knowledge\\graph.py",
+      "knowledge\\__pycache__\\graph.cpython-311.pyc",
+      "prompts\\prompt_v1.yaml",
+      "prompts\\prompt_v2.yaml",
+      "prompts\\system_prompt.yaml",
+      "prompts\\__init__.py",
+      "prompts\\evaluator\\faithfulness.md",
+      "prompts\\evaluator\\relevance.md",
+      "prompts\\validation\\eudr.md",
+      "rag\\chunking.json",
+      "rag\\embedding.json",
+      "rag\\prompt.md",
+      "rag\\retrieval.json",
+      "reports\\base_report.py",
+      "rules\\__init__.py",
+      "ui\\dashboard.json",
+      "ui\\form.json",
+      "ui\\human_review.json",
+      "ui\\menu.json",
+      "ui\\permissions.json",
+      "ui\\theme.json",
+      "verification\\evidence_verifier.py",
+      "verification\\__pycache__\\evidence_verifier.cpython-311.pyc",
+      "workflows\\eudr_compliance.py",
+      "workflows\\__init__.py",
+      "workflows\\__pycache__\\eudr_compliance.cpython-311.pyc",
+      "workflows\\__pycache__\\__init__.cpython-311.pyc",
+      "__pycache__\\agent.cpython-311.pyc",
+      "__pycache__\\__init__.cpython-311.pyc"
+    ],
+    "disaster": [
+      "manifest.yaml"
+    ],
+    "education": [
+      "manifest.yaml"
+    ],
+    "government": [
+      "manifest.yaml"
+    ],
+    "healthcare": [
+      "agent.py",
+      "manifest.yaml",
+      "__init__.py",
+      "prompts\\system_prompt.yaml",
+      "__pycache__\\agent.cpython-311.pyc",
+      "__pycache__\\__init__.cpython-311.pyc"
+    ],
+    "innovation": [
+      "manifest.yaml"
+    ],
+    "sme": [
+      "manifest.yaml",
+      "__init__.py"
+    ],
+    "__pycache__": [
+      "registry.cpython-311.pyc",
+      "__init__.cpython-311.pyc"
+    ]
+  }
+}

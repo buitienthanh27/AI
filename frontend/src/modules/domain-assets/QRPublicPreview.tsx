@@ -46,7 +46,7 @@ export function QRPublicPreview({ caseRecord, template }: QRPublicPreviewProps) 
       <div className="grid grid-cols-[92px_1fr] gap-4">
         <div className="grid h-[92px] w-[92px] grid-cols-9 gap-0.5 rounded-xl border border-zinc-300 bg-white p-2">
           {bits.map((active, index) => (
-            <span key={index} className={active ? "rounded-[1px] bg-zinc-900" : "rounded-[1px] bg-white"} />
+            <span key={index} className={active ? "rounded-[1px] bg-[var(--app-panel-soft)]" : "rounded-[1px] bg-white"} />
           ))}
         </div>
         <div className="min-w-0">

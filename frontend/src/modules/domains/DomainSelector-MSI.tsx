@@ -18,9 +18,9 @@ export function DomainSelector({ domains, selectedDomainId, onSelect, loading }:
   if (loading) {
     return (
       <div className="space-y-2">
-        <div className="h-4 w-32 rounded bg-zinc-900 animate-pulse" />
-        <div className="h-20 rounded-xl border border-zinc-900 bg-zinc-900/40 animate-pulse" />
-        <div className="h-20 rounded-xl border border-zinc-900 bg-zinc-900/30 animate-pulse" />
+        <div className="h-4 w-32 rounded bg-[var(--app-panel-soft)] animate-pulse" />
+        <div className="h-20 rounded-xl border border-[var(--app-border-strong)] bg-[var(--app-panel-soft)] animate-pulse" />
+        <div className="h-20 rounded-xl border border-[var(--app-border-strong)] bg-[var(--app-panel-soft)] animate-pulse" />
       </div>
     );
   }
@@ -29,7 +29,7 @@ export function DomainSelector({ domains, selectedDomainId, onSelect, loading }:
     <section className="space-y-4">
       <div className="flex items-center gap-2">
         <Buildings size={16} className="text-teal-400" />
-        <h2 className="text-[11px] font-bold uppercase tracking-widest text-zinc-400">Domain pack</h2>
+        <h2 className="text-[11px] font-bold uppercase tracking-widest text-[var(--app-muted)]">Domain pack</h2>
       </div>
 
       <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -47,8 +47,8 @@ export function DomainSelector({ domains, selectedDomainId, onSelect, loading }:
                 <SpotlightCard
                   className={`h-full p-4 transition-all ${
                     active
-                      ? "border-teal-500/50 bg-teal-500/5 text-zinc-100 shadow-[0_0_20px_rgba(45,212,191,0.15)]"
-                      : "border-zinc-800/50 bg-zinc-900/30 text-zinc-400 hover:border-zinc-700 hover:bg-zinc-900/60"
+                      ? "border-teal-500/50 bg-teal-500/5 text-[var(--app-fg)] shadow-[0_0_20px_rgba(45,212,191,0.15)]"
+                      : "border-[var(--app-border)] bg-[var(--app-panel-soft)] text-[var(--app-muted)] hover:border-[var(--app-border)] hover:bg-[var(--app-panel-soft)]"
                   }`}
                 >
                   <div className="flex items-start justify-between gap-3">
@@ -56,7 +56,7 @@ export function DomainSelector({ domains, selectedDomainId, onSelect, loading }:
                       <p className={`truncate text-sm font-semibold ${active ? "text-teal-400" : ""}`}>
                         {domain.displayName}
                       </p>
-                      <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-zinc-500">
+                      <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[var(--app-muted)]">
                         {domain.description}
                       </p>
                     </div>

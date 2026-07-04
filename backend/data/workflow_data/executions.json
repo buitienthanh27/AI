@@ -1,0 +1,788 @@
+{
+  "d1775f8a-f066-45fe-8be9-375731d11bf7": {
+    "execution_id": "d1775f8a-f066-45fe-8be9-375731d11bf7",
+    "workflow_id": "intake_workflow",
+    "workflow_name": "Intake Workflow",
+    "status": "failed",
+    "node_executions": {},
+    "context_snapshot": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "\"Xin chào, tôi là đại diện của nông trại VN-01. Chúng tôi vừa thu hoạch 5 tấn cà phê nhân xanh và muốn xuất khẩu lô hàng này sang thị trường Đức. Anh/chị hãy kiểm tra xem hồ sơ của chúng tôi đã đủ điều kiện xuất khẩu theo chuẩn EUDR chưa nhé. Cảm ơn.\"",
+      "input_data": {
+        "commodity": "coffee",
+        "lotCode": "12",
+        "totalWeightKg": 12,
+        "supplierName": "12"
+      },
+      "extracted_data": {
+        "title": "",
+        "commodity": "coffee",
+        "lotCode": "12",
+        "supplierName": "12",
+        "farmersCount": 0,
+        "plotsCount": 0,
+        "totalAreaHa": 0,
+        "totalWeightKg": 0,
+        "yieldPerHa": 0,
+        "farmPlots": [],
+        "landDocumentStatus": "",
+        "missingDocuments": []
+      },
+      "validation_results": {},
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "validating",
+      "audit_logs": [
+        {
+          "timestamp": "23:24:57",
+          "step": "extraction",
+          "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+        },
+        {
+          "timestamp": "23:24:57",
+          "step": "ner_extraction",
+          "message": "NER trích xuất 0 entities: []"
+        },
+        {
+          "timestamp": "23:25:28",
+          "step": "extraction",
+          "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: coffee.",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash",
+          "duration_ms": 30937
+        }
+      ]
+    },
+    "current_node_id": null,
+    "waiting_node_id": null,
+    "initial_input": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "\"Xin chào, tôi là đại diện của nông trại VN-01. Chúng tôi vừa thu hoạch 5 tấn cà phê nhân xanh và muốn xuất khẩu lô hàng này sang thị trường Đức. Anh/chị hãy kiểm tra xem hồ sơ của chúng tôi đã đủ điều kiện xuất khẩu theo chuẩn EUDR chưa nhé. Cảm ơn.\"",
+      "input_data": {
+        "commodity": "coffee",
+        "lotCode": "12",
+        "totalWeightKg": 12,
+        "supplierName": "12"
+      },
+      "extracted_data": {},
+      "validation_results": {},
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "intake",
+      "audit_logs": []
+    },
+    "final_output": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "\"Xin chào, tôi là đại diện của nông trại VN-01. Chúng tôi vừa thu hoạch 5 tấn cà phê nhân xanh và muốn xuất khẩu lô hàng này sang thị trường Đức. Anh/chị hãy kiểm tra xem hồ sơ của chúng tôi đã đủ điều kiện xuất khẩu theo chuẩn EUDR chưa nhé. Cảm ơn.\"",
+      "input_data": {
+        "commodity": "coffee",
+        "lotCode": "12",
+        "totalWeightKg": 12,
+        "supplierName": "12"
+      },
+      "extracted_data": {
+        "title": "",
+        "commodity": "coffee",
+        "lotCode": "12",
+        "supplierName": "12",
+        "farmersCount": 0,
+        "plotsCount": 0,
+        "totalAreaHa": 0,
+        "totalWeightKg": 0,
+        "yieldPerHa": 0,
+        "farmPlots": [],
+        "landDocumentStatus": "",
+        "missingDocuments": []
+      },
+      "validation_results": {},
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "validating",
+      "audit_logs": [
+        {
+          "timestamp": "23:24:57",
+          "step": "extraction",
+          "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+        },
+        {
+          "timestamp": "23:24:57",
+          "step": "ner_extraction",
+          "message": "NER trích xuất 0 entities: []"
+        },
+        {
+          "timestamp": "23:25:28",
+          "step": "extraction",
+          "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: coffee.",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash",
+          "duration_ms": 30937
+        }
+      ]
+    },
+    "error": "Node validate failed: asyncio.run() cannot be called from a running event loop",
+    "created_at": "2026-07-01T16:24:56.989692",
+    "started_at": "2026-07-01T16:24:56.989692",
+    "finished_at": "2026-07-01T16:25:28.299598"
+  },
+  "65d61def-426c-42ef-a2e2-f542e0963841": {
+    "execution_id": "65d61def-426c-42ef-a2e2-f542e0963841",
+    "workflow_id": "intake_workflow",
+    "workflow_name": "Intake Workflow",
+    "status": "failed",
+    "node_executions": {},
+    "context_snapshot": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "\"Xin chào, tôi là đại diện của nông trại VN-01. Chúng tôi vừa thu hoạch 5 tấn cà phê nhân xanh và muốn xuất khẩu lô hàng này sang thị trường Đức. Anh/chị hãy kiểm tra xem hồ sơ của chúng tôi đã đủ điều kiện xuất khẩu theo chuẩn EUDR chưa nhé. Cảm ơn.\"",
+      "input_data": {
+        "commodity": "coffee",
+        "lotCode": "12",
+        "supplierName": "12",
+        "totalWeightKg": 10
+      },
+      "extracted_data": {
+        "title": "",
+        "commodity": "coffee",
+        "lotCode": "12",
+        "supplierName": "12",
+        "farmersCount": 0,
+        "plotsCount": 0,
+        "totalAreaHa": 0,
+        "totalWeightKg": 0,
+        "yieldPerHa": 0,
+        "farmPlots": [],
+        "landDocumentStatus": "",
+        "missingDocuments": []
+      },
+      "validation_results": {},
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "validating",
+      "audit_logs": [
+        {
+          "timestamp": "23:30:26",
+          "step": "extraction",
+          "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+        },
+        {
+          "timestamp": "23:30:26",
+          "step": "ner_extraction",
+          "message": "NER trích xuất 0 entities: []"
+        },
+        {
+          "timestamp": "23:30:28",
+          "step": "extraction",
+          "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: coffee.",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash",
+          "duration_ms": 1505
+        }
+      ]
+    },
+    "current_node_id": null,
+    "waiting_node_id": null,
+    "initial_input": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "\"Xin chào, tôi là đại diện của nông trại VN-01. Chúng tôi vừa thu hoạch 5 tấn cà phê nhân xanh và muốn xuất khẩu lô hàng này sang thị trường Đức. Anh/chị hãy kiểm tra xem hồ sơ của chúng tôi đã đủ điều kiện xuất khẩu theo chuẩn EUDR chưa nhé. Cảm ơn.\"",
+      "input_data": {
+        "commodity": "coffee",
+        "lotCode": "12",
+        "supplierName": "12",
+        "totalWeightKg": 10
+      },
+      "extracted_data": {},
+      "validation_results": {},
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "intake",
+      "audit_logs": []
+    },
+    "final_output": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "\"Xin chào, tôi là đại diện của nông trại VN-01. Chúng tôi vừa thu hoạch 5 tấn cà phê nhân xanh và muốn xuất khẩu lô hàng này sang thị trường Đức. Anh/chị hãy kiểm tra xem hồ sơ của chúng tôi đã đủ điều kiện xuất khẩu theo chuẩn EUDR chưa nhé. Cảm ơn.\"",
+      "input_data": {
+        "commodity": "coffee",
+        "lotCode": "12",
+        "supplierName": "12",
+        "totalWeightKg": 10
+      },
+      "extracted_data": {
+        "title": "",
+        "commodity": "coffee",
+        "lotCode": "12",
+        "supplierName": "12",
+        "farmersCount": 0,
+        "plotsCount": 0,
+        "totalAreaHa": 0,
+        "totalWeightKg": 0,
+        "yieldPerHa": 0,
+        "farmPlots": [],
+        "landDocumentStatus": "",
+        "missingDocuments": []
+      },
+      "validation_results": {},
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "validating",
+      "audit_logs": [
+        {
+          "timestamp": "23:30:26",
+          "step": "extraction",
+          "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+        },
+        {
+          "timestamp": "23:30:26",
+          "step": "ner_extraction",
+          "message": "NER trích xuất 0 entities: []"
+        },
+        {
+          "timestamp": "23:30:28",
+          "step": "extraction",
+          "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: coffee.",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash",
+          "duration_ms": 1505
+        }
+      ]
+    },
+    "error": "Node validate failed: asyncio.run() cannot be called from a running event loop",
+    "created_at": "2026-07-01T16:30:26.116629",
+    "started_at": "2026-07-01T16:30:26.112619",
+    "finished_at": "2026-07-01T16:30:28.150281"
+  },
+  "58b756e5-6d97-4ecf-b5f5-87c383552031": {
+    "execution_id": "58b756e5-6d97-4ecf-b5f5-87c383552031",
+    "workflow_id": "intake_workflow",
+    "workflow_name": "Intake Workflow",
+    "status": "failed",
+    "node_executions": {},
+    "context_snapshot": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "Hôm nay ngày 15/05, tiếp nhận lô hàng 50 tấn cà phê Robusta từ hợp tác xã Đắk Đoa, Gia Lai. Chủ hàng không cung cấp được sổ đỏ và tọa độ GPS vùng trồng nhưng cam kết bằng miệng là không phá rừng",
+      "input_data": {},
+      "extracted_data": {
+        "title": "",
+        "commodity": "",
+        "lotCode": "",
+        "supplierName": "",
+        "farmersCount": 0,
+        "plotsCount": 0,
+        "totalAreaHa": 0,
+        "totalWeightKg": 0,
+        "yieldPerHa": 0,
+        "farmPlots": [],
+        "landDocumentStatus": "",
+        "missingDocuments": []
+      },
+      "validation_results": {},
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "validating",
+      "audit_logs": [
+        {
+          "timestamp": "21:27:02",
+          "step": "extraction",
+          "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+        },
+        {
+          "timestamp": "21:27:02",
+          "step": "ner_extraction",
+          "message": "NER trích xuất 1 entities: ['DATE']"
+        },
+        {
+          "timestamp": "21:28:03",
+          "step": "extraction",
+          "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: AgriTrace AI - EUDR Traceability Copilot case.",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash",
+          "duration_ms": 60776
+        }
+      ]
+    },
+    "current_node_id": null,
+    "waiting_node_id": null,
+    "initial_input": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "Hôm nay ngày 15/05, tiếp nhận lô hàng 50 tấn cà phê Robusta từ hợp tác xã Đắk Đoa, Gia Lai. Chủ hàng không cung cấp được sổ đỏ và tọa độ GPS vùng trồng nhưng cam kết bằng miệng là không phá rừng",
+      "input_data": {},
+      "extracted_data": {},
+      "validation_results": {},
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "intake",
+      "audit_logs": []
+    },
+    "final_output": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "Hôm nay ngày 15/05, tiếp nhận lô hàng 50 tấn cà phê Robusta từ hợp tác xã Đắk Đoa, Gia Lai. Chủ hàng không cung cấp được sổ đỏ và tọa độ GPS vùng trồng nhưng cam kết bằng miệng là không phá rừng",
+      "input_data": {},
+      "extracted_data": {
+        "title": "",
+        "commodity": "",
+        "lotCode": "",
+        "supplierName": "",
+        "farmersCount": 0,
+        "plotsCount": 0,
+        "totalAreaHa": 0,
+        "totalWeightKg": 0,
+        "yieldPerHa": 0,
+        "farmPlots": [],
+        "landDocumentStatus": "",
+        "missingDocuments": []
+      },
+      "validation_results": {},
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "validating",
+      "audit_logs": [
+        {
+          "timestamp": "21:27:02",
+          "step": "extraction",
+          "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+        },
+        {
+          "timestamp": "21:27:02",
+          "step": "ner_extraction",
+          "message": "NER trích xuất 1 entities: ['DATE']"
+        },
+        {
+          "timestamp": "21:28:03",
+          "step": "extraction",
+          "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: AgriTrace AI - EUDR Traceability Copilot case.",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash",
+          "duration_ms": 60776
+        }
+      ]
+    },
+    "error": "Node validate failed: asyncio.run() cannot be called from a running event loop",
+    "created_at": "2026-07-02T14:27:01.891516",
+    "started_at": "2026-07-02T14:27:01.889507",
+    "finished_at": "2026-07-02T14:28:03.466952"
+  },
+  "63f2afd6-1125-4483-b3f8-2f751e2210c9": {
+    "execution_id": "63f2afd6-1125-4483-b3f8-2f751e2210c9",
+    "workflow_id": "intake_workflow",
+    "workflow_name": "Intake Workflow",
+    "status": "failed",
+    "node_executions": {},
+    "context_snapshot": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "test",
+      "input_data": {},
+      "extracted_data": {
+        "title": "",
+        "commodity": "",
+        "lotCode": "",
+        "supplierName": "",
+        "farmersCount": 0,
+        "plotsCount": 0,
+        "totalAreaHa": 0,
+        "totalWeightKg": 0,
+        "yieldPerHa": 0,
+        "farmPlots": [],
+        "landDocumentStatus": "",
+        "missingDocuments": []
+      },
+      "validation_results": {},
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "validating",
+      "audit_logs": [
+        {
+          "timestamp": "21:30:25",
+          "step": "extraction",
+          "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+        },
+        {
+          "timestamp": "21:30:25",
+          "step": "ner_extraction",
+          "message": "NER trích xuất 0 entities: []"
+        },
+        {
+          "timestamp": "21:31:26",
+          "step": "extraction",
+          "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: AgriTrace AI - EUDR Traceability Copilot case.",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash",
+          "duration_ms": 60635
+        }
+      ]
+    },
+    "current_node_id": null,
+    "waiting_node_id": null,
+    "initial_input": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "test",
+      "input_data": {},
+      "extracted_data": {},
+      "validation_results": {},
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "intake",
+      "audit_logs": []
+    },
+    "final_output": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "test",
+      "input_data": {},
+      "extracted_data": {
+        "title": "",
+        "commodity": "",
+        "lotCode": "",
+        "supplierName": "",
+        "farmersCount": 0,
+        "plotsCount": 0,
+        "totalAreaHa": 0,
+        "totalWeightKg": 0,
+        "yieldPerHa": 0,
+        "farmPlots": [],
+        "landDocumentStatus": "",
+        "missingDocuments": []
+      },
+      "validation_results": {},
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "validating",
+      "audit_logs": [
+        {
+          "timestamp": "21:30:25",
+          "step": "extraction",
+          "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+        },
+        {
+          "timestamp": "21:30:25",
+          "step": "ner_extraction",
+          "message": "NER trích xuất 0 entities: []"
+        },
+        {
+          "timestamp": "21:31:26",
+          "step": "extraction",
+          "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: AgriTrace AI - EUDR Traceability Copilot case.",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash",
+          "duration_ms": 60635
+        }
+      ]
+    },
+    "error": "Node validate failed: asyncio.run() cannot be called from a running event loop",
+    "created_at": "2026-07-02T14:30:25.562381",
+    "started_at": "2026-07-02T14:30:25.562381",
+    "finished_at": "2026-07-02T14:31:26.424151"
+  },
+  "d975373e-6e60-4708-afb0-c7ed106cab51": {
+    "execution_id": "d975373e-6e60-4708-afb0-c7ed106cab51",
+    "workflow_id": "intake_workflow",
+    "workflow_name": "Intake Workflow",
+    "status": "completed",
+    "node_executions": {},
+    "context_snapshot": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "Hôm nay ngày 15/05, tiếp nhận lô hàng 50 tấn cà phê Robusta từ hợp tác xã Đắk Đoa, Gia Lai. Chủ hàng không cung cấp được sổ đỏ và tọa độ GPS vùng trồng nhưng cam kết bằng miệng là không phá rừng",
+      "input_data": {},
+      "extracted_data": {
+        "title": "",
+        "commodity": "",
+        "lotCode": "",
+        "supplierName": "",
+        "farmersCount": 0,
+        "plotsCount": 0,
+        "totalAreaHa": 0,
+        "totalWeightKg": 0,
+        "yieldPerHa": 0,
+        "farmPlots": [],
+        "landDocumentStatus": "",
+        "missingDocuments": []
+      },
+      "validation_results": {
+        "is_valid": true,
+        "score": 100,
+        "violations": [],
+        "warnings": [],
+        "risk_flags": [],
+        "confidence": 1.0,
+        "risk_level": "low",
+        "explanation": "",
+        "tool_results": {},
+        "ai_reasoning": {},
+        "timestamp": "2026-07-02T22:11:31.874961",
+        "errors": [],
+        "readiness_score": 100
+      },
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "pending_approval",
+      "audit_logs": [
+        {
+          "timestamp": "22:10:30",
+          "step": "extraction",
+          "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+        },
+        {
+          "timestamp": "22:10:30",
+          "step": "ner_extraction",
+          "message": "NER trích xuất 1 entities: ['DATE']"
+        },
+        {
+          "timestamp": "22:11:31",
+          "step": "extraction",
+          "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: AgriTrace AI - EUDR Traceability Copilot case.",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash",
+          "duration_ms": 60745
+        }
+      ],
+      "needs_human_review": false
+    },
+    "current_node_id": null,
+    "waiting_node_id": null,
+    "initial_input": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "Hôm nay ngày 15/05, tiếp nhận lô hàng 50 tấn cà phê Robusta từ hợp tác xã Đắk Đoa, Gia Lai. Chủ hàng không cung cấp được sổ đỏ và tọa độ GPS vùng trồng nhưng cam kết bằng miệng là không phá rừng",
+      "input_data": {},
+      "extracted_data": {},
+      "validation_results": {},
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "intake",
+      "audit_logs": []
+    },
+    "final_output": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "Hôm nay ngày 15/05, tiếp nhận lô hàng 50 tấn cà phê Robusta từ hợp tác xã Đắk Đoa, Gia Lai. Chủ hàng không cung cấp được sổ đỏ và tọa độ GPS vùng trồng nhưng cam kết bằng miệng là không phá rừng",
+      "input_data": {},
+      "extracted_data": {
+        "title": "",
+        "commodity": "",
+        "lotCode": "",
+        "supplierName": "",
+        "farmersCount": 0,
+        "plotsCount": 0,
+        "totalAreaHa": 0,
+        "totalWeightKg": 0,
+        "yieldPerHa": 0,
+        "farmPlots": [],
+        "landDocumentStatus": "",
+        "missingDocuments": []
+      },
+      "validation_results": {
+        "is_valid": true,
+        "score": 100,
+        "violations": [],
+        "warnings": [],
+        "risk_flags": [],
+        "confidence": 1.0,
+        "risk_level": "low",
+        "explanation": "",
+        "tool_results": {},
+        "ai_reasoning": {},
+        "timestamp": "2026-07-02T22:11:31.874961",
+        "errors": [],
+        "readiness_score": 100
+      },
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "pending_approval",
+      "audit_logs": [
+        {
+          "timestamp": "22:10:30",
+          "step": "extraction",
+          "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+        },
+        {
+          "timestamp": "22:10:30",
+          "step": "ner_extraction",
+          "message": "NER trích xuất 1 entities: ['DATE']"
+        },
+        {
+          "timestamp": "22:11:31",
+          "step": "extraction",
+          "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: AgriTrace AI - EUDR Traceability Copilot case.",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash",
+          "duration_ms": 60745
+        }
+      ],
+      "needs_human_review": false
+    },
+    "error": null,
+    "created_at": "2026-07-02T15:10:30.856708",
+    "started_at": "2026-07-02T15:10:30.856708",
+    "finished_at": "2026-07-02T15:11:32.007193"
+  },
+  "f4e4fe51-ff98-4fd4-8e93-1758e572a332": {
+    "execution_id": "f4e4fe51-ff98-4fd4-8e93-1758e572a332",
+    "workflow_id": "intake_workflow",
+    "workflow_name": "Intake Workflow",
+    "status": "completed",
+    "node_executions": {},
+    "context_snapshot": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "Hôm nay ngày 15/05, tiếp nhận lô hàng 50 tấn cà phê Robusta từ hợp tác xã Đắk Đoa, Gia Lai. Chủ hàng không cung cấp được sổ đỏ và tọa độ GPS vùng trồng nhưng cam kết bằng miệng là không phá rừng",
+      "input_data": {},
+      "extracted_data": {
+        "title": "",
+        "commodity": "",
+        "lotCode": "",
+        "supplierName": "",
+        "farmersCount": 0,
+        "plotsCount": 0,
+        "totalAreaHa": 0,
+        "totalWeightKg": 0,
+        "yieldPerHa": 0,
+        "farmPlots": [],
+        "landDocumentStatus": "",
+        "missingDocuments": []
+      },
+      "validation_results": {
+        "is_valid": true,
+        "score": 100,
+        "violations": [],
+        "warnings": [],
+        "risk_flags": [],
+        "confidence": 1.0,
+        "risk_level": "low",
+        "explanation": "",
+        "tool_results": {},
+        "ai_reasoning": {},
+        "timestamp": "2026-07-02T22:12:37.447197",
+        "errors": [],
+        "readiness_score": 100
+      },
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "pending_approval",
+      "audit_logs": [
+        {
+          "timestamp": "22:11:36",
+          "step": "extraction",
+          "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+        },
+        {
+          "timestamp": "22:11:36",
+          "step": "ner_extraction",
+          "message": "NER trích xuất 1 entities: ['DATE']"
+        },
+        {
+          "timestamp": "22:12:37",
+          "step": "extraction",
+          "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: AgriTrace AI - EUDR Traceability Copilot case.",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash",
+          "duration_ms": 60698
+        }
+      ],
+      "needs_human_review": false
+    },
+    "current_node_id": null,
+    "waiting_node_id": null,
+    "initial_input": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "Hôm nay ngày 15/05, tiếp nhận lô hàng 50 tấn cà phê Robusta từ hợp tác xã Đắk Đoa, Gia Lai. Chủ hàng không cung cấp được sổ đỏ và tọa độ GPS vùng trồng nhưng cam kết bằng miệng là không phá rừng",
+      "input_data": {},
+      "extracted_data": {},
+      "validation_results": {},
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "intake",
+      "audit_logs": []
+    },
+    "final_output": {
+      "domain_id": "07-agriculture-eudr",
+      "case_type": "eudr_traceability_case",
+      "form_text": "Hôm nay ngày 15/05, tiếp nhận lô hàng 50 tấn cà phê Robusta từ hợp tác xã Đắk Đoa, Gia Lai. Chủ hàng không cung cấp được sổ đỏ và tọa độ GPS vùng trồng nhưng cam kết bằng miệng là không phá rừng",
+      "input_data": {},
+      "extracted_data": {
+        "title": "",
+        "commodity": "",
+        "lotCode": "",
+        "supplierName": "",
+        "farmersCount": 0,
+        "plotsCount": 0,
+        "totalAreaHa": 0,
+        "totalWeightKg": 0,
+        "yieldPerHa": 0,
+        "farmPlots": [],
+        "landDocumentStatus": "",
+        "missingDocuments": []
+      },
+      "validation_results": {
+        "is_valid": true,
+        "score": 100,
+        "violations": [],
+        "warnings": [],
+        "risk_flags": [],
+        "confidence": 1.0,
+        "risk_level": "low",
+        "explanation": "",
+        "tool_results": {},
+        "ai_reasoning": {},
+        "timestamp": "2026-07-02T22:12:37.447197",
+        "errors": [],
+        "readiness_score": 100
+      },
+      "risk_flags": [],
+      "recommendations": [],
+      "human_approval": "pending",
+      "status": "pending_approval",
+      "audit_logs": [
+        {
+          "timestamp": "22:11:36",
+          "step": "extraction",
+          "message": "Bắt đầu trích xuất dữ liệu cho domain AgriTrace AI - EUDR Traceability Copilot."
+        },
+        {
+          "timestamp": "22:11:36",
+          "step": "ner_extraction",
+          "message": "NER trích xuất 1 entities: ['DATE']"
+        },
+        {
+          "timestamp": "22:12:37",
+          "step": "extraction",
+          "message": "Trích xuất hoàn tất bằng gemini/gemini-3.5-flash: AgriTrace AI - EUDR Traceability Copilot case.",
+          "provider": "gemini",
+          "model": "gemini-3.5-flash",
+          "duration_ms": 60698
+        }
+      ],
+      "needs_human_review": false
+    },
+    "error": null,
+    "created_at": "2026-07-02T15:11:36.392164",
+    "started_at": "2026-07-02T15:11:36.392164",
+    "finished_at": "2026-07-02T15:12:37.551398"
+  }
+}

@@ -1,0 +1,2593 @@
+{
+  "check_rag.py": {
+    "imports": [
+      "json"
+    ],
+    "classes": [],
+    "functions": [],
+    "size": 628
+  },
+  "main.py": {
+    "imports": [
+      "os",
+      "sys",
+      "uvicorn",
+      "dotenv.load_dotenv",
+      "fastapi.FastAPI",
+      "fastapi.Request",
+      "fastapi.middleware.cors.CORSMiddleware",
+      "starlette.middleware.base.BaseHTTPMiddleware",
+      "logging",
+      "uuid",
+      "time",
+      "rag.utils.rate_limiter.SimpleRateLimitMiddleware",
+      "registries.capability_registry.CapabilityRegistry",
+      "observability.context.set_trace_id",
+      "observability.context.reset_trace_id",
+      "observability.database.TelemetryDB",
+      "api.v1.rag.router",
+      "api.v1.workflow.router",
+      "api.v1.evaluation.router",
+      "api.v1.observability.router",
+      "app.api.endpoints.router"
+    ],
+    "classes": [
+      "TraceMiddleware"
+    ],
+    "functions": [
+      "root",
+      "get_system_capabilities",
+      "dispatch"
+    ],
+    "size": 4589
+  },
+  "run_evaluations.py": {
+    "imports": [
+      "os",
+      "sys",
+      "json",
+      "time",
+      "logging",
+      "tabulate.tabulate",
+      "dotenv.load_dotenv",
+      "rag.evaluation.llm_judge.LLMJudgeEvaluator",
+      "rag.providers.gemini_llm.GeminiLLM",
+      "registries.capability_registry.CapabilityRegistry",
+      "argparse",
+      "rag.api.rag_endpoints._get_ctx"
+    ],
+    "classes": [],
+    "functions": [
+      "run_evaluations"
+    ],
+    "size": 3783
+  },
+  "test_fastapi_routes.py": {
+    "imports": [
+      "sys",
+      "os",
+      "main.app"
+    ],
+    "classes": [],
+    "functions": [],
+    "size": 269
+  },
+  "test_http.py": {
+    "imports": [
+      "urllib.request",
+      "json",
+      "urllib.error"
+    ],
+    "classes": [],
+    "functions": [],
+    "size": 544
+  },
+  "test_import.py": {
+    "imports": [
+      "sys",
+      "traceback",
+      "app.api.endpoints.router"
+    ],
+    "classes": [],
+    "functions": [],
+    "size": 168
+  },
+  "test_intake_500.py": {
+    "imports": [
+      "sys",
+      "fastapi.testclient.TestClient",
+      "main.app"
+    ],
+    "classes": [],
+    "functions": [],
+    "size": 267
+  },
+  "test_intake_traceback.py": {
+    "imports": [
+      "sys",
+      "asyncio",
+      "app.api.endpoints.process_intake",
+      "app.api.endpoints.IntakeRequest",
+      "fastapi.Request",
+      "traceback"
+    ],
+    "classes": [],
+    "functions": [
+      "main"
+    ],
+    "size": 432
+  },
+  "test_knowledge_graph.py": {
+    "imports": [
+      "sys",
+      "os",
+      "pytest",
+      "domain_packs.agriculture.knowledge.graph.AgricultureKnowledgeGraph",
+      "domain_packs.agriculture.verification.evidence_verifier.CrossDocumentVerifier",
+      "domain_packs.agriculture.verification.evidence_verifier.TraceabilityVerifier",
+      "validation.evaluators.knowledge_evaluator.KnowledgeGraphEvaluator",
+      "validation.models.Rule",
+      "asyncio"
+    ],
+    "classes": [],
+    "functions": [
+      "test_knowledge_graph_provenance",
+      "test_cross_document_verifier",
+      "test_traceability_verifier",
+      "test_knowledge_evaluator"
+    ],
+    "size": 3267
+  },
+  "test_memory.py": {
+    "imports": [
+      "sys",
+      "os",
+      "time",
+      "memory.database.get_connection",
+      "memory.session_memory.conversation_store",
+      "memory.entity_memory.MemoryExtractor",
+      "rag.providers.gemini_llm.GeminiLLM",
+      "dotenv.load_dotenv"
+    ],
+    "classes": [],
+    "functions": [
+      "test_memory_system"
+    ],
+    "size": 1907
+  },
+  "test_obs.py": {
+    "imports": [
+      "sqlite3",
+      "observability.database.TELEMETRY_DB_PATH",
+      "json",
+      "traceback"
+    ],
+    "classes": [],
+    "functions": [],
+    "size": 404
+  },
+  "test_phase2.py": {
+    "imports": [
+      "os",
+      "sys",
+      "rag.ingestion.detector.FileDetector",
+      "rag.models.SourceType",
+      "rag.utils.cleaning.clean_text"
+    ],
+    "classes": [],
+    "functions": [
+      "run_tests"
+    ],
+    "size": 1479
+  },
+  "test_phase3.py": {
+    "imports": [
+      "sys",
+      "os",
+      "rag.models.Document",
+      "rag.chunkers.langchain_chunker.LangchainChunker",
+      "rag.embeddings.sentence_transformer.LocalEmbeddingProvider"
+    ],
+    "classes": [],
+    "functions": [
+      "run_tests"
+    ],
+    "size": 1824
+  },
+  "test_phase4.py": {
+    "imports": [
+      "sys",
+      "os",
+      "rag.models.Chunk",
+      "rag.embeddings.sentence_transformer.LocalEmbeddingProvider",
+      "rag.vectorstores.chroma_store.ChromaVectorStore"
+    ],
+    "classes": [],
+    "functions": [
+      "run_tests"
+    ],
+    "size": 1953
+  },
+  "test_phase5.py": {
+    "imports": [
+      "sys",
+      "os",
+      "rag.embeddings.sentence_transformer.LocalEmbeddingProvider",
+      "rag.vectorstores.chroma_store.ChromaVectorStore",
+      "rag.retrievers.core_retriever.CoreRetriever",
+      "rag.models.Chunk"
+    ],
+    "classes": [],
+    "functions": [
+      "run_tests"
+    ],
+    "size": 1747
+  },
+  "test_phase6.py": {
+    "imports": [
+      "sys",
+      "os",
+      "rag.models.Chunk",
+      "rag.pipelines.generator.RAGGenerator",
+      "rag.interfaces.llm.BaseLLMProvider"
+    ],
+    "classes": [
+      "DummyLLM"
+    ],
+    "functions": [
+      "run_tests",
+      "generate"
+    ],
+    "size": 1822
+  },
+  "test_phase7.py": {
+    "imports": [
+      "sys",
+      "os",
+      "dotenv.load_dotenv",
+      "rag.app_context.app_context",
+      "domain_packs.agriculture.agent.AgricultureAgent",
+      "rag.models.Chunk"
+    ],
+    "classes": [],
+    "functions": [
+      "run_tests"
+    ],
+    "size": 2109
+  },
+  "test_registry.py": {
+    "imports": [
+      "sys",
+      "os",
+      "app.core.domain_config.load_domain_config",
+      "registries.capability_registry.get_capability_registry"
+    ],
+    "classes": [],
+    "functions": [],
+    "size": 491
+  },
+  "api\\v1\\evaluation.py": {
+    "imports": [
+      "fastapi.APIRouter",
+      "fastapi.HTTPException",
+      "fastapi.Query",
+      "typing.List",
+      "typing.Optional",
+      "typing.Dict",
+      "typing.Any",
+      "logging",
+      "sqlite3",
+      "memory.database.get_connection"
+    ],
+    "classes": [],
+    "functions": [
+      "get_evaluation_metrics"
+    ],
+    "size": 1979
+  },
+  "api\\v1\\observability.py": {
+    "imports": [
+      "fastapi.APIRouter",
+      "fastapi.HTTPException",
+      "typing.Dict",
+      "typing.Any",
+      "typing.List",
+      "sqlite3",
+      "observability.database.TELEMETRY_DB_PATH",
+      "json"
+    ],
+    "classes": [],
+    "functions": [
+      "get_db",
+      "get_costs",
+      "list_traces",
+      "get_trace"
+    ],
+    "size": 2796
+  },
+  "api\\v1\\rag.py": {
+    "imports": [
+      "os",
+      "sys",
+      "uuid",
+      "datetime",
+      "typing.Optional",
+      "typing.List",
+      "typing.Dict",
+      "typing.Any",
+      "pydantic.BaseModel",
+      "pydantic.Field",
+      "functools.lru_cache",
+      "fastapi.APIRouter",
+      "fastapi.HTTPException",
+      "fastapi.Depends",
+      "fastapi.Security",
+      "fastapi.UploadFile",
+      "fastapi.File",
+      "fastapi.Form",
+      "fastapi.security.APIKeyHeader",
+      "fastapi.responses.StreamingResponse",
+      "dotenv.load_dotenv",
+      "rag.models.Chunk",
+      "rag.providers.gemini_embedding.GeminiEmbeddingProvider",
+      "rag.providers.gemini_llm.GeminiLLM",
+      "rag.vectorstores.chroma_store.ChromaVectorStore",
+      "rag.retrievers.core_retriever.CoreRetriever",
+      "domain_packs.agriculture.agent.AgricultureAgent",
+      "rag.utils.text_splitter.split_text_into_chunks",
+      "rag.utils.pdf_parser.PDFParser",
+      "rag.utils.docx_parser.DocxParser",
+      "rag.utils.excel_parser.ExcelParser",
+      "rag.utils.audit_logger.audit_logger",
+      "time",
+      "logging",
+      "core.dependencies.get_llm_provider",
+      "core.dependencies.get_retriever",
+      "domain_packs.registry.DomainRegistry"
+    ],
+    "classes": [
+      "ChatRequest",
+      "ChatResponse",
+      "IngestRequest"
+    ],
+    "functions": [
+      "get_api_key",
+      "get_rag_context",
+      "rag_status",
+      "chat_domain",
+      "chat_domain_stream",
+      "ingest_document",
+      "ingest_file"
+    ],
+    "size": 8776
+  },
+  "api\\v1\\workflow.py": {
+    "imports": [
+      "fastapi.APIRouter",
+      "fastapi.HTTPException",
+      "fastapi.Depends",
+      "fastapi.Header",
+      "typing.List",
+      "typing.Dict",
+      "typing.Any",
+      "typing.Optional",
+      "typing.Literal",
+      "pydantic.BaseModel",
+      "os",
+      "workflow.models.WorkflowDef",
+      "workflow.models.WorkflowExecution",
+      "workflow.registry.NodeRegistry",
+      "workflow.persistence.JSONFileWorkflowRepository",
+      "workflow.engine.WorkflowEngine",
+      "observability.database.TelemetryDB",
+      "rag.providers.gemini_llm.GeminiLLM",
+      "rag.providers.gemini_embedding.GeminiEmbeddingProvider",
+      "rag.vectorstores.chroma_store.ChromaVectorStore",
+      "rag.retrievers.core_retriever.CoreRetriever",
+      "functools.lru_cache",
+      "core.dependencies.get_llm_provider",
+      "core.dependencies.get_retriever",
+      "workflow.nodes",
+      "workflow.nodes"
+    ],
+    "classes": [
+      "ExecuteRequest",
+      "ResumeRequest"
+    ],
+    "functions": [
+      "get_repository",
+      "get_engine",
+      "verify_api_key",
+      "list_node_types",
+      "create_workflow_def",
+      "list_workflow_defs",
+      "get_workflow_def",
+      "delete_workflow_def",
+      "execute_workflow",
+      "list_pending_executions",
+      "list_executions",
+      "get_execution",
+      "get_execution_history",
+      "resume_execution"
+    ],
+    "size": 7133
+  },
+  "api\\v1\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "app\\api\\endpoints.py": {
+    "imports": [
+      "datetime",
+      "json",
+      "os",
+      "tempfile",
+      "uuid",
+      "typing.Any",
+      "typing.Dict",
+      "typing.Optional",
+      "fastapi.APIRouter",
+      "fastapi.File",
+      "fastapi.Form",
+      "fastapi.HTTPException",
+      "fastapi.UploadFile",
+      "pydantic.BaseModel",
+      "pydantic.Field",
+      "app.core.customer_config.CustomerConfigUpdate",
+      "app.core.customer_config.get_customer_config",
+      "app.core.customer_config.reset_customer_config",
+      "app.core.customer_config.update_customer_config",
+      "app.core.customer_config.validate_customer_rules",
+      "app.core.domain_config.DEFAULT_DOMAIN_ID",
+      "app.core.domain_config.list_domain_configs",
+      "app.core.domain_config.load_domain_config",
+      "app.core.document_parser.document_parser",
+      "app.core.rag.rag_db",
+      "app.core.workflow_integration.get_intake_workflow_def",
+      "workflow.engine.WorkflowEngine",
+      "workflow.registry.NodeRegistry",
+      "workflow.persistence.JSONFileWorkflowRepository",
+      "app.core.domain_classifier.domain_classifier",
+      "app.core.domain_classifier.domain_classifier",
+      "app.core.domain_config._domain_root"
+    ],
+    "classes": [
+      "IntakeRequest",
+      "ApprovalRequest",
+      "RuleValidationRequest",
+      "KnowledgeSearchRequest",
+      "DomainClassifyRequest"
+    ],
+    "functions": [
+      "load_db",
+      "save_db",
+      "infer_case_title",
+      "get_domains",
+      "get_domain_form_template",
+      "get_domain_mock_data",
+      "get_domain_assets",
+      "get_domain_customer_config",
+      "update_domain_customer_config",
+      "validate_domain_customer_config",
+      "reset_domain_customer_config",
+      "process_intake",
+      "approve_request",
+      "get_requests",
+      "get_request",
+      "list_knowledge_documents",
+      "search_knowledge_base",
+      "delete_knowledge_document",
+      "_split_knowledge_text",
+      "upload_document",
+      "classify_domain",
+      "train_classifier"
+    ],
+    "size": 15618
+  },
+  "app\\core\\customer_config.py": {
+    "imports": [
+      "datetime",
+      "json",
+      "os",
+      "typing.Any",
+      "typing.Dict",
+      "typing.Optional",
+      "pydantic.BaseModel",
+      "pydantic.Field"
+    ],
+    "classes": [
+      "CustomerConfigUpdate",
+      "CustomerConfigRecord"
+    ],
+    "functions": [
+      "_load_store",
+      "_save_store",
+      "get_customer_config",
+      "update_customer_config",
+      "reset_customer_config",
+      "validate_customer_rules",
+      "apply_customer_overrides"
+    ],
+    "size": 3763
+  },
+  "app\\core\\document_parser.py": {
+    "imports": [
+      "torch",
+      "typing.Dict",
+      "typing.Optional",
+      "pathlib.Path",
+      "csv",
+      "openpyxl",
+      "transformers.TrOCRProcessor",
+      "transformers.VisionEncoderDecoderModel",
+      "PIL.Image",
+      "json",
+      "fitz"
+    ],
+    "classes": [
+      "DocumentParser"
+    ],
+    "functions": [
+      "__init__",
+      "parse",
+      "_parse_csv",
+      "_parse_excel",
+      "_parse_image_ocr",
+      "_pytorch_ocr",
+      "_parse_pdf",
+      "_parse_geojson",
+      "_parse_text"
+    ],
+    "size": 5036
+  },
+  "app\\core\\domain_classifier.py": {
+    "imports": [
+      "os",
+      "torch",
+      "torch.nn",
+      "typing.Dict",
+      "typing.List",
+      "typing.Optional",
+      "typing.Tuple",
+      "sentence_transformers.SentenceTransformer",
+      "json",
+      "pathlib.Path"
+    ],
+    "classes": [
+      "DomainClassifier",
+      "DomainClassificationService"
+    ],
+    "functions": [
+      "__init__",
+      "forward",
+      "__init__",
+      "_load",
+      "predict",
+      "_keyword_fallback",
+      "train_from_mock_data"
+    ],
+    "size": 8235
+  },
+  "app\\core\\domain_config.py": {
+    "imports": [
+      "json",
+      "os",
+      "functools.lru_cache",
+      "pathlib.Path",
+      "typing.Any",
+      "typing.Dict",
+      "typing.List"
+    ],
+    "classes": [],
+    "functions": [
+      "_domain_root",
+      "_read_json",
+      "_read_text",
+      "load_domain_config",
+      "list_domain_configs"
+    ],
+    "size": 2071
+  },
+  "app\\core\\graph.py": {
+    "imports": [
+      "datetime",
+      "time",
+      "typing.Any",
+      "typing.Dict",
+      "typing.List",
+      "typing.Optional",
+      "typing.Tuple",
+      "typing.TypedDict",
+      "langgraph.graph.END",
+      "langgraph.graph.StateGraph",
+      "pydantic.BaseModel",
+      "pydantic.Field",
+      "pydantic.create_model",
+      "app.core.customer_config.apply_customer_overrides",
+      "app.core.domain_config.DEFAULT_DOMAIN_ID",
+      "app.core.domain_config.load_domain_config",
+      "app.core.llm.llm_service",
+      "app.core.rag.rag_db",
+      "asyncio",
+      "validation.validation_platform",
+      "sys",
+      "os",
+      "validation.validation_platform",
+      "app.core.ner_extractor.ner_extractor"
+    ],
+    "classes": [
+      "AgentState"
+    ],
+    "functions": [
+      "add_audit_log",
+      "_field_type",
+      "build_extraction_model",
+      "_extract_title",
+      "_rag_sources",
+      "extract_node",
+      "validate_node",
+      "human_review_node",
+      "build_graph"
+    ],
+    "size": 10908
+  },
+  "app\\core\\llm.py": {
+    "imports": [
+      "os",
+      "typing.Type",
+      "typing.TypeVar",
+      "dotenv.load_dotenv",
+      "langchain_core.prompts.ChatPromptTemplate",
+      "langchain_openai.ChatOpenAI",
+      "pydantic.BaseModel"
+    ],
+    "classes": [
+      "LLMService"
+    ],
+    "functions": [
+      "__init__",
+      "extract_structured_data",
+      "model_name"
+    ],
+    "size": 2544
+  },
+  "app\\core\\ner_extractor.py": {
+    "imports": [
+      "os",
+      "re",
+      "torch",
+      "typing.Dict",
+      "typing.List",
+      "transformers.AutoTokenizer",
+      "transformers.AutoModelForTokenClassification"
+    ],
+    "classes": [
+      "NERExtractor"
+    ],
+    "functions": [
+      "__init__",
+      "_load",
+      "extract_entities",
+      "_regex_entities",
+      "entities_to_pre_extraction"
+    ],
+    "size": 6216
+  },
+  "app\\core\\pytorch_embeddings.py": {
+    "imports": [
+      "torch",
+      "numpy",
+      "typing.List",
+      "typing.Optional",
+      "sentence_transformers.SentenceTransformer"
+    ],
+    "classes": [
+      "PyTorchEmbeddingService"
+    ],
+    "functions": [
+      "__init__",
+      "_load_model",
+      "dimensions",
+      "embed_documents",
+      "embed_query"
+    ],
+    "size": 2451
+  },
+  "app\\core\\rag.py": {
+    "imports": [
+      "datetime",
+      "hashlib",
+      "json",
+      "os",
+      "uuid",
+      "typing.Any",
+      "typing.Dict",
+      "typing.List",
+      "typing.Optional",
+      "numpy",
+      "dotenv.load_dotenv",
+      "langchain_openai.OpenAIEmbeddings",
+      "app.core.pytorch_embeddings.pytorch_embeddings"
+    ],
+    "classes": [
+      "SimpleVectorDB"
+    ],
+    "functions": [
+      "_stable_fallback_embedding",
+      "__init__",
+      "_build_embeddings_model",
+      "load",
+      "save",
+      "_embed_documents",
+      "_embed_query",
+      "add_documents",
+      "list_documents",
+      "delete_document",
+      "similarity_search"
+    ],
+    "size": 7651
+  },
+  "app\\core\\workflow_integration.py": {
+    "imports": [
+      "typing.Dict",
+      "typing.Any",
+      "datetime",
+      "workflow.interfaces.BaseNode",
+      "workflow.interfaces.NodeResult",
+      "workflow.context.WorkflowContext",
+      "workflow.registry.NodeRegistry",
+      "workflow.models.WorkflowDef",
+      "workflow.models.NodeDef",
+      "workflow.models.EdgeDef",
+      "app.core.graph.extract_node",
+      "app.core.graph.validate_node",
+      "validation.validation_platform",
+      "traceback"
+    ],
+    "classes": [
+      "LegacyExtractNode",
+      "LegacyValidateNode",
+      "LegacyHumanReviewNode"
+    ],
+    "functions": [
+      "get_intake_workflow_def",
+      "execute",
+      "validate_config",
+      "execute",
+      "validate_config",
+      "execute",
+      "validate_config"
+    ],
+    "size": 4585
+  },
+  "core\\dependencies.py": {
+    "imports": [
+      "functools.lru_cache",
+      "os",
+      "rag.providers.gemini_llm.GeminiLLM",
+      "rag.providers.gemini_embedding.GeminiEmbeddingProvider",
+      "rag.vectorstores.chroma_store.ChromaVectorStore",
+      "rag.retrievers.core_retriever.CoreRetriever"
+    ],
+    "classes": [],
+    "functions": [
+      "get_llm_provider",
+      "get_embedding_provider",
+      "get_vector_store",
+      "get_retriever"
+    ],
+    "size": 1298
+  },
+  "core\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 19
+  },
+  "domain_packs\\registry.py": {
+    "imports": [
+      "os",
+      "importlib",
+      "logging",
+      "inspect",
+      "typing.Dict",
+      "typing.Any",
+      "typing.Type",
+      "typing.Optional",
+      "rag.interfaces.domain_agent.BaseDomainAgent",
+      "rag.interfaces.retriever.BaseRetriever",
+      "rag.interfaces.llm.BaseLLMProvider"
+    ],
+    "classes": [
+      "DomainRegistry"
+    ],
+    "functions": [
+      "__init__",
+      "_load_agents",
+      "_register_agent_from_module",
+      "get_agent",
+      "list_domains"
+    ],
+    "size": 2776
+  },
+  "domain_packs\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "domain_packs\\agriculture\\agent.py": {
+    "imports": [
+      "os",
+      "json",
+      "uuid",
+      "yaml",
+      "rag.interfaces.retriever.BaseRetriever",
+      "rag.interfaces.llm.BaseLLMProvider",
+      "rag.interfaces.domain_agent.BaseDomainAgent",
+      "rag.pipelines.generator.RAGGenerator",
+      "rag.agentic.nodes.AgenticNodes",
+      "rag.agentic.graph.create_agentic_graph",
+      "memory.session_memory.conversation_store",
+      "memory.entity_memory.MemoryExtractor",
+      "threading",
+      "rag.utils.rule_engine.RuleEngine",
+      "rag.utils.audit_logger.audit_logger",
+      "rag.evaluation.llm_judge.LLMJudgeEvaluator",
+      "domain_packs.agriculture.knowledge.graph.AgricultureKnowledgeGraph",
+      "workflow.engine.WorkflowEngine",
+      "workflow.registry.NodeRegistry",
+      "workflow.persistence.JSONFileWorkflowRepository",
+      "workflow.models.WorkflowExecution",
+      "workflows.eudr_compliance.build_eudr_workflow",
+      "logging",
+      "logging",
+      "registries.capability_registry.CapabilityRegistry"
+    ],
+    "classes": [
+      "AgricultureAgent"
+    ],
+    "functions": [
+      "name",
+      "__init__",
+      "ask",
+      "ask_stream",
+      "run_workflow"
+    ],
+    "size": 10089
+  },
+  "domain_packs\\agriculture\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "domain_packs\\agriculture\\knowledge\\graph.py": {
+    "imports": [
+      "json",
+      "networkx",
+      "typing.List",
+      "typing.Dict",
+      "typing.Any",
+      "typing.Optional"
+    ],
+    "classes": [
+      "AgricultureKnowledgeGraph"
+    ],
+    "functions": [
+      "__init__",
+      "add_node",
+      "add_edge",
+      "add_farm_to_lot",
+      "add_lot_to_shipment",
+      "get_affected_shipments",
+      "get_provenance",
+      "save_to_json",
+      "load_from_json"
+    ],
+    "size": 4148
+  },
+  "domain_packs\\agriculture\\prompts\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "domain_packs\\agriculture\\reports\\base_report.py": {
+    "imports": [
+      "json",
+      "typing.Dict",
+      "typing.Any",
+      "jinja2.Template"
+    ],
+    "classes": [
+      "BaseReport"
+    ],
+    "functions": [
+      "__init__",
+      "_process_data",
+      "to_json",
+      "to_html"
+    ],
+    "size": 1105
+  },
+  "domain_packs\\agriculture\\rules\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "domain_packs\\agriculture\\verification\\evidence_verifier.py": {
+    "imports": [
+      "typing.Dict",
+      "typing.Any",
+      "typing.Tuple",
+      "domain_packs.agriculture.knowledge.graph.AgricultureKnowledgeGraph"
+    ],
+    "classes": [
+      "CrossDocumentVerifier",
+      "TraceabilityVerifier"
+    ],
+    "functions": [
+      "verify_entity_match",
+      "__init__",
+      "verify_farm_in_supply_chain"
+    ],
+    "size": 2009
+  },
+  "domain_packs\\agriculture\\workflows\\eudr_compliance.py": {
+    "imports": [
+      "workflow.models.WorkflowDef",
+      "workflow.models.NodeDef",
+      "workflow.models.EdgeDef",
+      "workflow.models.EdgeCondition"
+    ],
+    "classes": [],
+    "functions": [
+      "build_eudr_workflow"
+    ],
+    "size": 4980
+  },
+  "domain_packs\\agriculture\\workflows\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 20
+  },
+  "domain_packs\\healthcare\\agent.py": {
+    "imports": [
+      "os",
+      "json",
+      "yaml",
+      "typing.Generator",
+      "rag.interfaces.retriever.BaseRetriever",
+      "rag.interfaces.llm.BaseLLMProvider",
+      "rag.interfaces.domain_agent.BaseDomainAgent",
+      "rag.agentic.nodes.AgenticNodes",
+      "rag.agentic.graph.create_agentic_graph",
+      "memory.session_memory.conversation_store",
+      "memory.entity_memory.MemoryExtractor",
+      "threading",
+      "rag.utils.rule_engine.RuleEngine"
+    ],
+    "classes": [
+      "HealthcareAgent"
+    ],
+    "functions": [
+      "name",
+      "__init__",
+      "ask",
+      "ask_stream"
+    ],
+    "size": 5796
+  },
+  "domain_packs\\healthcare\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "domain_packs\\sme\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "memory\\database.py": {
+    "imports": [
+      "sqlite3",
+      "os",
+      "logging",
+      "datetime.datetime"
+    ],
+    "classes": [],
+    "functions": [
+      "get_connection",
+      "init_db"
+    ],
+    "size": 2190
+  },
+  "memory\\entity_memory.py": {
+    "imports": [
+      "json",
+      "logging",
+      "datetime.datetime",
+      "typing.List",
+      "memory.database.get_connection",
+      "rag.interfaces.llm.BaseLLMProvider"
+    ],
+    "classes": [
+      "MemoryExtractor"
+    ],
+    "functions": [
+      "__init__",
+      "extract_and_store",
+      "get_facts"
+    ],
+    "size": 2518
+  },
+  "memory\\session_memory.py": {
+    "imports": [
+      "sqlite3",
+      "typing.List",
+      "typing.Dict",
+      "typing.Any",
+      "datetime.datetime",
+      "memory.database.get_connection"
+    ],
+    "classes": [
+      "SQLiteSessionMemory"
+    ],
+    "functions": [
+      "add_message",
+      "get_history",
+      "format_history_for_llm"
+    ],
+    "size": 1832
+  },
+  "observability\\context.py": {
+    "imports": [
+      "contextvars",
+      "typing.Optional"
+    ],
+    "classes": [],
+    "functions": [
+      "get_trace_id",
+      "set_trace_id",
+      "reset_trace_id"
+    ],
+    "size": 467
+  },
+  "observability\\database.py": {
+    "imports": [
+      "os",
+      "sqlite3",
+      "json",
+      "logging",
+      "datetime.datetime",
+      "typing.Any",
+      "typing.Dict",
+      "typing.List",
+      "typing.Optional"
+    ],
+    "classes": [
+      "TelemetryDB"
+    ],
+    "functions": [
+      "get_connection",
+      "init_db",
+      "log_trace",
+      "update_trace_latency",
+      "log_span",
+      "log_event"
+    ],
+    "size": 4770
+  },
+  "rag\\app_context.py": {
+    "imports": [
+      "os",
+      "dotenv.load_dotenv",
+      "rag.providers.gemini_embedding.GeminiEmbeddingProvider",
+      "rag.vectorstores.chroma_store.ChromaVectorStore",
+      "rag.retrievers.core_retriever.CoreRetriever",
+      "rag.providers.gemini_llm.GeminiLLM"
+    ],
+    "classes": [
+      "AppContext"
+    ],
+    "functions": [
+      "__new__",
+      "_initialize"
+    ],
+    "size": 2024
+  },
+  "rag\\models.py": {
+    "imports": [
+      "typing.Any",
+      "typing.Dict",
+      "typing.List",
+      "typing.Optional",
+      "pydantic.BaseModel",
+      "pydantic.Field",
+      "datetime.datetime",
+      "enum.Enum"
+    ],
+    "classes": [
+      "SourceType",
+      "KnowledgeItem",
+      "Document",
+      "Chunk"
+    ],
+    "functions": [],
+    "size": 1352
+  },
+  "rag\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "rag\\agentic\\graph.py": {
+    "imports": [
+      "langgraph.graph.StateGraph",
+      "langgraph.graph.END",
+      "rag.agentic.state.AgentState",
+      "rag.agentic.nodes.AgenticNodes"
+    ],
+    "classes": [],
+    "functions": [
+      "create_agentic_graph",
+      "route_after_plan",
+      "route_after_reflect"
+    ],
+    "size": 1711
+  },
+  "rag\\agentic\\nodes.py": {
+    "imports": [
+      "json",
+      "logging",
+      "typing.List",
+      "typing.Dict",
+      "typing.Any",
+      "rag.agentic.state.AgentState",
+      "rag.interfaces.llm.BaseLLMProvider",
+      "rag.interfaces.retriever.BaseRetriever"
+    ],
+    "classes": [
+      "AgenticNodes"
+    ],
+    "functions": [
+      "__init__",
+      "planner_node",
+      "retrieve_node",
+      "reflect_node",
+      "rewrite_node",
+      "generate_node"
+    ],
+    "size": 7304
+  },
+  "rag\\agentic\\state.py": {
+    "imports": [
+      "typing.TypedDict",
+      "typing.List",
+      "typing.Dict",
+      "typing.Any",
+      "typing.Optional",
+      "rag.models.Chunk"
+    ],
+    "classes": [
+      "AgentState"
+    ],
+    "functions": [],
+    "size": 615
+  },
+  "rag\\api\\__init__.py": {
+    "error": "invalid non-printable character U+FEFF (<unknown>, line 1)"
+  },
+  "rag\\cache\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "rag\\chunkers\\langchain_chunker.py": {
+    "imports": [
+      "uuid",
+      "typing.List",
+      "langchain.text_splitter.RecursiveCharacterTextSplitter",
+      "rag.interfaces.chunker.BaseChunker",
+      "rag.models.Document",
+      "rag.models.Chunk"
+    ],
+    "classes": [
+      "LangchainChunker"
+    ],
+    "functions": [
+      "__init__",
+      "split"
+    ],
+    "size": 1597
+  },
+  "rag\\chunkers\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "rag\\context\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "rag\\embeddings\\sentence_transformer.py": {
+    "imports": [
+      "typing.List",
+      "rag.interfaces.embedding.BaseEmbeddingProvider",
+      "sentence_transformers.SentenceTransformer"
+    ],
+    "classes": [
+      "SentenceTransformerSingleton",
+      "LocalEmbeddingProvider"
+    ],
+    "functions": [
+      "__new__",
+      "_load_model",
+      "encode",
+      "__init__",
+      "embed_query",
+      "embed_documents"
+    ],
+    "size": 2166
+  },
+  "rag\\embeddings\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "rag\\evaluation\\llm_judge.py": {
+    "imports": [
+      "logging",
+      "json",
+      "os",
+      "datetime",
+      "rag.providers.gemini_llm.GeminiLLM",
+      "jinja2",
+      "registries.capability_registry.CapabilityRegistry",
+      "memory.database.get_connection"
+    ],
+    "classes": [
+      "LLMJudgeEvaluator"
+    ],
+    "functions": [
+      "__init__",
+      "_get_prompt",
+      "evaluate"
+    ],
+    "size": 5534
+  },
+  "rag\\evaluators\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "rag\\ingestion\\detector.py": {
+    "imports": [
+      "os",
+      "rag.interfaces.parser.BaseParser",
+      "rag.models.SourceType",
+      "rag.parsers.pdf_parser.PDFParser",
+      "rag.parsers.image_parser.ImageParser"
+    ],
+    "classes": [
+      "FileDetector"
+    ],
+    "functions": [
+      "get_source_type",
+      "get_parser",
+      "detect_and_parse"
+    ],
+    "size": 2122
+  },
+  "rag\\ingestion\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "rag\\interfaces\\chunker.py": {
+    "imports": [
+      "abc.ABC",
+      "abc.abstractmethod",
+      "typing.List",
+      "rag.models.Document",
+      "rag.models.Chunk"
+    ],
+    "classes": [
+      "BaseChunker"
+    ],
+    "functions": [
+      "split"
+    ],
+    "size": 612
+  },
+  "rag\\interfaces\\domain_agent.py": {
+    "imports": [
+      "abc.ABC",
+      "abc.abstractmethod",
+      "typing.AsyncGenerator",
+      "typing.Dict",
+      "typing.Any",
+      "typing.Generator"
+    ],
+    "classes": [
+      "BaseDomainAgent"
+    ],
+    "functions": [
+      "name",
+      "ask",
+      "ask_stream"
+    ],
+    "size": 974
+  },
+  "rag\\interfaces\\embedding.py": {
+    "imports": [
+      "abc.ABC",
+      "abc.abstractmethod",
+      "typing.List"
+    ],
+    "classes": [
+      "BaseEmbeddingProvider"
+    ],
+    "functions": [
+      "embed_query",
+      "embed_documents"
+    ],
+    "size": 828
+  },
+  "rag\\interfaces\\llm.py": {
+    "imports": [
+      "abc.ABC",
+      "abc.abstractmethod"
+    ],
+    "classes": [
+      "BaseLLMProvider"
+    ],
+    "functions": [
+      "generate",
+      "generate_stream"
+    ],
+    "size": 855
+  },
+  "rag\\interfaces\\parser.py": {
+    "imports": [
+      "abc.ABC",
+      "abc.abstractmethod",
+      "typing.List",
+      "typing.Optional",
+      "rag.models.Document",
+      "rag.models.SourceType"
+    ],
+    "classes": [
+      "BaseParser"
+    ],
+    "functions": [
+      "parse"
+    ],
+    "size": 877
+  },
+  "rag\\interfaces\\retriever.py": {
+    "imports": [
+      "abc.ABC",
+      "abc.abstractmethod",
+      "typing.List",
+      "typing.Dict",
+      "typing.Any",
+      "typing.Optional",
+      "rag.models.Chunk"
+    ],
+    "classes": [
+      "BaseRetriever"
+    ],
+    "functions": [
+      "retrieve"
+    ],
+    "size": 821
+  },
+  "rag\\interfaces\\vectorstore.py": {
+    "imports": [
+      "abc.ABC",
+      "abc.abstractmethod",
+      "typing.List",
+      "typing.Dict",
+      "typing.Any",
+      "typing.Optional",
+      "rag.models.Chunk"
+    ],
+    "classes": [
+      "BaseVectorStore"
+    ],
+    "functions": [
+      "add_chunks",
+      "similarity_search"
+    ],
+    "size": 1168
+  },
+  "rag\\interfaces\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "rag\\metadata\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "rag\\parsers\\image_parser.py": {
+    "imports": [
+      "uuid",
+      "typing.List",
+      "PIL.Image",
+      "rag.interfaces.parser.BaseParser",
+      "rag.models.Document",
+      "rag.models.SourceType",
+      "rag.utils.cleaning.clean_text",
+      "transformers.TrOCRProcessor",
+      "transformers.VisionEncoderDecoderModel"
+    ],
+    "classes": [
+      "TrOCRSingleton",
+      "ImageParser"
+    ],
+    "functions": [
+      "__new__",
+      "_load_model",
+      "extract_text",
+      "__init__",
+      "parse"
+    ],
+    "size": 3315
+  },
+  "rag\\parsers\\pdf_parser.py": {
+    "imports": [
+      "uuid",
+      "fitz",
+      "typing.List",
+      "rag.interfaces.parser.BaseParser",
+      "rag.models.Document",
+      "rag.models.SourceType",
+      "rag.utils.cleaning.clean_text"
+    ],
+    "classes": [
+      "PDFParser"
+    ],
+    "functions": [
+      "parse"
+    ],
+    "size": 1892
+  },
+  "rag\\parsers\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "rag\\pipelines\\generator.py": {
+    "imports": [
+      "typing.List",
+      "rag.models.Chunk",
+      "rag.interfaces.llm.BaseLLMProvider"
+    ],
+    "classes": [
+      "RAGGenerator"
+    ],
+    "functions": [
+      "__init__",
+      "build_context",
+      "build_prompt",
+      "generate_answer"
+    ],
+    "size": 2076
+  },
+  "rag\\pipelines\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "rag\\providers\\gemini_embedding.py": {
+    "imports": [
+      "os",
+      "logging",
+      "requests",
+      "typing.List",
+      "rag.interfaces.embedding.BaseEmbeddingProvider"
+    ],
+    "classes": [
+      "GeminiEmbeddingProvider"
+    ],
+    "functions": [
+      "__init__",
+      "embed_query",
+      "embed_documents"
+    ],
+    "size": 2024
+  },
+  "rag\\providers\\gemini_llm.py": {
+    "imports": [
+      "os",
+      "logging",
+      "time",
+      "uuid",
+      "rag.interfaces.llm.BaseLLMProvider",
+      "observability.context.get_trace_id",
+      "observability.database.TelemetryDB",
+      "google.generativeai",
+      "google.generativeai.types.HarmCategory",
+      "google.generativeai.types.HarmBlockThreshold"
+    ],
+    "classes": [
+      "GeminiLLM"
+    ],
+    "functions": [
+      "__init__",
+      "generate",
+      "generate_stream"
+    ],
+    "size": 6799
+  },
+  "rag\\providers\\openai_llm.py": {
+    "imports": [
+      "os",
+      "rag.interfaces.llm.BaseLLMProvider",
+      "openai.OpenAI"
+    ],
+    "classes": [
+      "OpenAILLM"
+    ],
+    "functions": [
+      "__init__",
+      "generate"
+    ],
+    "size": 1723
+  },
+  "rag\\providers\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "rag\\rerankers\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "rag\\retrievers\\core_retriever.py": {
+    "imports": [
+      "logging",
+      "typing.List",
+      "typing.Dict",
+      "typing.Any",
+      "typing.Optional",
+      "rag.interfaces.retriever.BaseRetriever",
+      "rag.interfaces.vectorstore.BaseVectorStore",
+      "rag.interfaces.embedding.BaseEmbeddingProvider",
+      "rag.interfaces.llm.BaseLLMProvider",
+      "rag.models.Chunk",
+      "rag.retrievers.reranker.CrossEncoderReranker"
+    ],
+    "classes": [
+      "CoreRetriever"
+    ],
+    "functions": [
+      "__init__",
+      "retrieve"
+    ],
+    "size": 3134
+  },
+  "rag\\retrievers\\reranker.py": {
+    "imports": [
+      "logging",
+      "typing.List",
+      "rag.models.Chunk",
+      "sentence_transformers.CrossEncoder"
+    ],
+    "classes": [
+      "CrossEncoderReranker"
+    ],
+    "functions": [
+      "__init__",
+      "rerank"
+    ],
+    "size": 2633
+  },
+  "rag\\retrievers\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "rag\\utils\\audit_logger.py": {
+    "imports": [
+      "os",
+      "json",
+      "logging",
+      "datetime.datetime",
+      "typing.Any",
+      "typing.Dict",
+      "observability.database.TelemetryDB"
+    ],
+    "classes": [
+      "AuditLogger"
+    ],
+    "functions": [
+      "_write_log",
+      "log_chat",
+      "log_ingest"
+    ],
+    "size": 1341
+  },
+  "rag\\utils\\cleaning.py": {
+    "imports": [
+      "re",
+      "unicodedata"
+    ],
+    "classes": [],
+    "functions": [
+      "clean_text"
+    ],
+    "size": 959
+  },
+  "rag\\utils\\docx_parser.py": {
+    "imports": [
+      "zipfile",
+      "xml.etree.ElementTree",
+      "io",
+      "logging"
+    ],
+    "classes": [
+      "DocxParser"
+    ],
+    "functions": [
+      "parse"
+    ],
+    "size": 1155
+  },
+  "rag\\utils\\excel_parser.py": {
+    "imports": [
+      "io",
+      "logging",
+      "openpyxl"
+    ],
+    "classes": [
+      "ExcelParser"
+    ],
+    "functions": [
+      "parse"
+    ],
+    "size": 1404
+  },
+  "rag\\utils\\pdf_parser.py": {
+    "imports": [
+      "fitz",
+      "logging"
+    ],
+    "classes": [
+      "PDFParser"
+    ],
+    "functions": [
+      "parse"
+    ],
+    "size": 582
+  },
+  "rag\\utils\\rate_limiter.py": {
+    "imports": [
+      "time",
+      "collections.defaultdict",
+      "fastapi.Request",
+      "fastapi.responses.JSONResponse",
+      "starlette.middleware.base.BaseHTTPMiddleware"
+    ],
+    "classes": [
+      "SimpleRateLimitMiddleware"
+    ],
+    "functions": [
+      "__init__",
+      "dispatch"
+    ],
+    "size": 1662
+  },
+  "rag\\utils\\rule_engine.py": {
+    "imports": [
+      "logging",
+      "typing.List"
+    ],
+    "classes": [
+      "RuleEngine"
+    ],
+    "functions": [
+      "__init__",
+      "pre_process_query",
+      "post_process_answer"
+    ],
+    "size": 1420
+  },
+  "rag\\utils\\text_splitter.py": {
+    "imports": [
+      "logging",
+      "typing.List",
+      "langchain_text_splitters.RecursiveCharacterTextSplitter"
+    ],
+    "classes": [],
+    "functions": [
+      "split_text_into_chunks"
+    ],
+    "size": 1450
+  },
+  "rag\\utils\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "rag\\vectorstores\\chroma_store.py": {
+    "imports": [
+      "os",
+      "logging",
+      "typing.List",
+      "typing.Dict",
+      "typing.Any",
+      "typing.Optional",
+      "rag.interfaces.vectorstore.BaseVectorStore",
+      "rag.interfaces.embedding.BaseEmbeddingProvider",
+      "rag.models.Chunk",
+      "chromadb",
+      "chromadb.config.Settings"
+    ],
+    "classes": [
+      "ChromaVectorStore"
+    ],
+    "functions": [
+      "__init__",
+      "add_chunks",
+      "similarity_search"
+    ],
+    "size": 5361
+  },
+  "rag\\vectorstores\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 0
+  },
+  "registries\\capability_registry.py": {
+    "imports": [
+      "os",
+      "yaml",
+      "json",
+      "logging",
+      "typing.Dict",
+      "typing.Any",
+      "typing.List",
+      "typing.Optional",
+      "importlib"
+    ],
+    "classes": [
+      "CapabilityRegistry"
+    ],
+    "functions": [
+      "__init__",
+      "_load_all_packs",
+      "_load_pack",
+      "_load_ui_schemas",
+      "get_capability",
+      "get_workflow",
+      "list_capabilities"
+    ],
+    "size": 4820
+  },
+  "registries\\__init__.py": {
+    "imports": [
+      "os",
+      "sys"
+    ],
+    "classes": [],
+    "functions": [],
+    "size": 186
+  },
+  "scripts\\preload_kb.py": {
+    "imports": [
+      "os",
+      "sys",
+      "fastapi.testclient.TestClient",
+      "main.app"
+    ],
+    "classes": [],
+    "functions": [
+      "preload_kb"
+    ],
+    "size": 2384
+  },
+  "tests\\test_api_v1.py": {
+    "imports": [
+      "fastapi.testclient.TestClient",
+      "main.app"
+    ],
+    "classes": [],
+    "functions": [
+      "test_api_v1_rag_status",
+      "test_api_v1_workflow_node_types"
+    ],
+    "size": 343
+  },
+  "tests\\test_async_evaluation.py": {
+    "imports": [
+      "pytest",
+      "time",
+      "unittest.mock.MagicMock",
+      "domain_packs.agriculture.agent.AgricultureAgent",
+      "rag.interfaces.retriever.BaseRetriever",
+      "rag.interfaces.llm.BaseLLMProvider"
+    ],
+    "classes": [
+      "DummyDoc",
+      "MockRetriever",
+      "MockLLM"
+    ],
+    "functions": [
+      "test_async_evaluation_performance",
+      "__init__",
+      "retrieve",
+      "store_document",
+      "generate",
+      "agenerate",
+      "generate_stream",
+      "slow_evaluate"
+    ],
+    "size": 1695
+  },
+  "tests\\test_capability_decoupling.py": {
+    "imports": [
+      "pytest",
+      "os",
+      "registries.capability_registry.CapabilityRegistry"
+    ],
+    "classes": [],
+    "functions": [
+      "test_capability_registry_workflow_loading"
+    ],
+    "size": 871
+  },
+  "tests\\test_capability_registry.py": {
+    "imports": [
+      "os",
+      "sys",
+      "pytest",
+      "registries.capability_registry.CapabilityRegistry"
+    ],
+    "classes": [],
+    "functions": [
+      "test_capability_registry_loads_agriculture",
+      "test_capability_registry_list_all"
+    ],
+    "size": 1239
+  },
+  "tests\\test_database_centralization.py": {
+    "imports": [
+      "os",
+      "sqlite3",
+      "memory.database.get_connection",
+      "observability.database.get_connection",
+      "workflow.engine.WorkflowEngine",
+      "memory.database",
+      "observability.database"
+    ],
+    "classes": [],
+    "functions": [
+      "test_databases_are_in_data_dir"
+    ],
+    "size": 1333
+  },
+  "tests\\test_dependencies.py": {
+    "imports": [
+      "pytest",
+      "core.dependencies.get_llm_provider",
+      "core.dependencies.get_embedding_provider",
+      "core.dependencies.get_vector_store"
+    ],
+    "classes": [],
+    "functions": [
+      "test_singleton_providers"
+    ],
+    "size": 835
+  },
+  "tests\\test_hitl.py": {
+    "imports": [
+      "os",
+      "sys",
+      "pytest",
+      "fastapi.testclient.TestClient",
+      "uuid",
+      "main.app"
+    ],
+    "classes": [],
+    "functions": [
+      "test_hitl_workflow_lifecycle"
+    ],
+    "size": 2401
+  },
+  "tests\\test_validation_platform.py": {
+    "imports": [
+      "pytest",
+      "asyncio",
+      "sys",
+      "os",
+      "validation.models.Rule",
+      "validation.engine.validation_platform",
+      "validation.engine.validation_platform"
+    ],
+    "classes": [],
+    "functions": [
+      "test_validation_platform_static_rule",
+      "test_validation_platform_tool_rule"
+    ],
+    "size": 1653
+  },
+  "validation\\engine.py": {
+    "imports": [
+      "asyncio",
+      "typing.Any",
+      "typing.Dict",
+      "typing.List",
+      "models.Rule",
+      "models.ValidationReport",
+      "models.RiskFlag",
+      "registry.EvaluatorRegistry",
+      ".evaluators",
+      ".tools"
+    ],
+    "classes": [
+      "ValidationPlanner",
+      "BusinessValidationPlatform"
+    ],
+    "functions": [
+      "__init__",
+      "plan",
+      "__init__",
+      "validate",
+      "_run_rule"
+    ],
+    "size": 4560
+  },
+  "validation\\models.py": {
+    "imports": [
+      "datetime",
+      "typing.Any",
+      "typing.Dict",
+      "typing.List",
+      "typing.Optional",
+      "pydantic.BaseModel",
+      "pydantic.Field"
+    ],
+    "classes": [
+      "Rule",
+      "RiskFlag",
+      "ValidationResult",
+      "ValidationReport"
+    ],
+    "functions": [],
+    "size": 1829
+  },
+  "validation\\registry.py": {
+    "imports": [
+      "typing.Dict",
+      "typing.Type",
+      "typing.Any",
+      "os"
+    ],
+    "classes": [
+      "EvaluatorRegistry",
+      "ToolRegistry",
+      "PromptRegistry"
+    ],
+    "functions": [
+      "register",
+      "get",
+      "register",
+      "get",
+      "list_tools",
+      "get_prompt",
+      "decorator",
+      "decorator"
+    ],
+    "size": 2109
+  },
+  "validation\\__init__.py": {
+    "imports": [
+      "engine.BusinessValidationPlatform",
+      "engine.validation_platform",
+      "models.Rule",
+      "models.ValidationResult",
+      "models.ValidationReport",
+      "models.RiskFlag",
+      "registry.EvaluatorRegistry",
+      "registry.ToolRegistry",
+      "registry.PromptRegistry"
+    ],
+    "classes": [],
+    "functions": [],
+    "size": 427
+  },
+  "validation\\evaluators\\ai.py": {
+    "imports": [
+      "typing.Any",
+      "typing.Dict",
+      "pydantic.BaseModel",
+      "pydantic.Field",
+      "json",
+      "base.BaseEvaluator",
+      "models.Rule",
+      "models.ValidationResult",
+      "models.RiskFlag",
+      "registry.EvaluatorRegistry",
+      "registry.PromptRegistry",
+      "app.core.llm.llm_service"
+    ],
+    "classes": [
+      "AIEvaluationResult",
+      "AIEvaluator"
+    ],
+    "functions": [
+      "evaluate"
+    ],
+    "size": 3308
+  },
+  "validation\\evaluators\\base.py": {
+    "imports": [
+      "abc.ABC",
+      "abc.abstractmethod",
+      "typing.Any",
+      "typing.Dict",
+      "models.Rule",
+      "models.ValidationResult"
+    ],
+    "classes": [
+      "BaseEvaluator"
+    ],
+    "functions": [
+      "evaluate"
+    ],
+    "size": 403
+  },
+  "validation\\evaluators\\knowledge_evaluator.py": {
+    "imports": [
+      "typing.Any",
+      "typing.Dict",
+      "validation.evaluators.base.BaseEvaluator",
+      "validation.models.Rule",
+      "validation.models.ValidationResult",
+      "domain_packs.agriculture.knowledge.graph.AgricultureKnowledgeGraph",
+      "domain_packs.agriculture.verification.evidence_verifier.TraceabilityVerifier"
+    ],
+    "classes": [
+      "KnowledgeGraphEvaluator"
+    ],
+    "functions": [
+      "__init__",
+      "evaluate"
+    ],
+    "size": 1724
+  },
+  "validation\\evaluators\\static.py": {
+    "imports": [
+      "typing.Any",
+      "typing.Dict",
+      "base.BaseEvaluator",
+      "models.Rule",
+      "models.ValidationResult",
+      "registry.EvaluatorRegistry"
+    ],
+    "classes": [
+      "StaticEvaluator"
+    ],
+    "functions": [
+      "_get_value",
+      "_is_empty",
+      "_as_number",
+      "evaluate"
+    ],
+    "size": 2516
+  },
+  "validation\\evaluators\\tool.py": {
+    "imports": [
+      "typing.Any",
+      "typing.Dict",
+      "base.BaseEvaluator",
+      "models.Rule",
+      "models.ValidationResult",
+      "models.RiskFlag",
+      "registry.EvaluatorRegistry",
+      "registry.ToolRegistry"
+    ],
+    "classes": [
+      "ToolEvaluator"
+    ],
+    "functions": [
+      "evaluate"
+    ],
+    "size": 2395
+  },
+  "validation\\evaluators\\__init__.py": {
+    "imports": [
+      "base.BaseEvaluator",
+      "static.StaticEvaluator",
+      "tool.ToolEvaluator",
+      "ai.AIEvaluator"
+    ],
+    "classes": [],
+    "functions": [],
+    "size": 208
+  },
+  "validation\\tools\\anomaly.py": {
+    "imports": [
+      "torch",
+      "torch.nn",
+      "numpy",
+      "typing.Dict",
+      "typing.List",
+      "typing.Optional",
+      "typing.Any",
+      "base.BaseTool",
+      "registry.ToolRegistry"
+    ],
+    "classes": [
+      "AnomalyAutoencoder",
+      "AnomalyDetectionService",
+      "AnomalyTool"
+    ],
+    "functions": [
+      "__init__",
+      "forward",
+      "__init__",
+      "detect",
+      "execute"
+    ],
+    "size": 3715
+  },
+  "validation\\tools\\base.py": {
+    "imports": [
+      "abc.ABC",
+      "abc.abstractmethod",
+      "typing.Any",
+      "typing.Dict"
+    ],
+    "classes": [
+      "BaseTool"
+    ],
+    "functions": [
+      "execute"
+    ],
+    "size": 450
+  },
+  "validation\\tools\\stubs.py": {
+    "imports": [
+      "typing.Any",
+      "typing.Dict",
+      "base.BaseTool",
+      "registry.ToolRegistry"
+    ],
+    "classes": [
+      "OCRTool",
+      "GeospatialTool",
+      "QRTool"
+    ],
+    "functions": [
+      "execute",
+      "execute",
+      "execute"
+    ],
+    "size": 850
+  },
+  "validation\\tools\\__init__.py": {
+    "imports": [
+      "base.BaseTool",
+      "anomaly.AnomalyTool",
+      "stubs.OCRTool",
+      "stubs.GeospatialTool",
+      "stubs.QRTool"
+    ],
+    "classes": [],
+    "functions": [],
+    "size": 189
+  },
+  "workflow\\context.py": {
+    "imports": [
+      "copy",
+      "typing.Any",
+      "typing.Dict",
+      "typing.List",
+      "typing.Optional",
+      "re"
+    ],
+    "classes": [
+      "WorkflowContext"
+    ],
+    "functions": [
+      "__init__",
+      "to_dict",
+      "from_dict",
+      "get",
+      "set",
+      "get_node_output",
+      "set_node_output",
+      "has",
+      "snapshot",
+      "get_history",
+      "render_template",
+      "replace_var"
+    ],
+    "size": 2764
+  },
+  "workflow\\engine.py": {
+    "imports": [
+      "typing.Dict",
+      "typing.Any",
+      "typing.Optional",
+      "typing.List",
+      "datetime.datetime",
+      "traceback",
+      "uuid",
+      "sqlite3",
+      "langgraph.graph.StateGraph",
+      "langgraph.graph.START",
+      "langgraph.graph.END",
+      "langgraph.checkpoint.sqlite.SqliteSaver",
+      "langgraph.checkpoint.memory.MemorySaver",
+      "os",
+      "langchain_core.runnables.RunnableConfig",
+      "models.WorkflowDef",
+      "models.WorkflowExecution",
+      "models.NodeExecution",
+      "models.WorkflowStatus",
+      "models.NodeStatus",
+      "models.ErrorStrategy",
+      "context.WorkflowContext",
+      "registry.NodeRegistry",
+      "persistence.BaseWorkflowRepository",
+      "graph.state.WorkflowState",
+      "rag.interfaces.llm.BaseLLMProvider",
+      "rag.interfaces.retriever.BaseRetriever"
+    ],
+    "classes": [
+      "WorkflowEngine"
+    ],
+    "functions": [
+      "__init__",
+      "_get_or_compile_graph",
+      "execute",
+      "resume",
+      "get_execution",
+      "list_executions",
+      "node_func",
+      "route_start",
+      "route_single",
+      "route_multi"
+    ],
+    "size": 13806
+  },
+  "workflow\\interfaces.py": {
+    "imports": [
+      "abc.ABC",
+      "abc.abstractmethod",
+      "typing.Any",
+      "typing.Dict",
+      "typing.List",
+      "typing.Optional",
+      "typing.ClassVar",
+      "context.WorkflowContext"
+    ],
+    "classes": [
+      "NodeResult",
+      "BaseNode"
+    ],
+    "functions": [
+      "__init__",
+      "execute",
+      "validate_config",
+      "get_required_context_keys"
+    ],
+    "size": 1285
+  },
+  "workflow\\models.py": {
+    "imports": [
+      "enum.Enum",
+      "typing.Any",
+      "typing.Dict",
+      "typing.List",
+      "typing.Optional",
+      "pydantic.BaseModel",
+      "pydantic.Field",
+      "datetime.datetime",
+      "uuid"
+    ],
+    "classes": [
+      "NodeStatus",
+      "WorkflowStatus",
+      "ErrorStrategy",
+      "EdgeCondition",
+      "EdgeDef",
+      "NodeDef",
+      "WorkflowDef",
+      "NodeExecution",
+      "WorkflowExecution"
+    ],
+    "functions": [],
+    "size": 2967
+  },
+  "workflow\\persistence.py": {
+    "imports": [
+      "abc.ABC",
+      "abc.abstractmethod",
+      "typing.List",
+      "typing.Optional",
+      "typing.Dict",
+      "json",
+      "os",
+      "models.WorkflowDef",
+      "models.WorkflowExecution"
+    ],
+    "classes": [
+      "BaseWorkflowRepository",
+      "MemoryWorkflowRepository",
+      "JSONFileWorkflowRepository"
+    ],
+    "functions": [
+      "save_definition",
+      "get_definition",
+      "list_definitions",
+      "delete_definition",
+      "save_execution",
+      "get_execution",
+      "list_executions",
+      "__init__",
+      "save_definition",
+      "get_definition",
+      "list_definitions",
+      "delete_definition",
+      "save_execution",
+      "get_execution",
+      "list_executions",
+      "__init__",
+      "_read_defs",
+      "_write_defs",
+      "_read_execs",
+      "_write_execs",
+      "save_definition",
+      "get_definition",
+      "list_definitions",
+      "delete_definition",
+      "save_execution",
+      "get_execution",
+      "list_executions"
+    ],
+    "size": 5444
+  },
+  "workflow\\registry.py": {
+    "imports": [
+      "typing.Dict",
+      "typing.Type",
+      "typing.List",
+      "typing.Optional",
+      "interfaces.BaseNode",
+      "models.WorkflowDef"
+    ],
+    "classes": [
+      "NodeRegistry"
+    ],
+    "functions": [
+      "register",
+      "create",
+      "get",
+      "list_types",
+      "validate_workflow",
+      "decorator"
+    ],
+    "size": 1607
+  },
+  "workflow\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 35
+  },
+  "workflow\\api\\__init__.py": {
+    "imports": [],
+    "classes": [],
+    "functions": [],
+    "size": 14
+  },
+  "workflow\\graph\\state.py": {
+    "imports": [
+      "typing.TypedDict",
+      "typing.Dict",
+      "typing.Any",
+      "typing.List",
+      "typing.Optional",
+      "context.WorkflowContext"
+    ],
+    "classes": [
+      "WorkflowState"
+    ],
+    "functions": [],
+    "size": 479
+  },
+  "workflow\\graph\\__init__.py": {
+    "imports": [
+      "state.WorkflowState"
+    ],
+    "classes": [],
+    "functions": [],
+    "size": 62
+  },
+  "workflow\\nodes\\condition_node.py": {
+    "imports": [
+      "typing.Dict",
+      "typing.Any",
+      "typing.List",
+      "interfaces.BaseNode",
+      "interfaces.NodeResult",
+      "context.WorkflowContext",
+      "registry.NodeRegistry"
+    ],
+    "classes": [
+      "ConditionNode"
+    ],
+    "functions": [
+      "execute",
+      "validate_config"
+    ],
+    "size": 2411
+  },
+  "workflow\\nodes\\human_review_node.py": {
+    "imports": [
+      "typing.Dict",
+      "typing.Any",
+      "typing.List",
+      "interfaces.BaseNode",
+      "interfaces.NodeResult",
+      "context.WorkflowContext",
+      "registry.NodeRegistry"
+    ],
+    "classes": [
+      "HumanReviewNode"
+    ],
+    "functions": [
+      "execute",
+      "validate_config"
+    ],
+    "size": 1690
+  },
+  "workflow\\nodes\\llm_node.py": {
+    "imports": [
+      "typing.Dict",
+      "typing.Any",
+      "typing.List",
+      "interfaces.BaseNode",
+      "interfaces.NodeResult",
+      "context.WorkflowContext",
+      "registry.NodeRegistry",
+      "asyncio"
+    ],
+    "classes": [
+      "LLMNode"
+    ],
+    "functions": [
+      "execute",
+      "validate_config"
+    ],
+    "size": 1987
+  },
+  "workflow\\nodes\\output_node.py": {
+    "imports": [
+      "typing.Dict",
+      "typing.Any",
+      "typing.List",
+      "interfaces.BaseNode",
+      "interfaces.NodeResult",
+      "context.WorkflowContext",
+      "registry.NodeRegistry"
+    ],
+    "classes": [
+      "OutputNode"
+    ],
+    "functions": [
+      "execute",
+      "validate_config"
+    ],
+    "size": 966
+  },
+  "workflow\\nodes\\rag_node.py": {
+    "imports": [
+      "typing.Dict",
+      "typing.Any",
+      "typing.List",
+      "interfaces.BaseNode",
+      "interfaces.NodeResult",
+      "context.WorkflowContext",
+      "registry.NodeRegistry",
+      "asyncio"
+    ],
+    "classes": [
+      "RAGNode"
+    ],
+    "functions": [
+      "execute",
+      "validate_config"
+    ],
+    "size": 2190
+  },
+  "workflow\\nodes\\transform_node.py": {
+    "imports": [
+      "typing.Dict",
+      "typing.Any",
+      "typing.List",
+      "json",
+      "interfaces.BaseNode",
+      "interfaces.NodeResult",
+      "context.WorkflowContext",
+      "registry.NodeRegistry"
+    ],
+    "classes": [
+      "TransformNode"
+    ],
+    "functions": [
+      "execute",
+      "validate_config"
+    ],
+    "size": 2436
+  },
+  "workflow\\nodes\\validation_node.py": {
+    "imports": [
+      "typing.Dict",
+      "typing.Any",
+      "typing.List",
+      "interfaces.BaseNode",
+      "interfaces.NodeResult",
+      "context.WorkflowContext",
+      "registry.NodeRegistry",
+      "validation.validation_platform",
+      "sys",
+      "os",
+      "validation.validation_platform"
+    ],
+    "classes": [
+      "ValidationNode"
+    ],
+    "functions": [
+      "execute",
+      "validate_config"
+    ],
+    "size": 1788
+  },
+  "workflow\\nodes\\__init__.py": {
+    "imports": [
+      "llm_node.LLMNode",
+      "rag_node.RAGNode",
+      "condition_node.ConditionNode",
+      "human_review_node.HumanReviewNode",
+      "transform_node.TransformNode",
+      "validation_node.ValidationNode",
+      "output_node.OutputNode"
+    ],
+    "classes": [],
+    "functions": [],
+    "size": 421
+  }
+}

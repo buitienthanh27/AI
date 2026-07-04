@@ -1,0 +1,27 @@
+{
+  "title": "Duyệt khoản vay Nông nghiệp",
+  "type": "object",
+  "properties": {
+    "certificate": {
+      "type": "string",
+      "title": "Giấy chứng nhận",
+      "description": "Ảnh hoặc PDF giấy chứng nhận VietGAP/GlobalGAP"
+    },
+    "temperature": {
+      "type": "number",
+      "title": "Nhiệt độ (°C)",
+      "description": "Nhiệt độ hiện tại của nông sản"
+    },
+    "action": {
+      "type": "string",
+      "title": "Hành động",
+      "enum": ["APPROVE", "REJECT", "EDIT"]
+    },
+    "comment": {
+      "type": "string",
+      "title": "Lý do",
+      "description": "Lý do duyệt hoặc từ chối"
+    }
+  },
+  "required": ["action", "comment"]
+}
