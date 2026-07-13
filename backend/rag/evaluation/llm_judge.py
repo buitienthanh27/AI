@@ -2,7 +2,7 @@ import logging
 import json
 import os
 import datetime
-from rag.providers.gemini_llm import GeminiLLM
+from rag.interfaces.llm import BaseLLMProvider
 
 logger = logging.getLogger(__name__)
 
@@ -13,12 +13,16 @@ class LLMJudgeEvaluator:
     1. Faithfulness: Is the answer derived ONLY from the provided context?
     2. Answer Relevance: Does the answer directly address the query?
     """
-    def __init__(self, llm: GeminiLLM = None, registry=None):
-        self.llm = llm or GeminiLLM()
+    def __init__(self, llm: BaseLLMProvider = None, registry=None):
+        if llm is None:
+            from core.dependencies import get_llm_provider
+
+            llm = get_llm_provider()
+        self.llm = llm
         # We can optionally pass registry, else it imports it.
         if registry is None:
-            from registries.capability_registry import CapabilityRegistry
-            self.registry = CapabilityRegistry()
+            from registries.capability_registry import get_capability_registry
+            self.registry = get_capability_registry()
         else:
             self.registry = registry
             
@@ -26,12 +30,25 @@ class LLMJudgeEvaluator:
         if not domain or domain == "default":
             return fallback_prompt
             
-        cap = self.registry.get_capability(domain)
-        if not cap:
+        try:
+            cap = self.registry.get_capability(domain)
+        except Exception as e:
+            logger.error(f"Failed to resolve capability prompt for domain {domain}: {e}")
+            return fallback_prompt
+
+        if not isinstance(cap, dict):
             return fallback_prompt
             
         pack_path = cap.get("path")
+        if not pack_path:
+            return fallback_prompt
+
+        pack_path = os.path.abspath(str(pack_path))
         prompt_path = os.path.join(pack_path, "prompts", "evaluator", f"{prompt_type}.md")
+        prompt_path = os.path.abspath(prompt_path)
+        if os.path.commonpath([pack_path, prompt_path]) != pack_path:
+            logger.error(f"Refusing to load evaluator prompt outside pack path: {prompt_path}")
+            return fallback_prompt
         
         if os.path.exists(prompt_path):
             try:

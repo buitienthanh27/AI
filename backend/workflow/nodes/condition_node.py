@@ -16,7 +16,19 @@ class ConditionNode(BaseNode):
             value = cond.get("value")
             target_node = cond.get("target_node")
             
-            context_val = context.get(field)
+            # Hỗ trợ lấy giá trị lồng nhau qua dấu chấm (ví dụ: parsed_analysis.compliance_score)
+            if field and "." in field:
+                parts = field.split(".")
+                context_val = context.get(parts[0])
+                for part in parts[1:]:
+                    if isinstance(context_val, dict):
+                        context_val = context_val.get(part)
+                    else:
+                        context_val = None
+                        break
+            else:
+                context_val = context.get(field)
+                
             if context_val is None:
                 continue
                 

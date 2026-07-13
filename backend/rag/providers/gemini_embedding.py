@@ -1,6 +1,5 @@
 import os
 import logging
-import requests
 from typing import List
 from rag.interfaces.embedding import BaseEmbeddingProvider
 
@@ -24,6 +23,11 @@ class GeminiEmbeddingProvider(BaseEmbeddingProvider):
         self.base_url = f"https://generativelanguage.googleapis.com/v1beta/models/{self.model_name}:embedContent?key={self.api_key}"
 
     def embed_query(self, text: str) -> List[float]:
+        try:
+            import requests
+        except ImportError as exc:
+            raise ImportError("requests library is not installed. Run `pip install requests`") from exc
+
         payload = {
             "model": f"models/{self.model_name}",
             "content": {

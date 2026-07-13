@@ -26,6 +26,8 @@ function renderField(
   if (field.type === "textarea") {
     return (
       <textarea
+        title={field.label}
+        placeholder={(field as { placeholder?: string }).placeholder ?? `Nhập ${field.label}`}
         value={String(value ?? "")}
         onChange={(event) => onChange(field.name, event.target.value)}
         disabled={disabled}
@@ -38,6 +40,7 @@ function renderField(
   if (field.type === "select") {
     return (
       <select
+        title={field.label}
         value={String(value ?? "")}
         onChange={(event) => onChange(field.name, event.target.value)}
         disabled={disabled}
@@ -73,6 +76,8 @@ function renderField(
 
   return (
     <input
+      title={field.label}
+      placeholder={(field as { placeholder?: string }).placeholder ?? `Nhập ${field.label}`}
       type={field.type}
       value={String(value ?? "")}
       onChange={(event) => {

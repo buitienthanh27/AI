@@ -5,6 +5,13 @@ import time
 import logging
 from tabulate import tabulate
 
+# force utf-8 stdout for Windows encoding support
+try:
+    sys.stdout = open(sys.stdout.fileno(), mode="w", encoding="utf-8", errors="replace")
+    sys.stderr = open(sys.stderr.fileno(), mode="w", encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 # Setup python path
 backend_root = os.path.dirname(os.path.abspath(__file__))
 if backend_root not in sys.path:
@@ -17,9 +24,9 @@ logger = logging.getLogger("evaluation_runner")
 from dotenv import load_dotenv
 load_dotenv(os.path.join(backend_root, ".env"))
 
+from core.dependencies import get_llm_provider
 from rag.evaluation.llm_judge import LLMJudgeEvaluator
-from rag.providers.gemini_llm import GeminiLLM
-from registries.capability_registry import CapabilityRegistry
+from registries.capability_registry import get_capability_registry
 
 def run_evaluations(prompt_version="v2"):
     dataset_path = os.path.join(backend_root, "rag", "evaluation", "golden_dataset.json")
@@ -33,9 +40,8 @@ def run_evaluations(prompt_version="v2"):
         
     logger.info(f"Loaded {len(dataset)} evaluation questions.")
     
-    registry = CapabilityRegistry()
-    evaluator = LLMJudgeEvaluator(registry=registry)
-    llm = GeminiLLM()
+    registry = get_capability_registry()
+    evaluator = LLMJudgeEvaluator(llm=get_llm_provider(), registry=registry)
     
     results = []
     
@@ -47,7 +53,7 @@ def run_evaluations(prompt_version="v2"):
         logger.info(f"--- Question {i+1}/{len(dataset)}: {query} ---")
         
         # Use actual RAG API logic to evaluate the REAL system
-        from rag.api.rag_endpoints import _get_ctx
+        from api.v1.rag import get_rag_context as _get_ctx
         ctx = _get_ctx()
         agent = ctx["domain_registry"].get_agent(domain)
         

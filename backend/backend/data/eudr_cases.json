@@ -1,0 +1,425 @@
+[
+  {
+    "case_id": "eudr-rubber-rub2026001",
+    "tenant_id": "default",
+    "approval_status": "approved",
+    "request": {
+      "commodity": "rubber",
+      "supplier_name": "Mekong Rubber Estate",
+      "batch_code": "RUB-2026-001",
+      "country_of_production": "Vietnam",
+      "total_area_ha": 12.5,
+      "production_volume_kg": 18000.0,
+      "evidence_documents": [
+        "farm_plot_geojson",
+        "land_use_certificate",
+        "purchase_contract",
+        "farmer_list",
+        "tapping_block_map",
+        "factory_delivery_note",
+        "dry_rubber_content_report"
+      ],
+      "plots": [
+        {
+          "plot_id": "PLOT-01",
+          "geometry_type": "Polygon",
+          "coordinates": [
+            [
+              [
+                106.123456,
+                11.123456
+              ],
+              [
+                106.123999,
+                11.123456
+              ],
+              [
+                106.123999,
+                11.123999
+              ],
+              [
+                106.123456,
+                11.123456
+              ]
+            ]
+          ],
+          "deforestation_alerts_after_2020": false,
+          "area_ha": null,
+          "source": "operator_upload"
+        }
+      ],
+      "operator_name": "GreenTrace Operations",
+      "tenant_id": "default"
+    },
+    "assessment": {
+      "assessment_id": "eudr-rubber-rub2026001",
+      "commodity": "rubber",
+      "supplier_name": "Mekong Rubber Estate",
+      "batch_code": "RUB-2026-001",
+      "risk_level": "low",
+      "readiness_score": 100,
+      "findings": [],
+      "missing_evidence": [],
+      "evidence_requirements": [
+        "farm_plot_geojson",
+        "land_use_certificate",
+        "purchase_contract",
+        "farmer_list",
+        "tapping_block_map",
+        "factory_delivery_note",
+        "dry_rubber_content_report"
+      ],
+      "workflow_stages": [
+        {
+          "name": "Intake normalization",
+          "status": "complete",
+          "owner": "Data operator",
+          "description": "Supplier, batch, commodity, and country data are normalized."
+        },
+        {
+          "name": "Geolocation validation",
+          "status": "complete",
+          "owner": "GIS reviewer",
+          "description": "Plot geometry and coordinate quality are checked before risk scoring."
+        },
+        {
+          "name": "Deforestation cutoff check",
+          "status": "complete",
+          "owner": "Compliance analyst",
+          "description": "Post-2020 deforestation alerts are escalated with satellite evidence."
+        },
+        {
+          "name": "Evidence completeness",
+          "status": "complete",
+          "owner": "Document controller",
+          "description": "Required commodity evidence is attached and ready for audit."
+        },
+        {
+          "name": "Risk assessment review",
+          "status": "complete",
+          "owner": "Compliance officer",
+          "description": "Deterministic rule findings are reviewed before final sign-off."
+        },
+        {
+          "name": "DDS approval",
+          "status": "ready",
+          "owner": "Authorized signatory",
+          "description": "Final due diligence statement can be drafted only after evidence review."
+        }
+      ],
+      "recommendations": [
+        "Draft the DDS package and keep the evidence version locked for audit replay.",
+        "Schedule periodic supplier data refresh before shipment consolidation."
+      ],
+      "generated_at": "2026-07-08T12:45:30.495832+00:00"
+    },
+    "dds_draft": {
+      "dds_id": "dds-eudr-rubber-rub2026001",
+      "status": "approved",
+      "generated_at": "2026-07-08T12:45:30.495832+00:00",
+      "sections": {
+        "operator_name": "GreenTrace Operations",
+        "commodity": "rubber",
+        "supplier_name": "Mekong Rubber Estate",
+        "batch_code": "RUB-2026-001",
+        "country_of_production": "Vietnam",
+        "risk_level": "low",
+        "readiness_score": 100,
+        "plot_count": 1,
+        "evidence_requirements": [
+          "farm_plot_geojson",
+          "land_use_certificate",
+          "purchase_contract",
+          "farmer_list",
+          "tapping_block_map",
+          "factory_delivery_note",
+          "dry_rubber_content_report"
+        ],
+        "missing_evidence": [],
+        "findings": [],
+        "declaration_note": "Draft generated from deterministic GreenTrace checks. Final DDS submission requires authorized human approval."
+      }
+    },
+    "audit_events": [
+      {
+        "timestamp": "2026-07-08T12:45:20.224985+00:00",
+        "action": "case_created",
+        "actor": "GreenTrace Operations",
+        "comment": "EUDR assessment case created.",
+        "metadata": {
+          "risk_level": "high",
+          "readiness_score": 75
+        }
+      },
+      {
+        "timestamp": "2026-07-08T12:45:28.065653+00:00",
+        "action": "evidence_attached",
+        "actor": "compliance.operator",
+        "comment": "Evidence attached for tapping_block_map.",
+        "metadata": {
+          "evidence_key": "tapping_block_map",
+          "document_id": "doc-eudr-rubber-rub2026001-tapping_block_map",
+          "file_name": "tapping_block_map.pdf",
+          "sha256": ""
+        }
+      },
+      {
+        "timestamp": "2026-07-08T12:45:29.906270+00:00",
+        "action": "evidence_attached",
+        "actor": "compliance.operator",
+        "comment": "Evidence attached for factory_delivery_note.",
+        "metadata": {
+          "evidence_key": "factory_delivery_note",
+          "document_id": "doc-eudr-rubber-rub2026001-factory_delivery_note",
+          "file_name": "factory_delivery_note.pdf",
+          "sha256": ""
+        }
+      },
+      {
+        "timestamp": "2026-07-08T12:45:30.495832+00:00",
+        "action": "evidence_attached",
+        "actor": "compliance.operator",
+        "comment": "Evidence attached for dry_rubber_content_report.",
+        "metadata": {
+          "evidence_key": "dry_rubber_content_report",
+          "document_id": "doc-eudr-rubber-rub2026001-dry_rubber_content_report",
+          "file_name": "dry_rubber_content_report.pdf",
+          "sha256": ""
+        }
+      },
+      {
+        "timestamp": "2026-07-08T12:45:39.132836+00:00",
+        "action": "decision_approved",
+        "actor": "compliance.manager",
+        "comment": "Reviewed by compliance manager.",
+        "metadata": {
+          "dds_status": "approved"
+        }
+      }
+    ],
+    "created_at": "2026-07-08T12:45:20.224985+00:00",
+    "updated_at": "2026-07-08T12:45:39.132836+00:00",
+    "evidence_records": [
+      {
+        "evidence_key": "dry_rubber_content_report",
+        "document_id": "doc-eudr-rubber-rub2026001-dry_rubber_content_report",
+        "file_name": "dry_rubber_content_report.pdf",
+        "document_type": "supporting_document",
+        "source_system": "operator_upload",
+        "issuer": "",
+        "issued_at": "",
+        "expires_at": null,
+        "sha256": "",
+        "status": "attached",
+        "notes": "",
+        "attached_by": "compliance.operator",
+        "attached_at": "2026-07-08T12:45:30.495832+00:00"
+      },
+      {
+        "evidence_key": "factory_delivery_note",
+        "document_id": "doc-eudr-rubber-rub2026001-factory_delivery_note",
+        "file_name": "factory_delivery_note.pdf",
+        "document_type": "supporting_document",
+        "source_system": "operator_upload",
+        "issuer": "",
+        "issued_at": "",
+        "expires_at": null,
+        "sha256": "",
+        "status": "attached",
+        "notes": "",
+        "attached_by": "compliance.operator",
+        "attached_at": "2026-07-08T12:45:29.906270+00:00"
+      },
+      {
+        "evidence_key": "tapping_block_map",
+        "document_id": "doc-eudr-rubber-rub2026001-tapping_block_map",
+        "file_name": "tapping_block_map.pdf",
+        "document_type": "supporting_document",
+        "source_system": "operator_upload",
+        "issuer": "",
+        "issued_at": "",
+        "expires_at": null,
+        "sha256": "",
+        "status": "attached",
+        "notes": "",
+        "attached_by": "compliance.operator",
+        "attached_at": "2026-07-08T12:45:28.065653+00:00"
+      }
+    ]
+  },
+  {
+    "case_id": "eudr-coffee-cof2026001",
+    "tenant_id": "default",
+    "approval_status": "pending",
+    "request": {
+      "commodity": "coffee",
+      "supplier_name": "Dak Lak Cooperative",
+      "batch_code": "COF-2026-001",
+      "country_of_production": "Vietnam",
+      "total_area_ha": 12.5,
+      "production_volume_kg": 26000.0,
+      "evidence_documents": [
+        "farm_plot_geojson",
+        "land_use_certificate",
+        "purchase_contract",
+        "farmer_list"
+      ],
+      "plots": [
+        {
+          "plot_id": "PLOT-01",
+          "geometry_type": "Polygon",
+          "coordinates": [
+            [
+              [
+                106.123456,
+                11.123456
+              ],
+              [
+                106.123999,
+                11.123456
+              ],
+              [
+                106.123999,
+                11.123999
+              ],
+              [
+                106.123456,
+                11.123456
+              ]
+            ]
+          ],
+          "deforestation_alerts_after_2020": false,
+          "area_ha": null,
+          "source": "operator_upload"
+        }
+      ],
+      "operator_name": "GreenTrace Operations",
+      "tenant_id": "default"
+    },
+    "assessment": {
+      "assessment_id": "eudr-coffee-cof2026001",
+      "commodity": "coffee",
+      "supplier_name": "Dak Lak Cooperative",
+      "batch_code": "COF-2026-001",
+      "risk_level": "medium",
+      "readiness_score": 88,
+      "findings": [
+        {
+          "rule_id": "EUDR-DOC-COFFEE-001",
+          "title": "Coffee evidence pack is incomplete",
+          "severity": "medium",
+          "message": "Missing required evidence: processing_record, harvest_log.",
+          "suggested_action": "Collect and attach the missing evidence before DDS approval.",
+          "evidence_key": "evidence_documents"
+        }
+      ],
+      "missing_evidence": [
+        "processing_record",
+        "harvest_log"
+      ],
+      "evidence_requirements": [
+        "farm_plot_geojson",
+        "land_use_certificate",
+        "purchase_contract",
+        "farmer_list",
+        "processing_record",
+        "harvest_log"
+      ],
+      "workflow_stages": [
+        {
+          "name": "Intake normalization",
+          "status": "complete",
+          "owner": "Data operator",
+          "description": "Supplier, batch, commodity, and country data are normalized."
+        },
+        {
+          "name": "Geolocation validation",
+          "status": "complete",
+          "owner": "GIS reviewer",
+          "description": "Plot geometry and coordinate quality are checked before risk scoring."
+        },
+        {
+          "name": "Deforestation cutoff check",
+          "status": "complete",
+          "owner": "Compliance analyst",
+          "description": "Post-2020 deforestation alerts are escalated with satellite evidence."
+        },
+        {
+          "name": "Evidence completeness",
+          "status": "needs_review",
+          "owner": "Document controller",
+          "description": "Required commodity evidence is attached and ready for audit."
+        },
+        {
+          "name": "Risk assessment review",
+          "status": "needs_review",
+          "owner": "Compliance officer",
+          "description": "Deterministic rule findings are reviewed before final sign-off."
+        },
+        {
+          "name": "DDS approval",
+          "status": "ready",
+          "owner": "Authorized signatory",
+          "description": "Final due diligence statement can be drafted only after evidence review."
+        }
+      ],
+      "recommendations": [
+        "Collect and attach the missing evidence before DDS approval."
+      ],
+      "generated_at": "2026-07-07T15:28:40.480610+00:00"
+    },
+    "dds_draft": {
+      "dds_id": "dds-eudr-coffee-cof2026001",
+      "status": "draft_ready",
+      "generated_at": "2026-07-07T15:28:40.481608+00:00",
+      "sections": {
+        "operator_name": "GreenTrace Operations",
+        "commodity": "coffee",
+        "supplier_name": "Dak Lak Cooperative",
+        "batch_code": "COF-2026-001",
+        "country_of_production": "Vietnam",
+        "risk_level": "medium",
+        "readiness_score": 88,
+        "plot_count": 1,
+        "evidence_requirements": [
+          "farm_plot_geojson",
+          "land_use_certificate",
+          "purchase_contract",
+          "farmer_list",
+          "processing_record",
+          "harvest_log"
+        ],
+        "missing_evidence": [
+          "processing_record",
+          "harvest_log"
+        ],
+        "findings": [
+          {
+            "rule_id": "EUDR-DOC-COFFEE-001",
+            "title": "Coffee evidence pack is incomplete",
+            "severity": "medium",
+            "message": "Missing required evidence: processing_record, harvest_log.",
+            "suggested_action": "Collect and attach the missing evidence before DDS approval.",
+            "evidence_key": "evidence_documents"
+          }
+        ],
+        "declaration_note": "Draft generated from deterministic GreenTrace checks. Final DDS submission requires authorized human approval."
+      }
+    },
+    "audit_events": [
+      {
+        "timestamp": "2026-07-07T15:28:40.478609+00:00",
+        "action": "case_created",
+        "actor": "GreenTrace Operations",
+        "comment": "EUDR assessment case created.",
+        "metadata": {
+          "risk_level": "medium",
+          "readiness_score": 88
+        }
+      }
+    ],
+    "created_at": "2026-07-07T15:28:40.478609+00:00",
+    "updated_at": "2026-07-07T15:28:40.478609+00:00",
+    "evidence_records": []
+  }
+]

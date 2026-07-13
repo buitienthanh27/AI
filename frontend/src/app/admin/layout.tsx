@@ -5,11 +5,8 @@ import { usePathname } from "next/navigation";
 import React from "react";
 import { 
   Network, 
-  Target, 
-  Activity, 
-  UserCheck, 
-  FileText, 
-  LayoutDashboard,
+  ActivityIcon as Activity, 
+  Gauge as LayoutDashboard,
   Cpu,
   Robot,
   Database,

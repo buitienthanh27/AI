@@ -17,10 +17,6 @@ if backend_root not in sys.path:
     sys.path.insert(0, backend_root)
 
 from rag.models import Chunk
-from rag.providers.gemini_embedding import GeminiEmbeddingProvider
-from rag.providers.gemini_llm import GeminiLLM
-from rag.vectorstores.chroma_store import ChromaVectorStore
-from rag.retrievers.core_retriever import CoreRetriever
 from domain_packs.agriculture.agent import AgricultureAgent
 from rag.utils.text_splitter import split_text_into_chunks
 from rag.utils.pdf_parser import PDFParser
@@ -58,7 +54,7 @@ class IngestRequest(BaseModel):
     source_name: str = "manual_input"
     tenant_id: str = "default"
 
-from core.dependencies import get_llm_provider, get_retriever
+from core.dependencies import get_llm_provider, get_retriever, get_vector_store
 from domain_packs.registry import DomainRegistry
 
 @lru_cache()
@@ -67,11 +63,19 @@ def get_rag_context():
         # Get Singleton instances
         llm = get_llm_provider()
         retriever = get_retriever()
+        vector_store = get_vector_store()
         domain_registry = DomainRegistry(retriever=retriever, llm_provider=llm)
-        return {"llm": llm, "retriever": retriever, "domain_registry": domain_registry}
+        return {
+            "llm": llm,
+            "retriever": retriever,
+            "vector_store": vector_store,
+            "domain_registry": domain_registry,
+        }
     except Exception as e:
         logger.error(f"Failed to initialize RAG core dependencies: {e}")
-        return {"llm": None, "retriever": None, "domain_registry": None}
+        return {"llm": None, "retriever": None, "vector_store": None, "domain_registry": None}
+
+_get_ctx = get_rag_context
 
 router = APIRouter()
 

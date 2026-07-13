@@ -61,9 +61,9 @@ def build_eudr_workflow() -> WorkflowDef:
             config={
                 "conditions": [
                     {
-                        "field": "parsed_analysis", # In a real scenario, condition node needs to support nested fields or we need another transform
+                        "field": "parsed_analysis.compliance_score", # Sử dụng nested field đã được hỗ trợ
                         "operator": "gte",
-                        "value": 70, # This won't directly work with nested parsed_analysis["compliance_score"], simplifying for demo
+                        "value": 70,
                         "target_node": "n6_output_pass",
                         "label": "pass"
                     }

@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AI Business Workflow Copilot",
-  description: "Customer-configurable AI-native workflow platform",
+  title: "GreenTrace AI",
+  description: "EUDR readiness workspace for coffee and rubber export batches",
 };
 
 export default function RootLayout({

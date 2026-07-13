@@ -7,6 +7,35 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")
 
 from registries.capability_registry import CapabilityRegistry
 
+
+def _write_pack(root, folder_name, pack_id):
+    pack_dir = root / folder_name
+    pack_dir.mkdir()
+    (pack_dir / "manifest.yaml").write_text(
+        f"id: {pack_id}\nname: {pack_id.title()}\nversion: 1.0.0\n",
+        encoding="utf-8",
+    )
+    return pack_dir
+
+
+def test_capability_registry_singleton_reuses_instance(tmp_path):
+    from registries.capability_registry import (
+        clear_capability_registry_cache,
+        get_capability_registry,
+    )
+
+    _write_pack(tmp_path, "sample", "sample")
+    clear_capability_registry_cache()
+
+    try:
+        registry_1 = get_capability_registry(str(tmp_path))
+        registry_2 = get_capability_registry(str(tmp_path))
+
+        assert registry_1 is registry_2
+        assert registry_1.get_capability("sample") is not None
+    finally:
+        clear_capability_registry_cache()
+
 def test_capability_registry_loads_agriculture():
     registry = CapabilityRegistry()
     

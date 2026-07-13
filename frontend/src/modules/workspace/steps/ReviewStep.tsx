@@ -21,6 +21,8 @@ interface ReviewStepProps {
   onSelectCase: (id: string) => void;
   onCreateNew: () => void;
   onApprove: (decision: "approved" | "rejected") => void;
+  loadingApproval: boolean;
+  actionMessage: string;
 }
 
 function formatValue(value: unknown): string {
@@ -59,6 +61,8 @@ export function ReviewStep({
   onSelectCase,
   onCreateNew,
   onApprove,
+  loadingApproval,
+  actionMessage,
 }: ReviewStepProps) {
   return (
     <section className="grid items-start gap-8 xl:grid-cols-2">
@@ -166,6 +170,7 @@ export function ReviewStep({
                       <button
                         type="button"
                         onClick={() => onApprove("rejected")}
+                        disabled={loadingApproval}
                         className="group inline-flex items-center gap-2 rounded-full border border-[var(--app-border)] bg-[var(--app-input)] px-6 py-3 text-sm font-semibold text-[var(--app-muted)] transition-all hover:border-rose-500/50 hover:text-rose-400 hover:shadow-[0_0_20px_-5px_rgba(244,63,94,0.3)] active:scale-[0.98]"
                       >
                         <X size={16} className="transition-transform group-hover:rotate-90" />
@@ -174,10 +179,11 @@ export function ReviewStep({
                       <button
                         type="button"
                         onClick={() => onApprove("approved")}
+                        disabled={loadingApproval}
                         className="group inline-flex items-center gap-2 rounded-full bg-rose-500 px-6 py-3 text-sm font-bold text-white shadow-[0_0_20px_-5px_rgba(244,63,94,0.5)] transition-all hover:bg-rose-400 hover:shadow-[0_0_30px_-5px_rgba(244,63,94,0.6)] active:scale-[0.98]"
                       >
                         <Check size={16} weight="bold" />
-                        Duyệt case
+                        {loadingApproval ? actionMessage || "Đang xử lý" : "Duyệt case"}
                       </button>
                     </div>
                   ) : (

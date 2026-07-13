@@ -228,9 +228,9 @@ class AgricultureAgent(BaseDomainAgent):
             retriever=self.retriever
         )
         
-        from registries.capability_registry import CapabilityRegistry
+        from registries.capability_registry import get_capability_registry
         
-        registry = CapabilityRegistry()
+        registry = get_capability_registry()
         workflow_def = registry.get_workflow("agriculture", workflow_name)
         
         if not workflow_def:

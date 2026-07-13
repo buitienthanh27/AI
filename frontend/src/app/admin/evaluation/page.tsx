@@ -1,18 +1,12 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
-import { Activity, CheckCircle2, AlertTriangle, Brain, Target, Zap } from "lucide-react";
+import { useEffect, useState } from "react";
+import type { Metric } from "./types";
 
-interface Metric {
-  domain: string;
-  prompt_version: string;
-  avg_faithfulness: number;
-  avg_relevance: number;
-  avg_latency: number;
-  total_evaluations: number;
-}
+import { Activity, CheckCircle2, Brain, Target, Zap } from "lucide-react";
 
 export default function EvaluationDashboard() {
+  const [error, setError] = useState<string | null>(null);
   const [metrics, setMetrics] = useState<Metric[]>([]);
   const [loading, setLoading] = useState(true);
 
@@ -20,12 +14,13 @@ export default function EvaluationDashboard() {
     async function fetchMetrics() {
       try {
         const res = await fetch("http://localhost:8000/api/evaluation/metrics");
-        if (res.ok) {
-          const data = await res.json();
-          setMetrics(data.metrics || []);
-        }
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        setMetrics(data.metrics || []);
+        setError(null);
       } catch (err) {
         console.error("Failed to fetch evaluation metrics", err);
+        setError(err instanceof Error ? err.message : "Failed to fetch evaluation metrics");
       } finally {
         setLoading(false);
       }
@@ -50,6 +45,8 @@ export default function EvaluationDashboard() {
             <div key={i} className="h-64 bg-white border border-slate-200/50 rounded-[2.5rem] animate-pulse"></div>
           ))}
         </div>
+      ) : error ? (
+        <p className="text-sm text-red-400 bg-red-500/10 border border-red-500/20 rounded-2xl p-6">{error}</p>
       ) : metrics.length === 0 ? (
         <div className="flex flex-col items-center justify-center py-20 bg-white border border-slate-200/50 rounded-[2.5rem] shadow-[0_20px_40px_-15px_rgba(0,0,0,0.02)]">
           <Activity className="w-12 h-12 text-slate-300 mb-4" />

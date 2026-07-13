@@ -1,0 +1,14 @@
+2026-07-07 22:13:55,905 [WARNING] api_main: Router /api/v1/rag not available: No module named 'requests'
+2026-07-07 22:13:55,925 [WARNING] api_main: Router /api/v1/workflow not available: No module named 'langgraph'
+2026-07-07 22:13:56,019 [INFO] api_main: Router loaded: /api/v1/eudr
+2026-07-07 22:13:56,022 [INFO] memory.database: Initializing SQLite memory database at D:\AI\backend\data\memory.db
+2026-07-07 22:13:56,025 [INFO] api_main: Router loaded: /api/v1/evaluation
+2026-07-07 22:13:56,074 [INFO] api_main: Router loaded: /api/v1/cropdoctor
+2026-07-07 22:13:56,077 [INFO] api_main: Router loaded: /api/v1/observability
+2026-07-07 22:13:56,089 [WARNING] api_main: Router /api not available: No module named 'torch'
+INFO:     Started server process [20220]
+INFO:     Waiting for application startup.
+2026-07-07 22:13:56,169 [INFO] api_main: Starting AI Business Workflow Copilot API v2.0.0
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-07-07 22:13:58,086 [INFO] observability.database: Telemetry DB initialized at D:\AI\backend\data\telemetry.db

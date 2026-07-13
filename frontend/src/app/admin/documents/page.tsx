@@ -40,8 +40,9 @@ export default function DocumentManagementPage() {
       } else {
         setStatus({ type: "error", message: data.detail || "Upload failed" });
       }
-    } catch (err: any) {
-      setStatus({ type: "error", message: err.message || "Network error" });
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : "Network error";
+      setStatus({ type: "error", message });
     }
   };
 
@@ -55,8 +56,9 @@ export default function DocumentManagementPage() {
         <form onSubmit={handleUpload} className="space-y-4">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">Domain</label>
+              <label htmlFor="domain" className="block text-sm font-medium text-gray-700 mb-1">Domain</label>
               <select 
+                id="domain"
                 value={domain}
                 onChange={e => setDomain(e.target.value)}
                 className="w-full border border-gray-300 rounded px-3 py-2 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
@@ -66,8 +68,9 @@ export default function DocumentManagementPage() {
               </select>
             </div>
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">Tenant ID</label>
+              <label htmlFor="tenantId" className="block text-sm font-medium text-gray-700 mb-1">Tenant ID</label>
               <input 
+                id="tenantId"
                 type="text" 
                 value={tenantId}
                 onChange={e => setTenantId(e.target.value)}
@@ -78,12 +81,14 @@ export default function DocumentManagementPage() {
           </div>
           
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">File (.txt, .pdf)</label>
+            <label htmlFor="documentFile" className="block text-sm font-medium text-gray-700 mb-1">File (.txt, .pdf)</label>
             <input 
+              id="documentFile"
               type="file" 
               accept=".txt,.pdf"
               onChange={handleFileChange}
               className="w-full border border-gray-300 rounded px-3 py-2 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              title="Select a document file"
             />
           </div>
 

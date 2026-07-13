@@ -8,11 +8,6 @@ from workflow.registry import NodeRegistry
 from workflow.persistence import JSONFileWorkflowRepository
 from workflow.engine import WorkflowEngine
 from observability.database import TelemetryDB
-# RAG integration (using existing providers)
-from rag.providers.gemini_llm import GeminiLLM
-from rag.providers.gemini_embedding import GeminiEmbeddingProvider
-from rag.vectorstores.chroma_store import ChromaVectorStore
-from rag.retrievers.core_retriever import CoreRetriever
 
 router = APIRouter()
 

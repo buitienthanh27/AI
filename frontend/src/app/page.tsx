@@ -1,9 +1,7 @@
-import WorkspaceSelector from "@/modules/landing/WorkspaceSelector";
+import { EudrComplianceWorkspace } from "@/modules/eudr/EudrComplianceWorkspace";
 
-export const metadata = {
-  title: "Choose Workspace | AI Business Platform",
-};
+export const dynamic = "force-dynamic";
 
-export default function RootPage() {
-  return <WorkspaceSelector />;
+export default function HomePage() {
+  return <EudrComplianceWorkspace />;
 }

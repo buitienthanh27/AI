@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Gauge, CheckCircle, WarningCircle, CaretRight, Activity } from "@phosphor-icons/react";
+import { Gauge, CheckCircle, WarningCircle, CaretRight, ActivityIcon as Activity } from "@phosphor-icons/react";
 
 interface Metric {
   domain: string;

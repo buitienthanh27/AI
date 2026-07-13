@@ -1,9 +1,11 @@
 from typing import Any, Dict
 from validation.evaluators.base import BaseEvaluator
 from validation.models import Rule, ValidationResult
+from validation.registry import EvaluatorRegistry
 from domain_packs.agriculture.knowledge.graph import AgricultureKnowledgeGraph
 from domain_packs.agriculture.verification.evidence_verifier import TraceabilityVerifier
 
+@EvaluatorRegistry.register("knowledge")
 class KnowledgeGraphEvaluator(BaseEvaluator):
     """
     Evaluator that checks form data against the Agriculture Knowledge Graph
